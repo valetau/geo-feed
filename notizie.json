@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-12T21:17:33.992315+00:00",
+ "aggiornato": "2026-12-12T21:40:54.535121+00:00",
  "fonti": [
   {
    "tema": "Geografia internazionale",
@@ -36,23 +36,36 @@
   },
   {
    "tema": "Geografia internazionale",
-   "nome": "EUGEO",
-   "pagina": "https://www.eugeo.eu/",
+   "nome": "Geographical (RGS-IBG)",
+   "pagina": "https://geographical.co.uk/news",
    "stato": "ok",
    "articoli": [
     {
-     "titolo": "intro",
-     "link": "https://www.eugeo.eu/2-non-categorizzato/93-intro.html",
-     "data": "2018-08-14T08:49:41+00:00"
+     "titolo": "Research roundup: green mirages, city limits and flowing rivers",
+     "link": "https://geographical.co.uk/news/research-roundup-green-mirages-city-limits-flowing-rivers",
+     "data": "2026-12-09T09:00:00+00:00"
+    },
+    {
+     "titolo": "New report reveals how the Arctic is changing in a warming world",
+     "link": "https://geographical.co.uk/news/new-report-reveals-how-the-arctic-is-changing-in-a-warming-world",
+     "data": "2026-12-09T09:00:00+00:00"
+    },
+    {
+     "titolo": "How Britain’s lost rainforests could reduce flooding",
+     "link": "https://geographical.co.uk/news/how-britains-lost-rainforests-could-reduce-flooding",
+     "data": "2026-12-09T09:00:00+00:00"
+    },
+    {
+     "titolo": "Geographical’s top ten most-read articles published in 2026",
+     "link": "https://geographical.co.uk/news/geographicals-top-ten-most-read-articles-published-in-2026",
+     "data": "2026-12-08T09:00:00+00:00"
+    },
+    {
+     "titolo": "Where in the world has half of its surface permanently covered in ice?",
+     "link": "https://geographical.co.uk/news/where-in-the-world-has-half-of-its-surface-permanently-covered-in-ice",
+     "data": "2026-12-08T07:00:00+00:00"
     }
    ]
-  },
-  {
-   "tema": "Geografia internazionale",
-   "nome": "RGS-IBG – news",
-   "pagina": "https://www.rgs.org/about-us/our-work/latest-news",
-   "stato": "nofeed",
-   "articoli": []
   },
   {
    "tema": "Geografia internazionale",
@@ -152,13 +165,6 @@
      "data": "2026-11-14T09:41:50+00:00"
     }
    ]
-  },
-  {
-   "tema": "Divulgazione ed esplorazione",
-   "nome": "National Geographic",
-   "pagina": "https://www.nationalgeographic.com/",
-   "stato": "nofeed",
-   "articoli": []
   },
   {
    "tema": "Dati territoriali, GIS e cartografia",
@@ -263,14 +269,8 @@
    "tema": "Dati territoriali, GIS e cartografia",
    "nome": "Esri",
    "pagina": "https://www.esri.com/about/newsroom/",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Overview",
-     "link": "https://www.esri.com/about/newsroom/overview",
-     "data": ""
-    }
-   ]
+   "stato": "nofeed",
+   "articoli": []
   },
   {
    "tema": "Dati territoriali, GIS e cartografia",
@@ -306,11 +306,77 @@
    ]
   },
   {
+   "tema": "Dati territoriali, GIS e cartografia",
+   "nome": "Master GIS UNIPD",
+   "pagina": "https://mastergiscience.it/",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "La terza conferenza internazionale sulle azioni per il clima e la transizione giusta",
+     "link": "https://mastergiscience.it/la-terza-conferenza-internazionale-sulle-azioni-per-il-clima-e-la-transizione-giusta/?utm_source=rss&utm_medium=rss&utm_campaign=la-terza-conferenza-internazionale-sulle-azioni-per-il-clima-e-la-transizione-giusta",
+     "data": "2026-12-02T18:41:59+00:00"
+    },
+    {
+     "titolo": "Pubblicato il libro open access Climate Justice on Earth: ricerca e azione per la giustizia climatica",
+     "link": "https://mastergiscience.it/pubblicato-il-libro-open-access-climate-justice-on-earth-ricerca-e-azione-per-la-giustizia-climatica/?utm_source=rss&utm_medium=rss&utm_campaign=pubblicato-il-libro-open-access-climate-justice-on-earth-ricerca-e-azione-per-la-giustizia-climatica",
+     "data": "2026-11-26T08:32:05+00:00"
+    },
+    {
+     "titolo": "GIS e Citizen Science per monitorare il gas flaring in Amazzonia: leggi la nuova ricerca",
+     "link": "https://mastergiscience.it/gis-e-citizen-science-per-monitorare-il-gas-flaring-in-amazzonia-leggi-la-nuova-ricerca/?utm_source=rss&utm_medium=rss&utm_campaign=gis-e-citizen-science-per-monitorare-il-gas-flaring-in-amazzonia-leggi-la-nuova-ricerca",
+     "data": "2026-11-23T14:51:28+00:00"
+    },
+    {
+     "titolo": "SKY4ALL: il prototipo SAPR open autocostruito",
+     "link": "https://mastergiscience.it/sky4all-il-prototipo-sapr-open-autocostruito/?utm_source=rss&utm_medium=rss&utm_campaign=sky4all-il-prototipo-sapr-open-autocostruito",
+     "data": "2026-11-17T15:22:01+00:00"
+    },
+    {
+     "titolo": "Un tool open source per mappare le isole di calore urbane",
+     "link": "https://mastergiscience.it/evento-un-tool-open-source-per-mappare-le-isole-di-calore-urbane/?utm_source=rss&utm_medium=rss&utm_campaign=evento-un-tool-open-source-per-mappare-le-isole-di-calore-urbane",
+     "data": "2026-11-12T13:49:14+00:00"
+    }
+   ]
+  },
+  {
    "tema": "Clima, ambiente e geografia fisica",
    "nome": "NASA Science",
    "pagina": "https://science.nasa.gov/",
    "stato": "nofeed",
    "articoli": []
+  },
+  {
+   "tema": "Clima, ambiente e geografia fisica",
+   "nome": "NASA – comunicati",
+   "pagina": "https://www.nasa.gov/news-release/",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "APOD: 2026 December 12 – Phaethon’s Brood",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+     "data": "2026-12-12T05:05:00+00:00"
+    },
+    {
+     "titolo": "Historical Wind Tunnel Gallery",
+     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+     "data": "2026-12-11T19:22:28+00:00"
+    },
+    {
+     "titolo": "Basic Object Motion",
+     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+     "data": "2026-12-11T17:05:34+00:00"
+    },
+    {
+     "titolo": "Motion of Free Falling Object",
+     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+     "data": "2026-12-11T17:04:57+00:00"
+    },
+    {
+     "titolo": "Free Fall without Air Resistance",
+     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+     "data": "2026-12-11T17:04:40+00:00"
+    }
+   ]
   },
   {
    "tema": "Clima, ambiente e geografia fisica",
@@ -353,32 +419,803 @@
    ]
   },
   {
-   "tema": "Profili Instagram",
-   "nome": "bcsmaps",
-   "pagina": "https://www.instagram.com/bcsmaps",
+   "tema": "Riviste scientifiche",
+   "nome": "Society for Applied Anthropology – articoli e news",
+   "pagina": "https://appliedanthro.org/",
    "stato": "nofeed",
    "articoli": []
   },
   {
-   "tema": "Profili Instagram",
-   "nome": "gis.drone_unipd",
-   "pagina": "https://www.instagram.com/gis.drone_unipd/",
-   "stato": "nofeed",
-   "articoli": []
+   "tema": "Riviste scientifiche",
+   "nome": "The Cartographic Journal",
+   "pagina": "https://www.tandfonline.com/journals/ycaj20",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Critical Histories of Geographic Information Systems",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/00087041.2026.2762648?af=R",
+     "data": "2026-12-11T09:15:22+00:00"
+    },
+    {
+     "titolo": "Targeting Credibility: Computerization and GIS in the US Outdoor Advertising Industry",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/00087041.2026.2756837?af=R",
+     "data": "2026-11-30T09:42:16+00:00"
+    },
+    {
+     "titolo": "The British Cartographic Society Annual Report for the Year Ended 31st December 2025",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/00087041.2026.2756097?af=R",
+     "data": "2026-11-30T09:41:55+00:00"
+    },
+    {
+     "titolo": "State-Based GISs, Environmental Governance, and the Emergence of GIS",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/00087041.2026.2738101?af=R",
+     "data": "2026-11-27T09:17:07+00:00"
+    },
+    {
+     "titolo": "Conformal Mapping via Spherical Ellipses: The Guyou and Adams Square Projections of the Ellipsoid of Revolution onto the Plane",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/00087041.2026.2755996?af=R",
+     "data": "2026-11-19T09:44:29+00:00"
+    }
+   ]
   },
   {
-   "tema": "Profili Instagram",
-   "nome": "theaag",
-   "pagina": "https://www.instagram.com/theaag/",
-   "stato": "nofeed",
-   "articoli": []
+   "tema": "Riviste scientifiche",
+   "nome": "Practicing Anthropology",
+   "pagina": "https://www.tandfonline.com/journals/rpay20",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Critical Communication for Critical Minerals: Ensuring Respectful and Inclusive Dialogue for Offshore Leasing in American Samoa",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/08884552.2026.2720001?af=R",
+     "data": "2026-12-03T07:36:33+00:00"
+    },
+    {
+     "titolo": "A Professional Pivot: Bringing Cultural Expertise to Public Health Practice and Program Development",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/08884552.2026.2753696?af=R",
+     "data": "2026-11-04T08:50:45+00:00"
+    },
+    {
+     "titolo": "Careers with(in) Anthropology: Lessons from LinkedIn Profiles of Alumni",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/08884552.2026.2745985?af=R",
+     "data": "2026-11-02T04:39:45+00:00"
+    },
+    {
+     "titolo": "From Digital to Computational to AI Anthropology",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/08884552.2026.2736659?af=R",
+     "data": "2026-10-19T03:35:56+00:00"
+    },
+    {
+     "titolo": "Arnya Songline Methodology: An Indigenous Arts-Informed Research Methodology to Guide Processes for Holistic, Ancestral Healing",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/08884552.2026.2724075?af=R",
+     "data": "2026-10-08T09:18:26+00:00"
+    }
+   ]
   },
   {
-   "tema": "Profili Instagram",
-   "nome": "societyforappliedanthro",
-   "pagina": "https://www.instagram.com/societyforappliedanthro/",
-   "stato": "nofeed",
-   "articoli": []
+   "tema": "Riviste scientifiche",
+   "nome": "Human Organization",
+   "pagina": "https://www.tandfonline.com/journals/rhum20",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Care infrastructure maintenance through child welfare workers’ heterotopic thinking",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/00187259.2026.2762062?af=R",
+     "data": "2026-11-30T10:10:16+00:00"
+    },
+    {
+     "titolo": "Formalizing moral economies, confronting green extractivism: Lithium mining, community benefits agreements, and the struggle for climate justice",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/00187259.2026.2762048?af=R",
+     "data": "2026-11-30T09:26:37+00:00"
+    },
+    {
+     "titolo": "Understanding compound disasters in Princeville, North Carolina: When recovery becomes risk",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/00187259.2026.2757233?af=R",
+     "data": "2026-11-24T06:53:02+00:00"
+    },
+    {
+     "titolo": "The moral ecology of Gujjar pastoralists of the western Himalayas",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/00187259.2026.2739223?af=R",
+     "data": "2026-11-04T08:56:41+00:00"
+    },
+    {
+     "titolo": "What is a river for? Applying a moral economy framework to understand dam removal and river restoration in the Klamath Basin",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/00187259.2026.2748632?af=R",
+     "data": "2026-10-27T07:29:13+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Riviste scientifiche",
+   "nome": "City",
+   "pagina": "https://www.tandfonline.com/journals/ccit20",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Living infrastructures: informal housing, sanitation and community in Mumbai and Davao City",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/13604813.2026.2764028?af=R",
+     "data": "2026-12-04T04:11:29+00:00"
+    },
+    {
+     "titolo": "Artificial alienation: AI and the urban condition",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/13604813.2026.2750060?af=R",
+     "data": "2026-11-30T11:43:42+00:00"
+    },
+    {
+     "titolo": "Neo-feudalizing the postcolonial metropolis: the ruralization of power under planetary urbanization",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/13604813.2026.2726660?af=R",
+     "data": "2026-11-19T11:22:55+00:00"
+    },
+    {
+     "titolo": "From mega to crazy: political performance in building big",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/13604813.2026.2748215?af=R",
+     "data": "2026-11-18T03:59:02+00:00"
+    },
+    {
+     "titolo": "Urban climate (im)mobilities justice and the gentrification of resilience: theorizing displacement, displaceability, and place protection in the climate crisis",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/13604813.2026.2746904?af=R",
+     "data": "2026-11-16T03:19:39+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Riviste scientifiche",
+   "nome": "Community Development",
+   "pagina": "https://www.tandfonline.com/journals/rcod20",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Whose image? City branding and the paradox of identity in Memphis, Tennessee",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/15575330.2026.2773342?af=R",
+     "data": "2026-12-10T02:44:59+00:00"
+    },
+    {
+     "titolo": "Community development – A disabling or an empowering profession?",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/15575330.2026.2759242?af=R",
+     "data": "2026-11-11T06:15:31+00:00"
+    },
+    {
+     "titolo": "Reshaping community development through participation: Livelihood experiences of disadvantaged rural youth in India",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/15575330.2026.2759241?af=R",
+     "data": "2026-11-06T05:12:34+00:00"
+    },
+    {
+     "titolo": "Burnout as a community development crisis: A qualitative descriptive study of social workers in the Philippines",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/15575330.2026.2754444?af=R",
+     "data": "2026-11-06T02:52:07+00:00"
+    },
+    {
+     "titolo": "Sustainable development and industry 4.0 in Europe",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/15575330.2026.2756767?af=R",
+     "data": "2026-11-04T09:01:17+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Riviste scientifiche",
+   "nome": "Housing Policy Debate",
+   "pagina": "https://www.tandfonline.com/journals/rhpd20",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Editorial",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/10511482.2026.2758543?af=R",
+     "data": "2026-12-01T01:12:16+00:00"
+    },
+    {
+     "titolo": "Introduction to Special Issue: Landlords and HUD-Assisted Populations",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/10511482.2026.2741001?af=R",
+     "data": "2026-12-01T01:12:16+00:00"
+    },
+    {
+     "titolo": "The Production and Preservation of Low-Income Housing Tax Credit Properties",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/10511482.2026.2758103?af=R",
+     "data": "2026-11-26T12:57:23+00:00"
+    },
+    {
+     "titolo": "Slipping Into and Out of Arrears: The Dynamics of Arrears Spells in Subsidized Housing",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/10511482.2026.2751209?af=R",
+     "data": "2026-11-24T07:58:28+00:00"
+    },
+    {
+     "titolo": "Working Hard and Losing Money: The Roles of Syndicators and Investors in Low-Income Housing Tax Credit Development Processes",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/10511482.2026.2758096?af=R",
+     "data": "2026-11-23T04:14:19+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Riviste scientifiche",
+   "nome": "Housing Studies",
+   "pagina": "https://www.tandfonline.com/journals/chos20",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Doubling the crisis: barriers, strategies, and housing access among two migrant populations in Chile",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/02673037.2026.2760806?af=R",
+     "data": "2026-12-01T06:24:46+00:00"
+    },
+    {
+     "titolo": "The post-neoliberalization of housing policy in comparative perspective: Ireland, Portugal and the Netherlands",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/02673037.2026.2756609?af=R",
+     "data": "2026-12-01T06:16:42+00:00"
+    },
+    {
+     "titolo": "Different tenures, different stories: the unequal economics of housing markets and well-being among young Europeans adults",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/02673037.2026.2738655?af=R",
+     "data": "2026-11-29T11:01:08+00:00"
+    },
+    {
+     "titolo": "Evaluating housing preferences and behavioral influences among Emirati youth",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/02673037.2026.2760797?af=R",
+     "data": "2026-11-27T03:26:32+00:00"
+    },
+    {
+     "titolo": "Hotels as a response to family homelessness: the endurance and consequences of stigma",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/02673037.2026.2767167?af=R",
+     "data": "2026-11-25T03:02:22+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Riviste scientifiche",
+   "nome": "Housing, Theory and Society",
+   "pagina": "https://www.tandfonline.com/journals/shou20",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Women’s Informal Housing Struggles in Lisbon: Occupation as Gendered Home- and City-Making",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14036096.2026.2772772?af=R",
+     "data": "2026-12-07T07:32:48+00:00"
+    },
+    {
+     "titolo": "Bold New World, or Back to the Future?",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14036096.2026.2768260?af=R",
+     "data": "2026-12-05T07:56:11+00:00"
+    },
+    {
+     "titolo": "State as the Ultimate Landlord? Shifting Social Contract, Rights and Expectations in the Republic of Georgia",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14036096.2026.2764822?af=R",
+     "data": "2026-11-18T10:44:59+00:00"
+    },
+    {
+     "titolo": "Social Image or Identity Expression? Assessing Low-Income Housing Reputation Based on Residents Perception in Iran",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14036096.2026.2758326?af=R",
+     "data": "2026-11-16T06:12:09+00:00"
+    },
+    {
+     "titolo": "Housing Systems Through Time: Trajectories, Accumulation and Uneven Futures",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14036096.2026.2764212?af=R",
+     "data": "2026-11-13T08:27:34+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Riviste scientifiche",
+   "nome": "tandf: International Journal of Housing Policy: Table of Contents",
+   "pagina": "https://www.tandfonline.com/journals/reuj20",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Mandatory savings and housing finance inaccessibility for vulnerable households: evidence from China’s Housing Provident Fund",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/19491247.2026.2762699?af=R",
+     "data": "2026-11-24T07:36:17+00:00"
+    },
+    {
+     "titolo": "The limits of housing knowledge: challenges for understanding contemporary property ownership",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/19491247.2026.2760841?af=R",
+     "data": "2026-11-24T07:27:32+00:00"
+    },
+    {
+     "titolo": "How access to public facilities changes the price discount of informal tenure: evidence from Shenzhen, China",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/19491247.2026.2757273?af=R",
+     "data": "2026-11-17T11:00:22+00:00"
+    },
+    {
+     "titolo": "On crowding – or, how to measure a housing program",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/19491247.2026.2757271?af=R",
+     "data": "2026-11-13T11:11:26+00:00"
+    },
+    {
+     "titolo": "The Myth of Affordable Housing",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/19491247.2026.2761128?af=R",
+     "data": "2026-11-13T10:43:37+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Riviste scientifiche",
+   "nome": "tandf: Journal of Race, Ethnicity and the City: Table of Contents",
+   "pagina": "https://www.tandfonline.com/journals/urec20",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Race, space, and movement: An intersectional approach to understand bus-stop amenities in San Francisco",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/26884674.2026.2773396?af=R",
+     "data": "2026-12-07T07:32:31+00:00"
+    },
+    {
+     "titolo": "‘They want to make us sick, so that we leave’: Asylum housing, care, and the intimate geographies of bordering Britain",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/26884674.2026.2767618?af=R",
+     "data": "2026-12-03T01:12:57+00:00"
+    },
+    {
+     "titolo": "Pacific Islander housing struggles in the continental United States: Navigating settler-colonial commodification and dreaming of trans-Indigenous alternatives in Los Angeles County",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/26884674.2026.2764108?af=R",
+     "data": "2026-12-02T07:16:10+00:00"
+    },
+    {
+     "titolo": "This is the edge: Gentrification, racial change, and Black population decline in West Coast metropolitan areas",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/26884674.2026.2758091?af=R",
+     "data": "2026-11-03T02:25:10+00:00"
+    },
+    {
+     "titolo": "Between solidarity and division: Discrimination, trust, and working conditions in Koreatown supermarkets",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/26884674.2026.2751114?af=R",
+     "data": "2026-11-03T02:10:27+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Riviste scientifiche",
+   "nome": "Journal of Urbanism",
+   "pagina": "https://www.tandfonline.com/journals/rjou20",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "From spatial severance to morphological suture: restructuring the port-city interface in Istanbul, San Francisco, and Lisbon (1930–2024)",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2769897?af=R",
+     "data": "2026-12-09T09:50:19+00:00"
+    },
+    {
+     "titolo": "Perceptual armature as a unit of analysis for measuring perceived urban density and user experience",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2769893?af=R",
+     "data": "2026-12-03T03:02:57+00:00"
+    },
+    {
+     "titolo": "Refugee camps close-ups: a comparative analysis of urban patterns in displacement contexts",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2772441?af=R",
+     "data": "2026-12-03T02:41:13+00:00"
+    },
+    {
+     "titolo": "Place matters: a comparative analysis of desert and neighborhood attachment",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2758669?af=R",
+     "data": "2026-12-02T05:19:06+00:00"
+    },
+    {
+     "titolo": "The multifaceted urbanisation of infrastructural corridors: spatial interdependencies along the Adriatic",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2769892?af=R",
+     "data": "2026-11-28T05:02:12+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Riviste scientifiche",
+   "nome": "tandf: Landscape History: Table of Contents",
+   "pagina": "https://www.tandfonline.com/journals/rlsh20",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Burhs, burghal territories and hundreds in the English central Midlands in the early tenth century (Part 3) — the case of Essex",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/01433768.2026.2663216?af=R",
+     "data": "2026-05-21T02:12:19+00:00"
+    },
+    {
+     "titolo": "An archaeology of the Long Norman Conquest: the evolution of a medieval farmstead and pottery production site at Haresfield, Gloucestershire",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/01433768.2026.2663217?af=R",
+     "data": "2026-05-21T02:12:19+00:00"
+    },
+    {
+     "titolo": "Duck decoys. Their European distribution, construction and functioning, and their regional rise and fall as researched in Fryslân (Northern Netherlands)",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/01433768.2026.2663219?af=R",
+     "data": "2026-05-21T02:12:19+00:00"
+    },
+    {
+     "titolo": "Forest conditions and management in the eighteenth-century Ottoman Empire",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/01433768.2026.2663220?af=R",
+     "data": "2026-05-21T02:12:19+00:00"
+    },
+    {
+     "titolo": "The social life of a wood: a biographical approach to human-place relations at the Bois Chamblard, Switzerland",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/01433768.2026.2663221?af=R",
+     "data": "2026-05-21T02:12:19+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Riviste scientifiche",
+   "nome": "tandf: Landscapes: Table of Contents",
+   "pagina": "https://www.tandfonline.com/journals/ylan20",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Tracing a Changing River: Reconstructing the Orkhon Landscape of Karakorum (Mongolia) through Historical Cartography",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14662035.2026.2746189?af=R",
+     "data": "2026-11-12T10:48:38+00:00"
+    },
+    {
+     "titolo": "Vernacular Cartographies of Riverine Risk: Navigation, Memory and Landscape Legibility in the Historical Pontos of the Douro River, Portugal",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14662035.2026.2742655?af=R",
+     "data": "2026-11-06T04:12:26+00:00"
+    },
+    {
+     "titolo": "From Mohaṇ Bārī in Āmber to the Sajjan Niwās Bāgh of Udaipūr: The Evolution of Paradise Garden Landscapes in Medieval Rājasthān",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14662035.2026.2740925?af=R",
+     "data": "2026-10-19T09:03:52+00:00"
+    },
+    {
+     "titolo": "Visualising the Ancient Settlement of Guwahati in the Brahmaputra Basin: A Landscape Survey",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14662035.2026.2724629?af=R",
+     "data": "2026-09-29T06:26:27+00:00"
+    },
+    {
+     "titolo": "Parochial Hexagons: The Causes of Contact Number Variation in Territorial Networks",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14662035.2026.2677976?af=R",
+     "data": "2026-06-22T07:20:32+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Riviste scientifiche",
+   "nome": "tandf: Local Development & Society: Table of Contents",
+   "pagina": "https://www.tandfonline.com/journals/rlds20",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Digital governance through E-Panchayat: A study of good governance across rural Assam’s socio-ecological zones",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/26883597.2026.2766134?af=R",
+     "data": "2026-12-08T03:15:00+00:00"
+    },
+    {
+     "titolo": "Editor’s comments",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/26883597.2026.2754632?af=R",
+     "data": "2026-11-24T06:13:57+00:00"
+    },
+    {
+     "titolo": "Overview of entrepreneurship ecosystems",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/26883597.2026.2754631?af=R",
+     "data": "2026-11-24T06:13:57+00:00"
+    },
+    {
+     "titolo": "Entrepreneurial ecosystem development as focused community development",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/26883597.2026.2750424?af=R",
+     "data": "2026-11-18T07:09:10+00:00"
+    },
+    {
+     "titolo": "A community capital development approach: Coordinating capital and action across community settings",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/26883597.2026.2747917?af=R",
+     "data": "2026-11-18T07:05:58+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Riviste scientifiche",
+   "nome": "tandf: National Identities: Table of Contents",
+   "pagina": "https://www.tandfonline.com/journals/cnid20",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Riding the Saint-Eugène tramway: racism, exile, and identity in Albert Memmi and Naïm Kattan",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14608944.2026.2765695?af=R",
+     "data": "2026-12-03T01:56:26+00:00"
+    },
+    {
+     "titolo": "Construction of national identity in Qatar: evidence from a nationally representative survey",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14608944.2026.2764788?af=R",
+     "data": "2026-12-03T01:54:43+00:00"
+    },
+    {
+     "titolo": "Constructing national identity in official discourse: parliamentary opening speeches in Türkiye",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14608944.2026.2763650?af=R",
+     "data": "2026-12-03T01:50:19+00:00"
+    },
+    {
+     "titolo": "Against the map: between ethnographic cartography and frontier violence in Albanian borders",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14608944.2026.2762163?af=R",
+     "data": "2026-12-01T10:14:28+00:00"
+    },
+    {
+     "titolo": "The convict body as metaphor: Andaman prisoners and the question of Indian nation",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14608944.2026.2760273?af=R",
+     "data": "2026-11-27T03:32:18+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Riviste scientifiche",
+   "nome": "tandf: Population Studies: Table of Contents",
+   "pagina": "https://www.tandfonline.com/journals/rpst20",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "The coupled-mode model: A two-parameter vector error correction model framework for old-age mortality forecasting",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/00324728.2026.2757071?af=R",
+     "data": "2026-11-18T10:51:16+00:00"
+    },
+    {
+     "titolo": "Ambient temperature, rye prices, and sex ratios at birth in pre-industrial Sweden",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/00324728.2026.2755427?af=R",
+     "data": "2026-11-18T10:48:33+00:00"
+    },
+    {
+     "titolo": "Francesco C. Billari on John Ermisch",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/00324728.2026.2757441?af=R",
+     "data": "2026-11-12T09:34:41+00:00"
+    },
+    {
+     "titolo": "Infant mortality decline in urban Senegal: The case of colonial Saint-Louis, 1880–1921",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/00324728.2026.2753748?af=R",
+     "data": "2026-11-12T09:33:11+00:00"
+    },
+    {
+     "titolo": "Measuring irregular migrants in the informal economy",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/00324728.2026.2737080?af=R",
+     "data": "2026-11-03T10:27:53+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Riviste scientifiche",
+   "nome": "tandf: Rethinking Marxism: Table of Contents",
+   "pagina": "https://www.tandfonline.com/journals/rrmx20",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "A Marxist Framework for Understanding Urban Sensory Pollutants",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/08935696.2026.2644734?af=R",
+     "data": "2026-09-21T09:57:33+00:00"
+    },
+    {
+     "titolo": "The Invisible Sand: Unpacking Metabolic Flows and Earthly Entanglements in Extended Urbanization",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/08935696.2026.2644743?af=R",
+     "data": "2026-09-21T09:57:33+00:00"
+    },
+    {
+     "titolo": "Prefiguring a World beyond the Wasteocene? Counterimaginaries through Zero-Waste Practices in Dumaguete City, Philippines—A Photovoice Exercise",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/08935696.2026.2644746?af=R",
+     "data": "2026-09-21T09:57:33+00:00"
+    },
+    {
+     "titolo": "Mycomaterialisms: Metabolic Arts and Erotic De-alienation",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/08935696.2026.2644750?af=R",
+     "data": "2026-09-21T09:57:33+00:00"
+    },
+    {
+     "titolo": "Proposals for an Autonomist Rethinking of Academia in the Context of Planetary Crises",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/08935696.2026.2644758?af=R",
+     "data": "2026-09-21T09:57:33+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Riviste scientifiche",
+   "nome": "tandf: Rural Society: Table of Contents",
+   "pagina": "https://www.tandfonline.com/journals/rrso20",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Human–elephant conflict mitigation in Sri Lanka: a systematic review and integrated HANS governance framework for sustainability",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/10371656.2026.2754337?af=R",
+     "data": "2026-11-24T03:44:51+00:00"
+    },
+    {
+     "titolo": "Deserted: life without local news in rural America",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/10371656.2026.2754339?af=R",
+     "data": "2026-11-04T11:29:44+00:00"
+    },
+    {
+     "titolo": "Stakeholder communication in managing geological landscape-based coastal tourism destination",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/10371656.2026.2747838?af=R",
+     "data": "2026-10-19T11:56:20+00:00"
+    },
+    {
+     "titolo": "Rooted but conditionally staying in tourism-dependent rural labour markets",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/10371656.2026.2747837?af=R",
+     "data": "2026-10-17T01:54:02+00:00"
+    },
+    {
+     "titolo": "Embedded entrepreneurship for local product valorisation: the BUFET D’ORÍS potato market",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/10371656.2026.2737888?af=R",
+     "data": "2026-10-04T09:21:56+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Riviste scientifiche",
+   "nome": "Social & Cultural Geography",
+   "pagina": "https://www.tandfonline.com/journals/rscg20",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Contesting the authenticity of Pu’er tea: the rise and fall of the King of Tea Trees",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14649365.2026.2773439?af=R",
+     "data": "2026-12-12T01:21:45+00:00"
+    },
+    {
+     "titolo": "Encountering ideas of place in education: scholarship and practice in place-based learning",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14649365.2026.2776206?af=R",
+     "data": "2026-12-09T04:00:47+00:00"
+    },
+    {
+     "titolo": "Towards a planetary ethics of care: global youth with/in local treescapes",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14649365.2026.2769800?af=R",
+     "data": "2026-11-27T05:20:49+00:00"
+    },
+    {
+     "titolo": "Dreams of presence: a geographical theory of culture",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14649365.2026.2761293?af=R",
+     "data": "2026-11-20T04:29:47+00:00"
+    },
+    {
+     "titolo": "Postmigration, Transculturality and the Transversal Politics of Art",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14649365.2026.2763563?af=R",
+     "data": "2026-11-17T11:53:12+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Riviste scientifiche",
+   "nome": "Urban Policy and Research",
+   "pagina": "https://www.tandfonline.com/journals/cupr20",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Growth Without Direction: Australian Social Housing Policy in the 2020s",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/08111146.2026.2768837?af=R",
+     "data": "2026-12-02T01:31:20+00:00"
+    },
+    {
+     "titolo": "When Sydney Became “Full” and Melbourne was a “Metropolitan Monster”: Tracing Historical Unease About International Immigration and Australian Urbanism",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/08111146.2026.2743975?af=R",
+     "data": "2026-12-01T08:50:50+00:00"
+    },
+    {
+     "titolo": "Urban Density Contextualized: Design Strategies for Building Density in Cities",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/08111146.2026.2767477?af=R",
+     "data": "2026-11-30T05:47:18+00:00"
+    },
+    {
+     "titolo": "Growing Pains: Secondary Cities, Population Growth and Amenity Pressures",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/08111146.2026.2703117?af=R",
+     "data": "2026-11-25T12:47:58+00:00"
+    },
+    {
+     "titolo": "Net Zero Cities with Sustainability: A Practitioner’s Approach",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/08111146.2026.2754276?af=R",
+     "data": "2026-11-20T06:03:24+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Riviste scientifiche",
+   "nome": "Urban Research & Practice",
+   "pagina": "https://www.tandfonline.com/journals/rurp20",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Center–periphery tensions of data center urbanism: territorial politics across three development phases in South Korea",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/17535069.2026.2772542?af=R",
+     "data": "2026-12-07T06:04:28+00:00"
+    },
+    {
+     "titolo": "Data centre spatialities: new hope for peripheral locations?",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/17535069.2026.2773077?af=R",
+     "data": "2026-12-04T05:39:05+00:00"
+    },
+    {
+     "titolo": "Everyday practices and temporalities of informal sector entrepreneurship in South Africa’s informal settlements",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/17535069.2026.2771815?af=R",
+     "data": "2026-12-01T08:56:02+00:00"
+    },
+    {
+     "titolo": "Governing data center development in metropolitan areas: emerging planning responses in Milan",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/17535069.2026.2767798?af=R",
+     "data": "2026-11-26T04:55:59+00:00"
+    },
+    {
+     "titolo": "Cross-sector collaboration in mixed-income initiatives: understanding barriers and facilitators to collaboration and policy implementation in the Choice Neighborhoods Initiative (CNI) in St. Louis, Missouri",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/17535069.2026.2766879?af=R",
+     "data": "2026-11-26T04:47:55+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Riviste scientifiche",
+   "nome": "Territory, Politics, Governance",
+   "pagina": "https://www.tandfonline.com/journals/rtpg20",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Spatial Variation in Online Attention to Nighttime Tourism Areas in the Middle Yangtze Urban Agglomeration, China",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/00330124.2026.2765900?af=R",
+     "data": "2026-12-10T09:05:50+00:00"
+    },
+    {
+     "titolo": "Editors’ Note of Appreciation",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/00330124.2026.2762714?af=R",
+     "data": "2026-12-07T03:04:25+00:00"
+    },
+    {
+     "titolo": "Rethinking and Adapting Community-Based International Research with Virtual Methods: Lessons and Future Possibilities",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/00330124.2026.2754818?af=R",
+     "data": "2026-11-18T08:15:19+00:00"
+    },
+    {
+     "titolo": "Im/Mobility Pathways of Skilled U.S. Migrants in China",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/00330124.2026.2752491?af=R",
+     "data": "2026-11-16T03:30:57+00:00"
+    },
+    {
+     "titolo": "Green Spaces in Private Universities in Southwestern Nigeria: A Multicampus GIS and Survey Assessment",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/00330124.2026.2749102?af=R",
+     "data": "2026-10-29T07:45:09+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Riviste scientifiche",
+   "nome": "tandf: The AAG Review of Books: Table of Contents",
+   "pagina": "https://www.tandfonline.com/journals/rrob20",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Landkeeping: Restoring Indigenous Fire Stewardship and Ecological Partnerships",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/2325548X.2026.2764859?af=R",
+     "data": "2026-12-10T09:57:54+00:00"
+    },
+    {
+     "titolo": "Pathways to Utopia: Time and Transformation in the Landless Workers Movement of Brazil",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/2325548X.2026.2760233?af=R",
+     "data": "2026-12-10T08:16:17+00:00"
+    },
+    {
+     "titolo": "Displacing Territory: Syrian and Palestinian Refugees in Jordan",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/2325548X.2026.2754215?af=R",
+     "data": "2026-11-16T08:06:16+00:00"
+    },
+    {
+     "titolo": "The Injustice of Property: Homeless Encampments and the Limits of Liberalism",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/2325548X.2026.2743572?af=R",
+     "data": "2026-10-26T07:58:59+00:00"
+    },
+    {
+     "titolo": "A History of Roads in 100 Maps",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/2325548X.2026.2743564?af=R",
+     "data": "2026-10-22T11:51:12+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Riviste scientifiche",
+   "nome": "tandf: GeoHumanities: Table of Contents",
+   "pagina": "https://www.tandfonline.com/journals/rgeo20",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Editorial Board EOV",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/2373566X.2026.2767592?af=R",
+     "data": "2026-12-08T09:24:03+00:00"
+    },
+    {
+     "titolo": "Editors’ Note of Appreciation",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/2373566X.2026.2767578?af=R",
+     "data": "2026-12-08T09:24:03+00:00"
+    },
+    {
+     "titolo": "Storytelling, Zines, and Planetary Hope: Envisioning Plural Futures in a Climate-Changed World",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/2373566X.2026.2751504?af=R",
+     "data": "2026-11-16T10:12:09+00:00"
+    },
+    {
+     "titolo": "Creativity, Ethics, and Stanislavski’s System for Creating Affect and Emotion",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/2373566X.2026.2751503?af=R",
+     "data": "2026-11-16T10:02:18+00:00"
+    },
+    {
+     "titolo": "Blasting the Mountain: A Visual-Material Archive of Landscape Controversy in the Himalayas",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/2373566X.2026.2750556?af=R",
+     "data": "2026-11-04T07:09:34+00:00"
+    }
+   ]
   }
  ]
 }

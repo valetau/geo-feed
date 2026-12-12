@@ -2,82 +2,142 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
-<title>geo-feed</title>
+<title>GEO FEED</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
-:root{--bg:#0c0f0c;--fg:#b8e6b8;--dim:#6b8f6b;--acc:#ffd866;--box:#223022}
-@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6f8f4;--fg:#1d3a1d;--dim:#5d7a5d;--acc:#9a5b00;--box:#cfdccf}}
-:root[data-theme="light"]{--bg:#f6f8f4;--fg:#1d3a1d;--dim:#5d7a5d;--acc:#9a5b00;--box:#cfdccf}
-:root[data-theme="dark"]{--bg:#0c0f0c;--fg:#b8e6b8;--dim:#6b8f6b;--acc:#ffd866;--box:#223022}
+:root{color-scheme:dark;--bg:#0d1117;--fg:#d9dee3;--dim:#8b949e;--title:#F0E442;--sec:#E69F00;--src:#56B4E9;--box:#30363d;--del:#E8743B}
+*{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:13px/1.5 ui-monospace,Menlo,Consolas,"Courier New",monospace}
-main{max-width:720px;margin:0 auto;padding:14px 16px 40px}
+main{max-width:760px;margin:0 auto;padding:16px 16px 48px}
 a{color:inherit;text-decoration:none}
-a:hover{color:var(--acc)}
+a:hover{color:var(--title)}
 .d{color:var(--dim)}
-h2{font-size:13px;font-weight:normal;color:var(--acc);margin:26px 0 8px;padding-bottom:3px;border-bottom:1px solid var(--box);text-transform:uppercase;letter-spacing:.04em}
-.src{margin:0 0 12px}
-.src>a{color:var(--dim)}
+h1{margin:0 0 2px;font-size:20px;letter-spacing:.14em;color:var(--title)}
+#bar{position:sticky;top:0;background:var(--bg);padding:10px 0 8px;z-index:5;border-bottom:1px solid var(--box)}
+.pill{display:inline-block;margin:0 6px 6px 0;padding:1px 11px;border:1px solid var(--sec);border-radius:999px;background:none;color:var(--sec);font:inherit;font-size:12px;cursor:pointer}
+.pill:hover,.pill:focus-visible{background:var(--sec);color:var(--bg);outline:none}
+.pill i{font-style:normal;opacity:.8}
+input{width:60%;background:transparent;border:0;border-bottom:1px solid var(--box);color:var(--fg);font:inherit;outline:none;padding:2px 0}
+input:focus{border-bottom-color:var(--src)}
+#rip{background:none;border:0;color:var(--dim);font:inherit;cursor:pointer;padding:0;margin-left:10px;text-decoration:underline}
+details{margin-top:18px;scroll-margin-top:84px}
+summary{list-style:none;cursor:pointer;color:var(--sec);text-transform:uppercase;letter-spacing:.04em;padding-bottom:3px;border-bottom:1px solid var(--box)}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"▾ "}
+details:not([open])>summary::before{content:"▸ "}
+.src{margin:10px 0 0}
+.sh{color:var(--src)}
+.sh a:hover{color:var(--title)}
+.ic{margin-right:6px}
+.x{background:none;border:0;color:var(--dim);font:inherit;cursor:pointer;margin-left:8px;padding:0 4px}
+.x:hover,.x:focus-visible{color:var(--del);outline:none}
 .row{display:grid;grid-template-columns:5.5em 1fr;gap:0 10px}
 .row .d{font-variant-numeric:tabular-nums}
-input{width:60%;background:transparent;border:0;border-bottom:1px solid var(--box);color:var(--fg);font:inherit;outline:none;padding:2px 0}
-button{background:none;border:1px solid var(--box);color:var(--dim);font:inherit;cursor:pointer;float:right;padding:0 8px}
 </style>
 </head>
 <body>
 <main>
-<button id="t" type="button">tema</button>
-<div class="d">geo-feed — fonti ufficiali</div>
+<h1>GEO FEED</h1>
 <div class="d" id="up">caricamento…</div>
-<div style="margin-top:8px"><span class="d">filtra:</span> <input id="q" placeholder="es. clima, istat" autocomplete="off"></div>
+<div id="bar"><div id="nav"></div></div>
+<div style="margin-top:10px"><span class="d">filtra:</span> <input id="q" placeholder="es. clima, istat" autocomplete="off"><button id="rip" type="button" hidden></button></div>
 <div id="out"></div>
 </main>
 <script>
-var DATA=null;
-function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e}
-function fmt(s){if(!s)return"--/--/--";var d=new Date(s);return d.toLocaleDateString("it-IT",{day:"2-digit",month:"2-digit",year:"2-digit"})}
-function draw(f){
-  var out=document.getElementById("out");out.textContent="";
-  if(!DATA)return;
-  var temi={},ordine=[];
+var DATA=null,ICON={},ST=load();
+var POOL="◉◈◆◇▣▤▦▧▨▩✦✧✪❖⌘☼☁☂⚑⚐✎✉☰⌂⚓⚙☘♦♣✿❂⌖⌬⎈⏣⬡⬢△▽◐◑◒◓◬◭◮▲▼◀▶✚✜✣✤✥❋✱☉☽♁⊕⊗⊞".split("");
+var RULES=[
+ [/carto|mappa|\bmap|gis|igm|geodes/i,"⌖"],
+ [/nasa|space|earth|observ|copernic/i,"☼"],
+ [/ipcc|clim|ispra|ambient|environment/i,"☁"],
+ [/istat|eurostat|dati|data/i,"▦"],
+ [/esri/i,"⬡"],
+ [/anthrop|human|communit|social/i,"♣"],
+ [/hous|urban|city|citt|rural|landscape|local|planning|territor/i,"⌂"],
+ [/aag|rgs|geograph|societ|eugeo|igu|agei/i,"◉"],
+ [/wiley|rivista|journal/i,"✎"]
+];
+function load(){try{var s=JSON.parse(localStorage.getItem("geofeed")||"{}");return{hidden:s.hidden||[],closed:s.closed||[]}}catch(e){return{hidden:[],closed:[]}}}
+function save(){try{localStorage.setItem("geofeed",JSON.stringify(ST))}catch(e){}}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
+function fmt(s){if(!s)return"--/--/--";return new Date(s).toLocaleDateString("it-IT",{day:"2-digit",month:"2-digit",year:"2-digit"})}
+function assign(){
+  var used={};
   DATA.fonti.forEach(function(s){
-    var testo=(s.tema+" "+s.nome+" "+s.articoli.map(function(a){return a.titolo}).join(" ")).toLowerCase();
-    if(testo.indexOf(f)<0)return;
-    if(!temi[s.tema]){temi[s.tema]=[];ordine.push(s.tema)}
-    temi[s.tema].push(s);
-  });
-  if(!ordine.length){out.appendChild(el("p","d","nessun risultato"));return}
-  ordine.forEach(function(t){
-    out.appendChild(el("h2","",t));
-    temi[t].forEach(function(s){
-      var box=el("div","src");
-      var h=el("a","",s.nome+" ↗");h.href=s.pagina;h.target="_blank";h.rel="noopener";
-      box.appendChild(h);
-      if(!s.articoli.length){
-        box.appendChild(el("div","d","feed non disponibile: apri il sito"));
-      }
-      s.articoli.forEach(function(a){
-        var r=el("div","row");
-        r.appendChild(el("span","d",fmt(a.data)));
-        var l=el("a","",a.titolo||a.link);l.href=a.link;l.target="_blank";l.rel="noopener";
-        r.appendChild(l);box.appendChild(r);
-      });
-      out.appendChild(box);
-    });
+    var c=null,txt=s.nome+" "+s.tema;
+    for(var i=0;i<RULES.length;i++){if(RULES[i][0].test(txt)&&!used[RULES[i][1]]){c=RULES[i][1];break}}
+    if(!c){c=POOL.filter(function(p){return!used[p]})[0]||"•"}
+    used[c]=1;ICON[s.pagina]=c;
   });
 }
+function draw(){
+  var f=document.getElementById("q").value.toLowerCase();
+  var out=document.getElementById("out"),nav=document.getElementById("nav");
+  out.textContent="";nav.textContent="";
+  var temi=[],map={};
+  DATA.fonti.forEach(function(s){
+    if(!map[s.tema]){map[s.tema]={nome:s.tema,idx:temi.length,fonti:[]};temi.push(map[s.tema])}
+    if(ST.hidden.indexOf(s.pagina)>-1)return;
+    var testo=(s.tema+" "+s.nome+" "+s.articoli.map(function(a){return a.titolo}).join(" ")).toLowerCase();
+    if(testo.indexOf(f)<0)return;
+    map[s.tema].fonti.push(s);
+  });
+  var rip=document.getElementById("rip");
+  rip.hidden=!ST.hidden.length;
+  rip.textContent="↺ ripristina "+ST.hidden.length+" fonti nascoste";
+  var shown=0;
+  temi.forEach(function(t){
+    if(!t.fonti.length)return;
+    shown++;
+    var id="sez-"+t.idx;
+    var p=el("button","pill",t.nome+" ");p.type="button";
+    p.appendChild(el("i","","("+t.fonti.length+")"));
+    p.onclick=function(){
+      var d=document.getElementById(id);d.open=true;
+      d.scrollIntoView({behavior:"smooth",block:"start"});
+    };
+    nav.appendChild(p);
+    var d=document.createElement("details");d.id=id;
+    d.open=f!==""||ST.closed.indexOf(t.nome)<0;
+    d.addEventListener("toggle",function(){
+      if(document.getElementById("q").value!=="")return;
+      var i=ST.closed.indexOf(t.nome);
+      if(d.open&&i>-1)ST.closed.splice(i,1);
+      if(!d.open&&i<0)ST.closed.push(t.nome);
+      save();
+    });
+    d.appendChild(el("summary","",t.nome));
+    t.fonti.forEach(function(s){
+      var box=el("div","src"),h=el("div","sh");
+      h.appendChild(el("span","ic",ICON[s.pagina]+"\uFE0E"));
+      var a=el("a","",s.nome);a.href=s.pagina;a.target="_blank";a.rel="noopener";
+      h.appendChild(a);
+      var x=el("button","x","✕");x.type="button";
+      x.title="Nascondi questa fonte";x.setAttribute("aria-label","Nascondi "+s.nome);
+      x.onclick=function(){ST.hidden.push(s.pagina);save();draw()};
+      h.appendChild(x);box.appendChild(h);
+      if(!s.articoli.length)box.appendChild(el("div","d","feed non disponibile: apri il sito"));
+      s.articoli.forEach(function(ar){
+        var r=el("div","row");
+        r.appendChild(el("span","d",fmt(ar.data)));
+        var l=el("a","",ar.titolo||ar.link);l.href=ar.link;l.target="_blank";l.rel="noopener";
+        r.appendChild(l);box.appendChild(r);
+      });
+      d.appendChild(box);
+    });
+    out.appendChild(d);
+  });
+  if(!shown)out.appendChild(el("p","d","nessun risultato"));
+}
 fetch("notizie.json?"+Date.now()).then(function(r){return r.json()}).then(function(j){
-  DATA=j;
+  DATA=j;assign();
   document.getElementById("up").textContent="ultimo aggiornamento: "+new Date(j.aggiornato).toLocaleString("it-IT");
-  draw("");
+  draw();
 }).catch(function(){
   document.getElementById("up").textContent="Nessun dato ancora. Avvia l’aggiornamento da GitHub (Actions → Run workflow).";
 });
-document.getElementById("q").addEventListener("input",function(e){draw(e.target.value.toLowerCase())});
-document.getElementById("t").addEventListener("click",function(){
-  var r=document.documentElement,l=matchMedia("(prefers-color-scheme:light)").matches;
-  var cur=r.getAttribute("data-theme")||(l?"light":"dark");
-  r.setAttribute("data-theme",cur==="dark"?"light":"dark");
-});
+document.getElementById("q").addEventListener("input",function(){if(DATA)draw()});
+document.getElementById("rip").addEventListener("click",function(){ST.hidden=[];save();draw()});
 </script>
 </body>
 </html>

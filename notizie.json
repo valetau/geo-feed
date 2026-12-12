@@ -1,142 +1,36 @@
 {
- "aggiornato": "2026-12-12T16:09:26.166776+00:00",
+ "aggiornato": "2026-12-12T21:17:33.992315+00:00",
  "fonti": [
-  {
-   "tema": "Geografia accademica italiana",
-   "nome": "SGI",
-   "pagina": "https://societageografica.net/wp/2025/10/10/tutte-le-news/",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "La Comunità Europea – Carte geografiche, Servizio stampa e informazione della comunità europea, Bruxelles, Lussemburgo, 1962",
-     "link": "https://societageografica.net/wp/2026/12/11/la-comunita-europea-carte-geografiche-servizio-stampa-e-informazione-della-comunita-europea-bruxelles-lussemburgo-1962/",
-     "data": "2026-12-11T08:21:03+00:00"
-    },
-    {
-     "titolo": "“I saperi dei casari del Lazio, tradizioni e pratiche sonore sulle vie della transumanza” – Martedì 15 dicembre 2026 ore 9:30",
-     "link": "https://societageografica.net/wp/2026/12/10/i-saperi-dei-casari-del-lazio-tradizioni-e-pratiche-sonore-sulle-vie-della-transumanza-martedi-15-dicembre-2026-ore-930/",
-     "data": "2026-12-10T08:14:50+00:00"
-    },
-    {
-     "titolo": "Rivedi l’evento – Il Circolo del Libro e delle Geografie – “Alla scoperta del mondo de lo Hobbit di J.R.R. Tolkien”",
-     "link": "https://societageografica.net/wp/2026/12/10/il-circolo-del-libro-e-delle-geografie-alla-scoperta-del-mondo-de-lo-hobbit-di-j-r-r-tolkien-giovrdi-3-dicembre-ore-1700/",
-     "data": "2026-12-10T08:13:36+00:00"
-    },
-    {
-     "titolo": "Festival SUD! Il Mezzogiorno italiano attraverso lo sguardo del cinema antropologico ed etnografico",
-     "link": "https://societageografica.net/wp/2026/12/09/festival-sud-il-mezzogiorno-italiano-attraverso-lo-sguardo-del-cinema-antropologico-ed-etnografico/",
-     "data": "2026-12-09T08:49:41+00:00"
-    },
-    {
-     "titolo": "Rapporto Annuale della SGI",
-     "link": "https://societageografica.net/wp/2026/12/08/rapporto-annuale-della-sgi-new-estore/",
-     "data": "2026-12-08T17:27:14+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Geografia accademica italiana",
-   "nome": "AGeI",
-   "pagina": "https://www.ageiweb.it/",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "“Did Italy’s €1 homes scheme really save its dying villages?” – Deutsche Welle / Focus on Europe (29 novembre 2026)",
-     "link": "https://www.ageiweb.it/geografi-e-geografe-nei-media/did-italys-e1-homes-scheme-really-save-its-dying-villages-deutsche-welle-focus-on-europe-29-novembre-2026/",
-     "data": "2026-12-11T10:42:55+00:00"
-    },
-    {
-     "titolo": "Call for Abstract “TRANSACTION” Special Issue Small Towns",
-     "link": "https://www.ageiweb.it/eventi-e-info-per-newsletter/call-for-abstract-transaction-special-issue-small-towns/",
-     "data": "2026-12-11T10:39:51+00:00"
-    },
-    {
-     "titolo": "Canale YouTube Master GIScience TV",
-     "link": "https://www.ageiweb.it/eventi-e-info-per-newsletter/canale-youtube-master-giscience-tv/",
-     "data": "2026-12-11T10:35:41+00:00"
-    },
-    {
-     "titolo": "Call for Papers: RGS-IBG Annual International Conference 2027",
-     "link": "https://www.ageiweb.it/eventi-e-info-per-newsletter/call-for-papers-rgs-ibg-annual-international-conference-2027/",
-     "data": "2026-12-11T10:30:58+00:00"
-    },
-    {
-     "titolo": "Presentazione del progetto “I saperi dei casari del Lazio.  Tradizioni e pratiche sonore sulle vie della transumanza” (Roma, 15 dicembre 2026)",
-     "link": "https://www.ageiweb.it/eventi-e-info-per-newsletter/presentazione-del-progetto-i-saperi-dei-casari-del-lazio-tradizioni-e-pratiche-sonore-sulle-vie-della-transumanza-roma-15-dicembre-2026/",
-     "data": "2026-12-11T10:28:22+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Geografia accademica italiana",
-   "nome": "CISGE",
-   "pagina": "https://www.cisge.it/category/ultime-notizie/",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Evento  “I saperi dei casari del Lazio”, Roma, 15 dicembre 2026",
-     "link": "https://www.cisge.it/evento-i-saperi-dei-casari-del-lazio-roma-15-dicembre-2026/",
-     "data": "2026-12-02T15:54:34+00:00"
-    },
-    {
-     "titolo": "Seminario “Fino all’ultima goccia. Cartografia, diritto e cittadinanza attiva per il bacino del Sarno”, Salerno, 9 dicembre 2026",
-     "link": "https://www.cisge.it/seminario-fino-allultima-goccia-cartografia-diritto-e-cittadinanza-attiva-per-il-bacino-del-sarno-salerno-9-dicembre-2026/",
-     "data": "2026-12-02T12:39:53+00:00"
-    },
-    {
-     "titolo": "Convocazione Assemblee ordinaria CISGE 2026",
-     "link": "https://www.cisge.it/convocazione-assemblee-ordinaria-cisge-2026/",
-     "data": "2026-12-02T08:17:41+00:00"
-    },
-    {
-     "titolo": "Convegno “Semper Kant”, Milano, 3 dicembre 2026",
-     "link": "https://www.cisge.it/convegno-semper-kant-milano-3-dicembre-2026/",
-     "data": "2026-11-27T07:15:59+00:00"
-    },
-    {
-     "titolo": "Cerimonia “Premio Federica Letizia Cavallo”, Padova, 4 dicembre 2026",
-     "link": "https://www.cisge.it/cerimonia-premio-federica-letizia-cavallo-padova-4-dicembre-2026/",
-     "data": "2026-11-26T07:10:18+00:00"
-    }
-   ]
-  },
   {
    "tema": "Geografia internazionale",
    "nome": "AAG",
-   "pagina": "https://www.aag.org/content-type/news/",
-   "stato": "nofeed",
-   "articoli": []
-  },
-  {
-   "tema": "Geografia internazionale",
-   "nome": "IGU",
-   "pagina": "https://igu-online.org/",
+   "pagina": "https://news.aag.org/",
    "stato": "ok",
    "articoli": [
     {
-     "titolo": "2027 IGU Thematic Conference, Paris, France: Call for papers opens",
-     "link": "https://igu-online.org/2027-igu-thematic-conference-paris-france-call-for-papers-opens/",
-     "data": "2026-11-25T07:31:36+00:00"
+     "titolo": "AAG Welcomes New Communities",
+     "link": "https://www.aag.org/aag-welcomes-new-communities/",
+     "data": "2026-12-10T20:01:07+00:00"
     },
     {
-     "titolo": "2026: 3rd International Geographical Union (IGU) Executive Committee (EC) meeting, Kathmandu, Nepal",
-     "link": "https://igu-online.org/3rd-international-geographical-union-igu-executive-committee-ec-meeting-kathmandu-nepal/",
-     "data": "2026-11-25T07:25:34+00:00"
+     "titolo": "New Books for Geographers: Winter 2026",
+     "link": "https://www.aag.org/new-books-for-geographers-winter-2026/",
+     "data": "2026-12-08T18:49:14+00:00"
     },
     {
-     "titolo": "Nominations for IGU MGSC Awards 2026",
-     "link": "https://igu-online.org/nominations-for-igu-mgsc-awards-2026/",
-     "data": "2026-10-15T07:31:24+00:00"
+     "titolo": "2027 AAG Awards Recognition",
+     "link": "https://www.aag.org/2027-aag-awards-recognition/",
+     "data": "2026-11-30T14:53:38+00:00"
     },
     {
-     "titolo": "IGU Thematic Conference 2027: Session Proposal Submission deadline extended till 30th October, 2026",
-     "link": "https://igu-online.org/igu-thematic-conference-2027-session-proposal-submission-deadline-extended-till-30th-october-2026/",
-     "data": "2026-10-06T04:54:08+00:00"
+     "titolo": "Straits: Social Connection Despite Separation",
+     "link": "https://www.aag.org/straits-social-connection-despite-separation/",
+     "data": "2026-11-12T23:53:24+00:00"
     },
     {
-     "titolo": "Announcement: The IGU Seminar on Geodiversity from Geographical Perspectives 2026, 6th October 2026",
-     "link": "https://igu-online.org/announcement-the-igu-seminar-on-geodiversity-from-geographical-perspectives-2026-6th-october-2026/",
-     "data": "2026-10-02T13:25:43+00:00"
+     "titolo": "The Geography of Wildfire",
+     "link": "https://www.aag.org/the-geography-of-wildfire/",
+     "data": "2026-11-02T20:29:14+00:00"
     }
    ]
   },
@@ -155,10 +49,109 @@
   },
   {
    "tema": "Geografia internazionale",
-   "nome": "RGS-IBG",
-   "pagina": "https://www.rgs.org/about-us/news",
+   "nome": "RGS-IBG – news",
+   "pagina": "https://www.rgs.org/about-us/our-work/latest-news",
    "stato": "nofeed",
    "articoli": []
+  },
+  {
+   "tema": "Geografia internazionale",
+   "nome": "RGS-IBG – rivista 1475-4959",
+   "pagina": "https://onlinelibrary.wiley.com/journal/14754959",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Rethinking Women's Public Safety as Care in Spaces of Hyperunsafety",
+     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/geoj.70149?af=R",
+     "data": "2026-12-12T08:27:52+00:00"
+    },
+    {
+     "titolo": "The Enhanced Games: From Sporting Spectacle to Unequal Geographies of Future Enhanced Sport",
+     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/geoj.70151?af=R",
+     "data": "2026-12-07T06:45:01+00:00"
+    },
+    {
+     "titolo": "Language and Migration: Lost in Translation",
+     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/geoj.70148?af=R",
+     "data": "2026-11-28T04:44:25+00:00"
+    },
+    {
+     "titolo": "Teaching Under Censorship: Learning From Anti‐Surveillance and Anti‐Racist Activism",
+     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/geoj.70147?af=R",
+     "data": "2026-11-28T04:40:16+00:00"
+    },
+    {
+     "titolo": "Surrounding the Walls: Peripheral Urbanisation and the Dynamics of Informal Economy Near the Kilinto Special Economic Zone, Ethiopia",
+     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/geoj.70146?af=R",
+     "data": "2026-11-28T04:24:50+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Geografia internazionale",
+   "nome": "RGS-IBG – rivista 1475-5661",
+   "pagina": "https://onlinelibrary.wiley.com/journal/14755661",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Umbrography: Shadow Photography and the Politics of Urban in/Visibility",
+     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/tran.70117?af=R",
+     "data": "2026-12-10T13:16:59+00:00"
+    },
+    {
+     "titolo": "Anticolonial Liaisings: Building Allyship as a Geographical Concept in Transnational Networks of Radical Solidarity (1940s–1970s)",
+     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/tran.70118?af=R",
+     "data": "2026-12-03T10:38:22+00:00"
+    },
+    {
+     "titolo": "The City Multiple: Comparing Geographies of Digital Visibility Across Google Maps, Instagram, Facebook and TikTok",
+     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/tran.70116?af=R",
+     "data": "2026-11-26T05:37:35+00:00"
+    },
+    {
+     "titolo": "Discretion and Transparency in the Digitalising State: Geographies of Decision‐Making in a Mexican Municipality",
+     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/tran.70112?af=R",
+     "data": "2026-11-24T11:55:22+00:00"
+    },
+    {
+     "titolo": "Ambiguous Proximity: The Emergence of Hyperlocal Geographies of Care During the COVID‐19 Pandemic",
+     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/tran.70114?af=R",
+     "data": "2026-11-24T05:25:51+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Geografia internazionale",
+   "nome": "RGS-IBG – rivista 1475-4762",
+   "pagina": "https://onlinelibrary.wiley.com/journal/14754762",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Radical Geographies: Making Time and Space for Solidarity and Friendship Within and Beyond the Academy",
+     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/area.70174?af=R",
+     "data": "2026-12-12T08:10:30+00:00"
+    },
+    {
+     "titolo": "Negotiating Situated Ethics in China's Surveilled Digital and Physical Spaces",
+     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/area.70171?af=R",
+     "data": "2026-12-03T06:12:22+00:00"
+    },
+    {
+     "titolo": "Sensible Exclusions: Everyday Geographies of ‘Not‐Quite’ Far‐Right Mainstreaming in Tyneside",
+     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/area.70172?af=R",
+     "data": "2026-12-03T06:11:17+00:00"
+    },
+    {
+     "titolo": "Tracing the Roots of Civic Geographies Through Area, 1970–2015",
+     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/area.70169?af=R",
+     "data": "2026-11-26T07:12:20+00:00"
+    },
+    {
+     "titolo": "Atmospheric Borders",
+     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/area.70163?af=R",
+     "data": "2026-11-14T09:41:50+00:00"
+    }
+   ]
   },
   {
    "tema": "Divulgazione ed esplorazione",
@@ -168,98 +161,222 @@
    "articoli": []
   },
   {
-   "tema": "Divulgazione ed esplorazione",
-   "nome": "National Geographic Italia",
-   "pagina": "https://www.nationalgeographic.it/",
-   "stato": "nofeed",
-   "articoli": []
-  },
-  {
-   "tema": "Divulgazione ed esplorazione",
-   "nome": "Obiettivo Terra",
-   "pagina": "https://askanews.it/2026/12/11/obiettivo-terra-2027-al-via-iscrizione-a-concorso-fotografico/",
-   "stato": "nofeed",
-   "articoli": []
-  },
-  {
    "tema": "Dati territoriali, GIS e cartografia",
    "nome": "ISTAT",
    "pagina": "https://www.istat.it/comunicati-stampa/",
-   "stato": "nofeed",
-   "articoli": []
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Concorso pubblico a 54 posti di ricercatore di III livello professionale a tempo indeterminato (cod",
+     "link": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-54-posti-di-ricercatore-di-iii-livello-professionale-a-tempo-indeterminato-cod-ric-iii-2025/",
+     "data": "2026-12-11T13:45:24+00:00"
+    },
+    {
+     "titolo": "Le esportazioni delle Regioni italiane – III trimestre 2026",
+     "link": "https://www.istat.it/comunicato-stampa/le-esportazioni-delle-regioni-italiane-iii-trimestre-2026/",
+     "data": "2026-12-11T11:00:25+00:00"
+    },
+    {
+     "titolo": "Il mercato del lavoro – III trimestre 2026",
+     "link": "https://www.istat.it/comunicato-stampa/il-mercato-del-lavoro-iii-trimestre-2026/",
+     "data": "2026-12-11T10:00:05+00:00"
+    },
+    {
+     "titolo": "Produzione industriale – Ottobre 2026",
+     "link": "https://www.istat.it/comunicato-stampa/produzione-industriale-ottobre-2026/",
+     "data": "2026-12-11T09:00:24+00:00"
+    },
+    {
+     "titolo": "Concorso pubblico a 46 posti  di tecnologo di III livello professionale a tempo indeterminato (cod",
+     "link": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-46-posti-di-tecnologo-di-iii-livello-professionale-a-tempo-indeterminato-cod-tec-iii-2025/",
+     "data": "2026-12-11T07:15:00+00:00"
+    }
+   ]
   },
   {
    "tema": "Dati territoriali, GIS e cartografia",
    "nome": "IGM",
-   "pagina": "https://www.igmi.org/",
-   "stato": "nofeed",
-   "articoli": []
+   "pagina": "https://igmi.esercito.difesa.it/",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Sospensione delle visite guidate per le festività natalizie",
+     "link": "https://igmi.esercito.difesa.it/notizie/sospensione-delle-visite-guidate-per-le-festivita-natalizie/",
+     "data": "2026-11-27T08:33:07+00:00"
+    },
+    {
+     "titolo": "Albo fornitori IGM: pubblicate le nuove modalità e regole di iscrizione",
+     "link": "https://igmi.esercito.difesa.it/notizie/albo-fornitori-igm-pubblicate-le-nuove-modalita-e-regole-di-iscrizione/",
+     "data": "2026-10-21T14:41:37+00:00"
+    },
+    {
+     "titolo": "Verto On Line: nuove modalità di accesso dal 1 novembre 2026",
+     "link": "https://igmi.esercito.difesa.it/notizie/verto-on-line-nuove-modalita-di-accesso-dal-1-novembre-2026/",
+     "data": "2026-10-07T09:43:18+00:00"
+    },
+    {
+     "titolo": "Sono un dipendente del Ministero della Difesa. Mi sono registrato senza utilizzare la tessera CMD. Come posso usufruire degli sconti?",
+     "link": "https://igmi.esercito.difesa.it/faq/sono-un-dipendente-del-ministero-della-difesa-mi-sono-registrato-senza-utilizzare-la-tessera-cmd-come-posso-usufruire-degli-sconti/",
+     "data": "2026-09-02T08:19:55+00:00"
+    },
+    {
+     "titolo": "Sono un dipendente del Ministero della Difesa. Come posso registrarmi per usufruire degli sconti?",
+     "link": "https://igmi.esercito.difesa.it/faq/sono-un-dipendente-del-ministero-della-difesa-come-posso-registrarmi-per-usufruire-degli-sconti/",
+     "data": "2026-09-02T08:03:24+00:00"
+    }
+   ]
   },
   {
    "tema": "Dati territoriali, GIS e cartografia",
-   "nome": "Copernicus",
-   "pagina": "https://www.copernicus.eu/en/news",
-   "stato": "nofeed",
-   "articoli": []
-  },
-  {
-   "tema": "Dati territoriali, GIS e cartografia",
-   "nome": "Eurostat GISCO",
-   "pagina": "https://ec.europa.eu/eurostat/web/gisco",
-   "stato": "nofeed",
-   "articoli": []
+   "nome": "Eurostat – dataset",
+   "pagina": "https://ec.europa.eu/eurostat",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Service producer prices",
+     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/teiis721",
+     "data": "2026-12-12T10:00:00+00:00"
+    },
+    {
+     "titolo": "Building permits - monthly data",
+     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/teiis550",
+     "data": "2026-12-12T10:00:00+00:00"
+    },
+    {
+     "titolo": "Labour input in construction",
+     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/teiis521",
+     "data": "2026-12-12T10:00:00+00:00"
+    },
+    {
+     "titolo": "Production in construction",
+     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/teiis500",
+     "data": "2026-12-12T10:00:00+00:00"
+    },
+    {
+     "titolo": "Labour input - total industry (excluding construction)",
+     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/teiis400",
+     "data": "2026-12-12T10:00:00+00:00"
+    }
+   ]
   },
   {
    "tema": "Dati territoriali, GIS e cartografia",
    "nome": "Esri",
    "pagina": "https://www.esri.com/about/newsroom/",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Overview",
+     "link": "https://www.esri.com/about/newsroom/overview",
+     "data": ""
+    }
+   ]
+  },
+  {
+   "tema": "Dati territoriali, GIS e cartografia",
+   "nome": "EU Space",
+   "pagina": "https://eu-space.europa.eu/",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Copernicus Sentinel-3C satellite delivers its first views of Earth",
+     "link": "https://eu-space.europa.eu/news/copernicus-sentinel-3c-satellite-delivers-its-first-views-earth",
+     "data": "2026-10-07T22:00:00+00:00"
+    },
+    {
+     "titolo": "Countdown to Launch: Copernicus Sentinel-3C Takes Flight on 14 September",
+     "link": "https://eu-space.europa.eu/news/countdown-launch-copernicus-sentinel-3c-takes-flight-14-september",
+     "data": "2026-07-29T22:00:00+00:00"
+    },
+    {
+     "titolo": "OBSERVER: How the Copernicus Land Monitoring Service helps protect rangelands",
+     "link": "https://eu-space.europa.eu/news/observer-how-copernicus-land-monitoring-service-helps-protect-rangelands",
+     "data": "2026-06-10T22:00:00+00:00"
+    },
+    {
+     "titolo": "OBSERVER: CORINE Land Cover, a key input to many Copernicus Services",
+     "link": "https://eu-space.europa.eu/news/observer-corine-land-cover-key-input-many-copernicus-services",
+     "data": "2026-06-03T22:00:00+00:00"
+    },
+    {
+     "titolo": "OBSERVER: ESOTC 2025 — Record heat, melting ice, and a continent under pressure",
+     "link": "https://eu-space.europa.eu/news/observer-esotc-2025-record-heat-melting-ice-and-continent-under-pressure",
+     "data": "2026-05-06T22:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Clima, ambiente e geografia fisica",
+   "nome": "NASA Science",
+   "pagina": "https://science.nasa.gov/",
    "stato": "nofeed",
    "articoli": []
   },
   {
    "tema": "Clima, ambiente e geografia fisica",
    "nome": "NASA Earth Observatory",
-   "pagina": "https://earthobservatory.nasa.gov/",
+   "pagina": "https://science.nasa.gov/earth/earth-observatory/",
    "stato": "nofeed",
    "articoli": []
   },
   {
    "tema": "Clima, ambiente e geografia fisica",
-   "nome": "ISPRA",
-   "pagina": "https://www.isprambiente.gov.it/it/news",
+   "nome": "IPCC",
+   "pagina": "https://www.ipcc.ch/news/",
    "stato": "ok",
    "articoli": [
     {
-     "titolo": "Copernicus, Osservazione della Terra e sistemi di conoscenza per l'agricoltura",
-     "link": "https://www.isprambiente.gov.it/it/news/copernicus-osservazione-della-terra-e-sistemi-di-conoscenza-per-lagricoltura",
-     "data": "2026-12-11T15:35:00+00:00"
+     "titolo": "IPCC’s 65th Plenary Session agrees on 2027 activities and budget",
+     "link": "https://www.ipcc.ch/2026/12/04/ipcc-65-agrees-on-2027-activities-and-budget/",
+     "data": "2026-12-04T00:27:34+00:00"
     },
     {
-     "titolo": "Presentazione del Rapporto ASviS sui Territori 2026",
-     "link": "https://www.isprambiente.gov.it/it/news/presentazione-del-rapporto-asvis-sui-territori-2026",
-     "data": "2026-12-11T12:27:00+00:00"
+     "titolo": "IPCC invites experts to review first draft of report on mitigation of climate change",
+     "link": "https://www.ipcc.ch/2026/11/13/ipcc-invites-experts-to-review-first-draft-of-report-on-mitigation-of-climate-change/",
+     "data": "2026-11-13T16:09:03+00:00"
     },
     {
-     "titolo": "Premio De Sanctis per le scienze economiche",
-     "link": "https://www.isprambiente.gov.it/it/news/premio-de-sanctis-per-le-scienze-economiche",
-     "data": "2026-12-11T11:46:37+00:00"
+     "titolo": "IPCC Chair keynote address at COP31 Presidency Event: Science, Solutions and Keeping 1.5°C Within Reach",
+     "link": "https://www.ipcc.ch/2026/11/13/ipcc-chair-jim-skea-keynote-cop31-presidency-event-science-solutions/",
+     "data": "2026-11-13T15:06:51+00:00"
     },
     {
-     "titolo": "Capraia, il mare torna a respirare: rimosse tre reti fantasma dai fondali dell’isola",
-     "link": "https://www.isprambiente.gov.it/it/news/capraia-il-mare-torna-a-respirare-rimosse-tre-reti-fantasma-dai-fondali-dell2019isola",
-     "data": "2026-12-10T13:18:00+00:00"
+     "titolo": "Remarks by the IPCC Chair Jim Skea during the opening of COP31 of the UNFCCC",
+     "link": "https://www.ipcc.ch/2026/11/09/remarks-ipcc-chair-jim-skea-unfccc-cop31/",
+     "data": "2026-11-09T08:50:10+00:00"
     },
     {
-     "titolo": "Executive Master in Finanza sostenibile: presentazione dell’edizione 2026-2027",
-     "link": "https://www.isprambiente.gov.it/it/news/executive-master-in-finanza-sostenibile-presentazione-dell2019edizione-2026-2027",
-     "data": "2026-12-10T12:12:00+00:00"
+     "titolo": "IPCC at COP31",
+     "link": "https://www.ipcc.ch/2026/11/06/ipcc-at-cop31/",
+     "data": "2026-11-06T14:42:04+00:00"
     }
    ]
   },
   {
-   "tema": "Clima, ambiente e geografia fisica",
-   "nome": "IPCC",
-   "pagina": "https://www.ipcc.ch/news/",
+   "tema": "Profili Instagram",
+   "nome": "bcsmaps",
+   "pagina": "https://www.instagram.com/bcsmaps",
+   "stato": "nofeed",
+   "articoli": []
+  },
+  {
+   "tema": "Profili Instagram",
+   "nome": "gis.drone_unipd",
+   "pagina": "https://www.instagram.com/gis.drone_unipd/",
+   "stato": "nofeed",
+   "articoli": []
+  },
+  {
+   "tema": "Profili Instagram",
+   "nome": "theaag",
+   "pagina": "https://www.instagram.com/theaag/",
+   "stato": "nofeed",
+   "articoli": []
+  },
+  {
+   "tema": "Profili Instagram",
+   "nome": "societyforappliedanthro",
+   "pagina": "https://www.instagram.com/societyforappliedanthro/",
    "stato": "nofeed",
    "articoli": []
   }

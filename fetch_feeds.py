@@ -19,24 +19,30 @@ SITE_URL = os.environ.get("SITE_URL", "")
 # feed = ""    -> nessun feed, mostra solo il link
 # feed = "https://..." -> indirizzo del feed scelto da te
 SOURCES = [
-    ("Geografia accademica italiana", "SGI", "https://societageografica.net/wp/2025/10/10/tutte-le-news/", None),
-    ("Geografia accademica italiana", "AGeI", "https://www.ageiweb.it/", None),
-    ("Geografia accademica italiana", "CISGE", "https://www.cisge.it/category/ultime-notizie/", None),
-    ("Geografia internazionale", "AAG", "https://www.aag.org/content-type/news/", None),
-    ("Geografia internazionale", "IGU", "https://igu-online.org/", None),
-    ("Geografia internazionale", "EUGEO", "https://www.eugeo.eu/", None),
-    ("Geografia internazionale", "RGS-IBG", "https://www.rgs.org/about-us/news", None),
-    ("Divulgazione ed esplorazione", "National Geographic", "https://www.nationalgeographic.com/", None),
-    ("Divulgazione ed esplorazione", "National Geographic Italia", "https://www.nationalgeographic.it/", None),
-    ("Divulgazione ed esplorazione", "Obiettivo Terra", "https://askanews.it/2026/12/11/obiettivo-terra-2027-al-via-iscrizione-a-concorso-fotografico/", ""),
-    ("Dati territoriali, GIS e cartografia", "ISTAT", "https://www.istat.it/comunicati-stampa/", None),
-    ("Dati territoriali, GIS e cartografia", "IGM", "https://www.igmi.org/", None),
-    ("Dati territoriali, GIS e cartografia", "Copernicus", "https://www.copernicus.eu/en/news", None),
-    ("Dati territoriali, GIS e cartografia", "Eurostat GISCO", "https://ec.europa.eu/eurostat/web/gisco", None),
-    ("Dati territoriali, GIS e cartografia", "Esri", "https://www.esri.com/about/newsroom/", None),
-    ("Clima, ambiente e geografia fisica", "NASA Earth Observatory", "https://earthobservatory.nasa.gov/", None),
-    ("Clima, ambiente e geografia fisica", "ISPRA", "https://www.isprambiente.gov.it/it/news", None),
-    ("Clima, ambiente e geografia fisica", "IPCC", "https://www.ipcc.ch/news/", None),
+    # --- Geografia internazionale ---
+    ("Geografia internazionale", "AAG", "https://news.aag.org/", "https://news.aag.org/feed/"),
+    ("Geografia internazionale", "EUGEO", "https://www.eugeo.eu/", "https://www.eugeo.eu/?format=feed&type=rss"),
+    ("Geografia internazionale", "RGS-IBG – news", "https://www.rgs.org/about-us/our-work/latest-news", None),
+    ("Geografia internazionale", "RGS-IBG – rivista 1475-4959", "https://onlinelibrary.wiley.com/journal/14754959", "https://onlinelibrary.wiley.com/action/showFeed?jc=14754959&type=etoc&feed=rss"),
+    ("Geografia internazionale", "RGS-IBG – rivista 1475-5661", "https://onlinelibrary.wiley.com/journal/14755661", "https://onlinelibrary.wiley.com/action/showFeed?jc=14755661&type=etoc&feed=rss"),
+    ("Geografia internazionale", "RGS-IBG – rivista 1475-4762", "https://onlinelibrary.wiley.com/journal/14754762", "https://onlinelibrary.wiley.com/action/showFeed?jc=14754762&type=etoc&feed=rss"),
+    # --- Divulgazione ed esplorazione ---
+    ("Divulgazione ed esplorazione", "National Geographic", "https://www.nationalgeographic.com/", "http://news.nationalgeographic.com/index.rss"),
+    # --- Dati territoriali, GIS e cartografia ---
+    ("Dati territoriali, GIS e cartografia", "ISTAT", "https://www.istat.it/comunicati-stampa/", "https://www.istat.it/feed/"),
+    ("Dati territoriali, GIS e cartografia", "IGM", "https://igmi.esercito.difesa.it/", "https://igmi.esercito.difesa.it/feed/"),
+    ("Dati territoriali, GIS e cartografia", "Eurostat – dataset", "https://ec.europa.eu/eurostat", "https://ec.europa.eu/eurostat/en/search?p_p_id=estatsearchportlet_WAR_estatsearchportlet&p_p_lifecycle=2&p_p_state=maximized&p_p_mode=view&p_p_resource_id=atom&_estatsearchportlet_WAR_estatsearchportlet_collection=dataset"),
+    ("Dati territoriali, GIS e cartografia", "Esri", "https://www.esri.com/about/newsroom/", "https://www.esri.com/about/newsroom/overview/rss"),
+    ("Dati territoriali, GIS e cartografia", "EU Space", "https://eu-space.europa.eu/", "https://eu-space.europa.eu/explore-euspace/rss?type=defis_eusp_news&sort=date&field_defis_eusp_service%5B%5D=463&field_defis_eusp_service%5B%5D=465"),
+    # --- Clima, ambiente e geografia fisica ---
+    ("Clima, ambiente e geografia fisica", "NASA Science", "https://science.nasa.gov/", "https://science.nasa.gov/feed"),
+    ("Clima, ambiente e geografia fisica", "NASA Earth Observatory", "https://science.nasa.gov/earth/earth-observatory/", None),
+    ("Clima, ambiente e geografia fisica", "IPCC", "https://www.ipcc.ch/news/", "https://www.ipcc.ch/feed/"),
+    # --- Profili Instagram (nessun feed ufficiale: solo link) ---
+    ("Profili Instagram", "bcsmaps", "https://www.instagram.com/bcsmaps", ""),
+    ("Profili Instagram", "gis.drone_unipd", "https://www.instagram.com/gis.drone_unipd/", ""),
+    ("Profili Instagram", "theaag", "https://www.instagram.com/theaag/", ""),
+    ("Profili Instagram", "societyforappliedanthro", "https://www.instagram.com/societyforappliedanthro/", ""),
 ]
 
 

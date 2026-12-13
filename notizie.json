@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T09:48:00.054400+00:00",
+ "aggiornato": "2026-12-13T22:22:41.615844+00:00",
  "fonti": [
   {
    "tema": "Geografia internazionale",
@@ -160,34 +160,34 @@
    "stato": "ok",
    "articoli": [
     {
-     "titolo": "Service producer prices",
-     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/teiis721",
-     "data": "2026-12-12T10:00:00+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "titolo": "Total length of railway lines",
+     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/ttr00003",
+     "data": "2026-12-13T22:00:00+00:00",
+     "primo_visto": "2026-12-13T22:22:41.668354+00:00"
     },
     {
-     "titolo": "Building permits - monthly data",
-     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/teiis550",
-     "data": "2026-12-12T10:00:00+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "titolo": "Total length of motorways",
+     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/ttr00002",
+     "data": "2026-12-13T22:00:00+00:00",
+     "primo_visto": "2026-12-13T22:22:41.668354+00:00"
     },
     {
-     "titolo": "Labour input in construction",
-     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/teiis521",
-     "data": "2026-12-12T10:00:00+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "titolo": "National passenger road transport performance by type of vehicles registered in the reporting country",
+     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/road_pa_mov",
+     "data": "2026-12-13T22:00:00+00:00",
+     "primo_visto": "2026-12-13T22:22:41.668354+00:00"
     },
     {
-     "titolo": "Production in construction",
-     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/teiis500",
-     "data": "2026-12-12T10:00:00+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "titolo": "Length of state, provincial and communal roads",
+     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/road_if_roadsc",
+     "data": "2026-12-13T22:00:00+00:00",
+     "primo_visto": "2026-12-13T22:22:41.668354+00:00"
     },
     {
-     "titolo": "Labour input - total industry (excluding construction)",
-     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/teiis400",
-     "data": "2026-12-12T10:00:00+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "titolo": "Recharging points for electric vehicles per power category",
+     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/road_if_rchevpow",
+     "data": "2026-12-13T22:00:00+00:00",
+     "primo_visto": "2026-12-13T22:22:41.668354+00:00"
     }
    ]
   },
@@ -195,39 +195,8 @@
    "tema": "Dati territoriali, GIS e cartografia",
    "nome": "EU Space",
    "pagina": "https://eu-space.europa.eu/",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Copernicus Sentinel-3C satellite delivers its first views of Earth",
-     "link": "https://eu-space.europa.eu/news/copernicus-sentinel-3c-satellite-delivers-its-first-views-earth",
-     "data": "2026-10-07T22:00:00+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Countdown to Launch: Copernicus Sentinel-3C Takes Flight on 14 September",
-     "link": "https://eu-space.europa.eu/news/countdown-launch-copernicus-sentinel-3c-takes-flight-14-september",
-     "data": "2026-07-29T22:00:00+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "OBSERVER: How the Copernicus Land Monitoring Service helps protect rangelands",
-     "link": "https://eu-space.europa.eu/news/observer-how-copernicus-land-monitoring-service-helps-protect-rangelands",
-     "data": "2026-06-10T22:00:00+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "OBSERVER: CORINE Land Cover, a key input to many Copernicus Services",
-     "link": "https://eu-space.europa.eu/news/observer-corine-land-cover-key-input-many-copernicus-services",
-     "data": "2026-06-03T22:00:00+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "OBSERVER: ESOTC 2025 — Record heat, melting ice, and a continent under pressure",
-     "link": "https://eu-space.europa.eu/news/observer-esotc-2025-record-heat-melting-ice-and-continent-under-pressure",
-     "data": "2026-05-06T22:00:00+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    }
-   ]
+   "stato": "nofeed",
+   "articoli": []
   },
   {
    "tema": "Dati territoriali, GIS e cartografia",
@@ -274,6 +243,12 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+     "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+     "data": "2026-12-13T16:59:26+00:00",
+     "primo_visto": "2026-12-13T22:22:41.668354+00:00"
+    },
+    {
      "titolo": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
      "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
      "data": "2026-12-13T05:05:00+00:00",
@@ -295,12 +270,6 @@
      "titolo": "Basic Object Motion",
      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
      "data": "2026-12-11T17:05:34+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Motion of Free Falling Object",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-     "data": "2026-12-11T17:04:57+00:00",
      "primo_visto": "2026-12-13T07:19:44.609487+00:00"
     }
    ]
@@ -655,33 +624,33 @@
    "articoli": [
     {
      "titolo": "Editorial",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/10511482.2026.2758543?af=R",
+     "link": "https://rsa.tandfonline.com/doi/full/10.1080/10511482.2026.2758543?af=R",
      "data": "2026-12-01T01:12:16+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "primo_visto": "2026-12-13T22:22:41.668354+00:00"
     },
     {
      "titolo": "Introduction to Special Issue: Landlords and HUD-Assisted Populations",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/10511482.2026.2741001?af=R",
+     "link": "https://rsa.tandfonline.com/doi/full/10.1080/10511482.2026.2741001?af=R",
      "data": "2026-12-01T01:12:16+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "primo_visto": "2026-12-13T22:22:41.668354+00:00"
     },
     {
      "titolo": "The Production and Preservation of Low-Income Housing Tax Credit Properties",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/10511482.2026.2758103?af=R",
+     "link": "https://rsa.tandfonline.com/doi/full/10.1080/10511482.2026.2758103?af=R",
      "data": "2026-11-26T12:57:23+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "primo_visto": "2026-12-13T22:22:41.668354+00:00"
     },
     {
      "titolo": "Slipping Into and Out of Arrears: The Dynamics of Arrears Spells in Subsidized Housing",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/10511482.2026.2751209?af=R",
+     "link": "https://rsa.tandfonline.com/doi/full/10.1080/10511482.2026.2751209?af=R",
      "data": "2026-11-24T07:58:28+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "primo_visto": "2026-12-13T22:22:41.668354+00:00"
     },
     {
      "titolo": "Working Hard and Losing Money: The Roles of Syndicators and Investors in Low-Income Housing Tax Credit Development Processes",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/10511482.2026.2758096?af=R",
+     "link": "https://rsa.tandfonline.com/doi/full/10.1080/10511482.2026.2758096?af=R",
      "data": "2026-11-23T04:14:19+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "primo_visto": "2026-12-13T22:22:41.668354+00:00"
     }
    ]
   },

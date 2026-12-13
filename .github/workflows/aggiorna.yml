@@ -2,7 +2,7 @@ name: aggiorna-feed
 
 on:
   schedule:
-    - cron: "7,37 * * * *"  # ogni 30 minuti
+    - cron: "*/30 * * * *"  # ogni 30 minuti
   workflow_dispatch:         # permette l'avvio manuale
 
 permissions:

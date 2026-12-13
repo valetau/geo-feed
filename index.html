@@ -33,18 +33,21 @@ details:not([open])>summary::before{content:"▸ "}
 .x:hover,.x:focus-visible{color:var(--del);outline:none}
 .row{display:grid;grid-template-columns:5.5em 1fr;gap:0 10px}
 .row .d{font-variant-numeric:tabular-nums}
+#nn{color:var(--title)}
+.row a.new{background:var(--title);color:var(--bg);padding:0 4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.row a.new:hover{background:#fff8a6;color:var(--bg)}
 </style>
 </head>
 <body>
 <main>
 <h1>GEO FEED</h1>
-<div class="d" id="up">caricamento…</div>
+<div class="d"><span id="up">caricamento…</span><span id="nn"></span></div>
 <div id="bar"><div id="nav"></div></div>
 <div style="margin-top:10px"><span class="d">filtra:</span> <input id="q" placeholder="es. clima, istat" autocomplete="off"><button id="rip" type="button" hidden></button></div>
 <div id="out"></div>
 </main>
 <script>
-var DATA=null,ICON={},ST=load();
+var DATA=null,ICON={},ST=load(),SINCE=null,NEWN=0;
 var POOL="◉◈◆◇▣▤▦▧▨▩✦✧✪❖⌘☼☁☂⚑⚐✎✉☰⌂⚓⚙☘♦♣✿❂⌖⌬⎈⏣⬡⬢△▽◐◑◒◓◬◭◮▲▼◀▶✚✜✣✤✥❋✱☉☽♁⊕⊗⊞".split("");
 var RULES=[
  [/carto|mappa|\bmap|gis|igm|geodes/i,"⌖"],
@@ -57,10 +60,11 @@ var RULES=[
  [/aag|rgs|geograph|societ|eugeo|igu|agei/i,"◉"],
  [/wiley|rivista|journal/i,"✎"]
 ];
-function load(){try{var s=JSON.parse(localStorage.getItem("geofeed")||"{}");return{hidden:s.hidden||[],closed:s.closed||[]}}catch(e){return{hidden:[],closed:[]}}}
+function load(){try{var s=JSON.parse(localStorage.getItem("geofeed")||"{}");return{hidden:s.hidden||[],closed:s.closed||[],visit:s.visit||null}}catch(e){return{hidden:[],closed:[],visit:null}}}
 function save(){try{localStorage.setItem("geofeed",JSON.stringify(ST))}catch(e){}}
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
 function fmt(s){if(!s)return"--/--/--";return new Date(s).toLocaleDateString("it-IT",{day:"2-digit",month:"2-digit",year:"2-digit"})}
+function isNew(a){return !!(SINCE&&a.primo_visto&&new Date(a.primo_visto)>SINCE)}
 function assign(){
   var used={};
   DATA.fonti.forEach(function(s){
@@ -74,13 +78,14 @@ function draw(){
   var f=document.getElementById("q").value.toLowerCase();
   var out=document.getElementById("out"),nav=document.getElementById("nav");
   out.textContent="";nav.textContent="";
-  var temi=[],map={};
+  var temi=[],map={};NEWN=0;
   DATA.fonti.forEach(function(s){
-    if(!map[s.tema]){map[s.tema]={nome:s.tema,idx:temi.length,fonti:[]};temi.push(map[s.tema])}
+    if(!map[s.tema]){map[s.tema]={nome:s.tema,idx:temi.length,fonti:[],nuove:0};temi.push(map[s.tema])}
     if(ST.hidden.indexOf(s.pagina)>-1)return;
+    var n=s.articoli.filter(isNew).length;NEWN+=n;
     var testo=(s.tema+" "+s.nome+" "+s.articoli.map(function(a){return a.titolo}).join(" ")).toLowerCase();
     if(testo.indexOf(f)<0)return;
-    map[s.tema].fonti.push(s);
+    map[s.tema].fonti.push(s);map[s.tema].nuove+=n;
   });
   var rip=document.getElementById("rip");
   rip.hidden=!ST.hidden.length;
@@ -91,7 +96,7 @@ function draw(){
     shown++;
     var id="sez-"+t.idx;
     var p=el("button","pill",t.nome+" ");p.type="button";
-    p.appendChild(el("i","","("+t.fonti.length+")"));
+    p.appendChild(el("i","","("+t.fonti.length+(t.nuove?" · "+t.nuove+" nuove":"")+")"));
     p.onclick=function(){
       var d=document.getElementById(id);d.open=true;
       d.scrollIntoView({behavior:"smooth",block:"start"});
@@ -120,7 +125,7 @@ function draw(){
       s.articoli.forEach(function(ar){
         var r=el("div","row");
         r.appendChild(el("span","d",fmt(ar.data)));
-        var l=el("a","",ar.titolo||ar.link);l.href=ar.link;l.target="_blank";l.rel="noopener";
+        var l=el("a",isNew(ar)?"new":"",ar.titolo||ar.link);l.href=ar.link;l.target="_blank";l.rel="noopener";
         r.appendChild(l);box.appendChild(r);
       });
       d.appendChild(box);
@@ -128,14 +133,24 @@ function draw(){
     out.appendChild(d);
   });
   if(!shown)out.appendChild(el("p","d","nessun risultato"));
+  document.getElementById("nn").textContent=NEWN?" · "+NEWN+" nuove":"";
 }
-fetch("notizie.json?"+Date.now()).then(function(r){return r.json()}).then(function(j){
-  DATA=j;assign();
-  document.getElementById("up").textContent="ultimo aggiornamento: "+new Date(j.aggiornato).toLocaleString("it-IT");
-  draw();
-}).catch(function(){
-  document.getElementById("up").textContent="Nessun dato ancora. Avvia l’aggiornamento da GitHub (Actions → Run workflow).";
-});
+function get(first){
+  fetch("notizie.json?"+Date.now()).then(function(r){return r.json()}).then(function(j){
+    if(!first&&DATA&&DATA.aggiornato===j.aggiornato)return;
+    DATA=j;assign();
+    if(first)SINCE=ST.visit?new Date(ST.visit):new Date(Date.now()-864e5);
+    document.getElementById("up").textContent="ultimo aggiornamento: "+new Date(j.aggiornato).toLocaleString("it-IT");
+    draw();
+  }).catch(function(){
+    if(first)document.getElementById("up").textContent="Nessun dato ancora. Avvia l’aggiornamento da GitHub (Actions → Run workflow).";
+  });
+}
+get(true);
+setInterval(function(){get(false)},600000);
+function segnaVisita(){ST.visit=new Date().toISOString();save()}
+document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")segnaVisita()});
+window.addEventListener("pagehide",segnaVisita);
 document.getElementById("q").addEventListener("input",function(){if(DATA)draw()});
 document.getElementById("rip").addEventListener("click",function(){ST.hidden=[];save();draw()});
 </script>

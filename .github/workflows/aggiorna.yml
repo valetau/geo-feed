@@ -2,7 +2,7 @@ name: aggiorna-feed
 
 on:
   schedule:
-    - cron: "0 */3 * * *"   # ogni 3 ore
+    - cron: "*/30 * * * *"  # ogni 30 minuti
   workflow_dispatch:         # permette l'avvio manuale
 
 permissions:
@@ -20,6 +20,7 @@ jobs:
       - run: python fetch_feeds.py
         env:
           SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+      - run: python marca_nuove.py
       - run: |
           git config user.name "feed-bot"
           git config user.email "feed-bot@users.noreply.github.com"

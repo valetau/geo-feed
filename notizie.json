@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T22:22:41.615844+00:00",
+ "aggiornato": "2026-12-14T09:49:30.352188+00:00",
  "fonti": [
   {
    "tema": "Geografia internazionale",
@@ -84,6 +84,12 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "Indici spaziali dei prezzi al consumo – Anno 2024",
+     "link": "https://www.istat.it/statistica-sperimentale/indici-spaziali-dei-prezzi-al-consumo-anno-2024/",
+     "data": "2026-12-14T08:00:00+00:00",
+     "primo_visto": "2026-12-14T09:49:30.416031+00:00"
+    },
+    {
      "titolo": "Concorso pubblico a 54 posti di ricercatore di III livello professionale a tempo indeterminato (cod",
      "link": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-54-posti-di-ricercatore-di-iii-livello-professionale-a-tempo-indeterminato-cod-ric-iii-2025/",
      "data": "2026-12-11T13:45:24+00:00",
@@ -105,12 +111,6 @@
      "titolo": "Produzione industriale – Ottobre 2026",
      "link": "https://www.istat.it/comunicato-stampa/produzione-industriale-ottobre-2026/",
      "data": "2026-12-11T09:00:24+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Concorso pubblico a 46 posti  di tecnologo di III livello professionale a tempo indeterminato (cod",
-     "link": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-46-posti-di-tecnologo-di-iii-livello-professionale-a-tempo-indeterminato-cod-tec-iii-2025/",
-     "data": "2026-12-11T07:15:00+00:00",
      "primo_visto": "2026-12-13T07:19:44.609487+00:00"
     }
    ]
@@ -243,6 +243,18 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+     "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+     "data": "2026-12-14T05:05:00+00:00",
+     "primo_visto": "2026-12-14T09:49:30.416031+00:00"
+    },
+    {
+     "titolo": "Record Heat in California’s Coastal Waters",
+     "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+     "data": "2026-12-14T05:01:00+00:00",
+     "primo_visto": "2026-12-14T09:49:30.416031+00:00"
+    },
+    {
      "titolo": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
      "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
      "data": "2026-12-13T16:59:26+00:00",
@@ -258,18 +270,6 @@
      "titolo": "APOD: 2026 December 12 – Phaethon’s Brood",
      "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
      "data": "2026-12-12T05:05:00+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Historical Wind Tunnel Gallery",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
-     "data": "2026-12-11T19:22:28+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Basic Object Motion",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-     "data": "2026-12-11T17:05:34+00:00",
      "primo_visto": "2026-12-13T07:19:44.609487+00:00"
     }
    ]
@@ -1079,6 +1079,12 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "Is a river alive?",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/10371656.2026.2776062?af=R",
+     "data": "2026-12-14T05:19:45+00:00",
+     "primo_visto": "2026-12-14T09:49:30.416031+00:00"
+    },
+    {
      "titolo": "Human–elephant conflict mitigation in Sri Lanka: a systematic review and integrated HANS governance framework for sustainability",
      "link": "https://www.tandfonline.com/doi/full/10.1080/10371656.2026.2754337?af=R",
      "data": "2026-11-24T03:44:51+00:00",
@@ -1100,12 +1106,6 @@
      "titolo": "Rooted but conditionally staying in tourism-dependent rural labour markets",
      "link": "https://www.tandfonline.com/doi/full/10.1080/10371656.2026.2747837?af=R",
      "data": "2026-10-17T01:54:02+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Embedded entrepreneurship for local product valorisation: the BUFET D’ORÍS potato market",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/10371656.2026.2737888?af=R",
-     "data": "2026-10-04T09:21:56+00:00",
      "primo_visto": "2026-12-13T07:19:44.609487+00:00"
     }
    ]

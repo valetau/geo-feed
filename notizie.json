@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T09:49:30.352188+00:00",
+ "aggiornato": "2026-12-15T07:06:08.982374+00:00",
  "fonti": [
   {
    "tema": "Geografia internazionale",
@@ -46,6 +46,12 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "Global temperatures exceed 2°C above pre-industrial levels for an entire month for the first time",
+     "link": "https://geographical.co.uk/news/global-temperatures-exceed-2c-above-pre-industrial-levels-for-an-entire-month-for-the-first-time",
+     "data": "2026-12-14T09:00:00+00:00",
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
+    },
+    {
      "titolo": "Research roundup: green mirages, city limits and flowing rivers",
      "link": "https://geographical.co.uk/news/research-roundup-green-mirages-city-limits-flowing-rivers",
      "data": "2026-12-09T09:00:00+00:00",
@@ -68,12 +74,6 @@
      "link": "https://geographical.co.uk/news/geographicals-top-ten-most-read-articles-published-in-2026",
      "data": "2026-12-08T09:00:00+00:00",
      "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Where in the world has half of its surface permanently covered in ice?",
-     "link": "https://geographical.co.uk/news/where-in-the-world-has-half-of-its-surface-permanently-covered-in-ice",
-     "data": "2026-12-08T07:00:00+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
     }
    ]
   },
@@ -84,34 +84,34 @@
    "stato": "ok",
    "articoli": [
     {
-     "titolo": "Indici spaziali dei prezzi al consumo – Anno 2024",
-     "link": "https://www.istat.it/statistica-sperimentale/indici-spaziali-dei-prezzi-al-consumo-anno-2024/",
-     "data": "2026-12-14T08:00:00+00:00",
-     "primo_visto": "2026-12-14T09:49:30.416031+00:00"
+     "titolo": "Dalla A alla W tutto quello che c’è da sapere",
+     "link": "https://www.istat.it/news-dati-alla-mano/dalla-a-alla-w-tutto-quello-che-ce-da-sapere/",
+     "data": "2026-12-14T14:37:44+00:00",
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
     },
     {
-     "titolo": "Concorso pubblico a 54 posti di ricercatore di III livello professionale a tempo indeterminato (cod",
-     "link": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-54-posti-di-ricercatore-di-iii-livello-professionale-a-tempo-indeterminato-cod-ric-iii-2025/",
-     "data": "2026-12-11T13:45:24+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "titolo": "Concorso pubblico a 46 posti  di tecnologo di III livello professionale a tempo indeterminato (cod",
+     "link": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-46-posti-di-tecnologo-di-iii-livello-professionale-a-tempo-indeterminato-cod-tec-iii-2025/",
+     "data": "2026-12-14T13:31:57+00:00",
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
     },
     {
-     "titolo": "Le esportazioni delle Regioni italiane – III trimestre 2026",
-     "link": "https://www.istat.it/comunicato-stampa/le-esportazioni-delle-regioni-italiane-iii-trimestre-2026/",
-     "data": "2026-12-11T11:00:25+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "titolo": "#IstatNewsletter",
+     "link": "https://www.istat.it/newsletter/online-istatnewsletter-la-newsletter-dellistat/",
+     "data": "2026-12-14T11:51:20+00:00",
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
     },
     {
-     "titolo": "Il mercato del lavoro – III trimestre 2026",
-     "link": "https://www.istat.it/comunicato-stampa/il-mercato-del-lavoro-iii-trimestre-2026/",
-     "data": "2026-12-11T10:00:05+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "titolo": "Le vittime di omicidio – Anno 2025",
+     "link": "https://www.istat.it/comunicato-stampa/le-vittime-di-omicidio-anno-2025/",
+     "data": "2026-12-14T11:03:22+00:00",
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
     },
     {
-     "titolo": "Produzione industriale – Ottobre 2026",
-     "link": "https://www.istat.it/comunicato-stampa/produzione-industriale-ottobre-2026/",
-     "data": "2026-12-11T09:00:24+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "titolo": "Indicatori del parco veicolare – Anno 2025",
+     "link": "https://www.istat.it/sistema-informativo-6/indicatori-del-parco-veicolare-anno-2025/",
+     "data": "2026-12-14T10:00:00+00:00",
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
     }
    ]
   },
@@ -160,34 +160,34 @@
    "stato": "ok",
    "articoli": [
     {
-     "titolo": "Total length of railway lines",
-     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/ttr00003",
-     "data": "2026-12-13T22:00:00+00:00",
-     "primo_visto": "2026-12-13T22:22:41.668354+00:00"
+     "titolo": "Female tertiary education graduates in STEM education fields - % of all tertiary education graduates in STEM education fields",
+     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/tps00217",
+     "data": "2026-12-14T22:00:00+00:00",
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
     },
     {
-     "titolo": "Total length of motorways",
-     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/ttr00002",
-     "data": "2026-12-13T22:00:00+00:00",
-     "primo_visto": "2026-12-13T22:22:41.668354+00:00"
+     "titolo": "Corruption Perceptions Index",
+     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/sdg_16_50",
+     "data": "2026-12-14T22:00:00+00:00",
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
     },
     {
-     "titolo": "National passenger road transport performance by type of vehicles registered in the reporting country",
-     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/road_pa_mov",
-     "data": "2026-12-13T22:00:00+00:00",
-     "primo_visto": "2026-12-13T22:22:41.668354+00:00"
+     "titolo": "Consumption of chemicals by hazardousness - EU aggregate",
+     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/sdg_12_10",
+     "data": "2026-12-14T22:00:00+00:00",
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
     },
     {
-     "titolo": "Length of state, provincial and communal roads",
-     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/road_if_roadsc",
-     "data": "2026-12-13T22:00:00+00:00",
-     "primo_visto": "2026-12-13T22:22:41.668354+00:00"
+     "titolo": "Pesticides in rivers",
+     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/sdg_06_70",
+     "data": "2026-12-14T22:00:00+00:00",
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
     },
     {
-     "titolo": "Recharging points for electric vehicles per power category",
-     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/road_if_rchevpow",
-     "data": "2026-12-13T22:00:00+00:00",
-     "primo_visto": "2026-12-13T22:22:41.668354+00:00"
+     "titolo": "Expenditure on road transport vehicles and road infrastructure",
+     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/road_ec_invest",
+     "data": "2026-12-14T22:00:00+00:00",
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
     }
    ]
   },
@@ -243,34 +243,34 @@
    "stato": "ok",
    "articoli": [
     {
-     "titolo": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
-     "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
-     "data": "2026-12-14T05:05:00+00:00",
-     "primo_visto": "2026-12-14T09:49:30.416031+00:00"
+     "titolo": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+     "data": "2026-12-15T05:05:00+00:00",
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
     },
     {
-     "titolo": "Record Heat in California’s Coastal Waters",
-     "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
-     "data": "2026-12-14T05:01:00+00:00",
-     "primo_visto": "2026-12-14T09:49:30.416031+00:00"
+     "titolo": "Many Shades of Lake Magadi",
+     "link": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+     "data": "2026-12-15T05:01:00+00:00",
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
     },
     {
-     "titolo": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-     "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
-     "data": "2026-12-13T16:59:26+00:00",
-     "primo_visto": "2026-12-13T22:22:41.668354+00:00"
+     "titolo": "NASA Invites Media to Boeing’s Starliner Launch",
+     "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+     "data": "2026-12-14T21:57:22+00:00",
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
     },
     {
-     "titolo": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
-     "data": "2026-12-13T05:05:00+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "titolo": "Cyclones Spinning in Opposite Directions",
+     "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+     "data": "2026-12-14T19:08:48+00:00",
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
     },
     {
-     "titolo": "APOD: 2026 December 12 – Phaethon’s Brood",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
-     "data": "2026-12-12T05:05:00+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "titolo": "NASA Data to Discovery Challenge",
+     "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+     "data": "2026-12-14T14:44:48+00:00",
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
     }
    ]
   },
@@ -433,34 +433,34 @@
    "stato": "ok",
    "articoli": [
     {
-     "titolo": "Critical Histories of Geographic Information Systems",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/00087041.2026.2762648?af=R",
-     "data": "2026-12-11T09:15:22+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "titolo": "Beyond ‘Clerical Cartography’: Gender and the (Re)Production of Sanborn Fire Insurance Maps",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/00087041.2025.2627789?af=R",
+     "data": "2026-04-16T08:26:58+00:00",
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
     },
     {
-     "titolo": "Targeting Credibility: Computerization and GIS in the US Outdoor Advertising Industry",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/00087041.2026.2756837?af=R",
-     "data": "2026-11-30T09:42:16+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "titolo": "The Representation of Women on Sixteenth-Century French Manuscript Maps of the World: Adornment, Enticement, and Admonition",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/00087041.2025.2627799?af=R",
+     "data": "2026-03-30T08:27:08+00:00",
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
     },
     {
-     "titolo": "The British Cartographic Society Annual Report for the Year Ended 31st December 2025",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/00087041.2026.2756097?af=R",
-     "data": "2026-11-30T09:41:55+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "titolo": "Where Are All the Women Mapmakers? The Case of Selina Hall",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/00087041.2025.2627795?af=R",
+     "data": "2026-03-24T09:25:52+00:00",
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
     },
     {
-     "titolo": "State-Based GISs, Environmental Governance, and the Emergence of GIS",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/00087041.2026.2738101?af=R",
-     "data": "2026-11-27T09:17:07+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "titolo": "The Political Cartographies of Marthe Rajchman",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/00087041.2025.2627787?af=R",
+     "data": "2026-03-23T10:12:12+00:00",
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
     },
     {
-     "titolo": "Conformal Mapping via Spherical Ellipses: The Guyou and Adams Square Projections of the Ellipsoid of Revolution onto the Plane",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/00087041.2026.2755996?af=R",
-     "data": "2026-11-19T09:44:29+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "titolo": "Editorial Preface",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/00087041.2025.2628484?af=R",
+     "data": "2026-03-20T11:37:26+00:00",
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
     }
    ]
   },
@@ -470,6 +470,12 @@
    "pagina": "https://www.tandfonline.com/journals/rpay20",
    "stato": "ok",
    "articoli": [
+    {
+     "titolo": "The Seams of the City: An Experiment in Creative Ethnographic Writing",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/08884552.2026.2770470?af=R",
+     "data": "2026-12-14T04:52:04+00:00",
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
+    },
     {
      "titolo": "Critical Communication for Critical Minerals: Ensuring Respectful and Inclusive Dialogue for Offshore Leasing in American Samoa",
      "link": "https://www.tandfonline.com/doi/full/10.1080/08884552.2026.2720001?af=R",
@@ -492,12 +498,6 @@
      "titolo": "From Digital to Computational to AI Anthropology",
      "link": "https://www.tandfonline.com/doi/full/10.1080/08884552.2026.2736659?af=R",
      "data": "2026-10-19T03:35:56+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Arnya Songline Methodology: An Indigenous Arts-Informed Research Methodology to Guide Processes for Holistic, Ancestral Healing",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/08884552.2026.2724075?af=R",
-     "data": "2026-10-08T09:18:26+00:00",
      "primo_visto": "2026-12-13T07:19:44.609487+00:00"
     }
    ]
@@ -624,33 +624,33 @@
    "articoli": [
     {
      "titolo": "Editorial",
-     "link": "https://rsa.tandfonline.com/doi/full/10.1080/10511482.2026.2758543?af=R",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/10511482.2026.2758543?af=R",
      "data": "2026-12-01T01:12:16+00:00",
-     "primo_visto": "2026-12-13T22:22:41.668354+00:00"
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
     },
     {
      "titolo": "Introduction to Special Issue: Landlords and HUD-Assisted Populations",
-     "link": "https://rsa.tandfonline.com/doi/full/10.1080/10511482.2026.2741001?af=R",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/10511482.2026.2741001?af=R",
      "data": "2026-12-01T01:12:16+00:00",
-     "primo_visto": "2026-12-13T22:22:41.668354+00:00"
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
     },
     {
      "titolo": "The Production and Preservation of Low-Income Housing Tax Credit Properties",
-     "link": "https://rsa.tandfonline.com/doi/full/10.1080/10511482.2026.2758103?af=R",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/10511482.2026.2758103?af=R",
      "data": "2026-11-26T12:57:23+00:00",
-     "primo_visto": "2026-12-13T22:22:41.668354+00:00"
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
     },
     {
      "titolo": "Slipping Into and Out of Arrears: The Dynamics of Arrears Spells in Subsidized Housing",
-     "link": "https://rsa.tandfonline.com/doi/full/10.1080/10511482.2026.2751209?af=R",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/10511482.2026.2751209?af=R",
      "data": "2026-11-24T07:58:28+00:00",
-     "primo_visto": "2026-12-13T22:22:41.668354+00:00"
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
     },
     {
      "titolo": "Working Hard and Losing Money: The Roles of Syndicators and Investors in Low-Income Housing Tax Credit Development Processes",
-     "link": "https://rsa.tandfonline.com/doi/full/10.1080/10511482.2026.2758096?af=R",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/10511482.2026.2758096?af=R",
      "data": "2026-11-23T04:14:19+00:00",
-     "primo_visto": "2026-12-13T22:22:41.668354+00:00"
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
     }
    ]
   },
@@ -813,6 +813,18 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "Collaborative placekeeping in Singapore: a scoping review of placekeeping research and initiatives in Singapore",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2772440?af=R",
+     "data": "2026-12-14T08:45:02+00:00",
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
+    },
+    {
+     "titolo": "Quality of life, place attachment, and proximity: residential narrative on walkable urbanism and a 15-minute city lens in Warsaw",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2776212?af=R",
+     "data": "2026-12-14T08:20:13+00:00",
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
+    },
+    {
      "titolo": "From spatial severance to morphological suture: restructuring the port-city interface in Istanbul, San Francisco, and Lisbon (1930–2024)",
      "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2769897?af=R",
      "data": "2026-12-09T09:50:19+00:00",
@@ -828,18 +840,6 @@
      "titolo": "Refugee camps close-ups: a comparative analysis of urban patterns in displacement contexts",
      "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2772441?af=R",
      "data": "2026-12-03T02:41:13+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Place matters: a comparative analysis of desert and neighborhood attachment",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2758669?af=R",
-     "data": "2026-12-02T05:19:06+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "The multifaceted urbanisation of infrastructural corridors: spatial interdependencies along the Adriatic",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2769892?af=R",
-     "data": "2026-11-28T05:02:12+00:00",
      "primo_visto": "2026-12-13T07:19:44.609487+00:00"
     }
    ]
@@ -1117,6 +1117,12 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "Breaking the ‘bubble’. On the atmospherics of loneliness in everyday life in Denmark",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14649365.2026.2776194?af=R",
+     "data": "2026-12-14T10:02:17+00:00",
+     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
+    },
+    {
      "titolo": "Contesting the authenticity of Pu’er tea: the rise and fall of the King of Tea Trees",
      "link": "https://www.tandfonline.com/doi/full/10.1080/14649365.2026.2773439?af=R",
      "data": "2026-12-12T01:21:45+00:00",
@@ -1138,12 +1144,6 @@
      "titolo": "Dreams of presence: a geographical theory of culture",
      "link": "https://www.tandfonline.com/doi/full/10.1080/14649365.2026.2761293?af=R",
      "data": "2026-11-20T04:29:47+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Postmigration, Transculturality and the Transversal Politics of Art",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14649365.2026.2763563?af=R",
-     "data": "2026-11-17T11:53:12+00:00",
      "primo_visto": "2026-12-13T07:19:44.609487+00:00"
     }
    ]

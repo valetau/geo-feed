@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T03:14:29.177435+00:00",
+ "aggiornato": "2026-12-16T14:54:13.961155+00:00",
  "fonti": [
   {
    "tema": "Geografia internazionale",
@@ -43,39 +43,8 @@
    "tema": "Geografia internazionale",
    "nome": "Geographical (RGS-IBG)",
    "pagina": "https://geographical.co.uk/news",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Critical climate tipping points identified for Antarctic ice shelves",
-     "link": "https://geographical.co.uk/news/critical-climate-tipping-points-identified-for-antarctic-ice-shelves",
-     "data": "2026-12-15T09:00:00+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
-    },
-    {
-     "titolo": "UK allowed 17 Titanics worth of fish to be caught in excess of scientific advice in the last decade",
-     "link": "https://geographical.co.uk/news/uk-allowed-17-titanics-worth-of-fish-to-be-caught-in-excess-of-scientific-advice-in-last-decade",
-     "data": "2026-12-15T09:00:00+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
-    },
-    {
-     "titolo": "Global temperatures exceed 2°C above pre-industrial levels for an entire month for the first time",
-     "link": "https://geographical.co.uk/news/global-temperatures-exceed-2c-above-pre-industrial-levels-for-an-entire-month-for-the-first-time",
-     "data": "2026-12-14T09:00:00+00:00",
-     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
-    },
-    {
-     "titolo": "Research roundup: green mirages, city limits and flowing rivers",
-     "link": "https://geographical.co.uk/news/research-roundup-green-mirages-city-limits-flowing-rivers",
-     "data": "2026-12-09T09:00:00+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "New report reveals how the Arctic is changing in a warming world",
-     "link": "https://geographical.co.uk/news/new-report-reveals-how-the-arctic-is-changing-in-a-warming-world",
-     "data": "2026-12-09T09:00:00+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    }
-   ]
+   "stato": "nofeed",
+   "articoli": []
   },
   {
    "tema": "Dati territoriali, GIS e cartografia",
@@ -86,8 +55,20 @@
     {
      "titolo": "Concorso pubblico a 46 posti  di tecnologo di III livello professionale a tempo indeterminato (cod",
      "link": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-46-posti-di-tecnologo-di-iii-livello-professionale-a-tempo-indeterminato-cod-tec-iii-2025/",
-     "data": "2026-12-15T15:00:00+00:00",
+     "data": "2026-12-16T14:00:00+00:00",
      "primo_visto": "2026-12-15T07:06:09.048979+00:00"
+    },
+    {
+     "titolo": "Commercio con l’estero e prezzi all’import – Ottobre 2026",
+     "link": "https://www.istat.it/comunicato-stampa/commercio-con-lestero-e-prezzi-allimport-ottobre-2026/",
+     "data": "2026-12-16T10:17:25+00:00",
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
+    },
+    {
+     "titolo": "Prezzi al consumo – Novembre 2026",
+     "link": "https://www.istat.it/comunicato-stampa/prezzi-al-consumo-novembre-2026/",
+     "data": "2026-12-16T09:01:27+00:00",
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
     },
     {
      "titolo": "Imprese e ICT – Anno 2026",
@@ -100,18 +81,6 @@
      "link": "https://www.istat.it/comunicato-stampa/investimenti-del-pnrr-e-indicatori-statistici-di-contesto/",
      "data": "2026-12-15T10:00:39+00:00",
      "primo_visto": "2026-12-16T03:14:29.227838+00:00"
-    },
-    {
-     "titolo": "Incidenti stradali a livello regionale – Anno 2025",
-     "link": "https://www.istat.it/comunicato-territoriale/incidenti-stradali-a-livello-regionale-anno-2025/",
-     "data": "2026-12-15T09:00:00+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
-    },
-    {
-     "titolo": "Dalla A alla W tutto quello che c’è da sapere",
-     "link": "https://www.istat.it/news-dati-alla-mano/dalla-a-alla-w-tutto-quello-che-ce-da-sapere/",
-     "data": "2026-12-14T14:37:44+00:00",
-     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
     }
    ]
   },
@@ -160,34 +129,34 @@
    "stato": "ok",
    "articoli": [
     {
-     "titolo": "Population density by other typologies",
-     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/urt_d3dens",
-     "data": "2026-12-15T22:00:00+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
-    },
-    {
      "titolo": "Rail accidents victims by type of accident and category of persons involved",
      "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/tran_sf_railvi",
-     "data": "2026-12-15T22:00:00+00:00",
+     "data": "2026-12-16T10:00:00+00:00",
      "primo_visto": "2026-12-16T03:14:29.227838+00:00"
     },
     {
      "titolo": "Suicides involving railways",
      "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/tran_sf_railsu",
-     "data": "2026-12-15T22:00:00+00:00",
+     "data": "2026-12-16T10:00:00+00:00",
      "primo_visto": "2026-12-16T03:14:29.227838+00:00"
     },
     {
      "titolo": "Rail accidents involving the transport of dangerous goods",
      "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/tran_sf_raildg",
-     "data": "2026-12-15T22:00:00+00:00",
+     "data": "2026-12-16T10:00:00+00:00",
      "primo_visto": "2026-12-16T03:14:29.227838+00:00"
     },
     {
      "titolo": "Rail accidents by type of accident",
      "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/tran_sf_railac",
-     "data": "2026-12-15T22:00:00+00:00",
+     "data": "2026-12-16T10:00:00+00:00",
      "primo_visto": "2026-12-16T03:14:29.227838+00:00"
+    },
+    {
+     "titolo": "Asylum applicants by type - monthly data",
+     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/tps00189",
+     "data": "2026-12-16T10:00:00+00:00",
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
     }
    ]
   },
@@ -195,15 +164,77 @@
    "tema": "Dati territoriali, GIS e cartografia",
    "nome": "EU Space",
    "pagina": "https://eu-space.europa.eu/",
-   "stato": "nofeed",
-   "articoli": []
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Copernicus Sentinel-3C satellite delivers its first views of Earth",
+     "link": "https://eu-space.europa.eu/news/copernicus-sentinel-3c-satellite-delivers-its-first-views-earth",
+     "data": "2026-10-07T22:00:00+00:00",
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
+    },
+    {
+     "titolo": "Countdown to Launch: Copernicus Sentinel-3C Takes Flight on 14 September",
+     "link": "https://eu-space.europa.eu/news/countdown-launch-copernicus-sentinel-3c-takes-flight-14-september",
+     "data": "2026-07-29T22:00:00+00:00",
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
+    },
+    {
+     "titolo": "OBSERVER: How the Copernicus Land Monitoring Service helps protect rangelands",
+     "link": "https://eu-space.europa.eu/news/observer-how-copernicus-land-monitoring-service-helps-protect-rangelands",
+     "data": "2026-06-10T22:00:00+00:00",
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
+    },
+    {
+     "titolo": "OBSERVER: CORINE Land Cover, a key input to many Copernicus Services",
+     "link": "https://eu-space.europa.eu/news/observer-corine-land-cover-key-input-many-copernicus-services",
+     "data": "2026-06-03T22:00:00+00:00",
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
+    },
+    {
+     "titolo": "OBSERVER: ESOTC 2025 — Record heat, melting ice, and a continent under pressure",
+     "link": "https://eu-space.europa.eu/news/observer-esotc-2025-record-heat-melting-ice-and-continent-under-pressure",
+     "data": "2026-05-06T22:00:00+00:00",
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
+    }
+   ]
   },
   {
    "tema": "Dati territoriali, GIS e cartografia",
    "nome": "Master GIS UNIPD",
    "pagina": "https://mastergiscience.it/",
-   "stato": "nofeed",
-   "articoli": []
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "La terza conferenza internazionale sulle azioni per il clima e la transizione giusta",
+     "link": "https://mastergiscience.it/la-terza-conferenza-internazionale-sulle-azioni-per-il-clima-e-la-transizione-giusta/?utm_source=rss&utm_medium=rss&utm_campaign=la-terza-conferenza-internazionale-sulle-azioni-per-il-clima-e-la-transizione-giusta",
+     "data": "2026-12-02T18:41:59+00:00",
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
+    },
+    {
+     "titolo": "Pubblicato il libro open access Climate Justice on Earth: ricerca e azione per la giustizia climatica",
+     "link": "https://mastergiscience.it/pubblicato-il-libro-open-access-climate-justice-on-earth-ricerca-e-azione-per-la-giustizia-climatica/?utm_source=rss&utm_medium=rss&utm_campaign=pubblicato-il-libro-open-access-climate-justice-on-earth-ricerca-e-azione-per-la-giustizia-climatica",
+     "data": "2026-11-26T08:32:05+00:00",
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
+    },
+    {
+     "titolo": "GIS e Citizen Science per monitorare il gas flaring in Amazzonia: leggi la nuova ricerca",
+     "link": "https://mastergiscience.it/gis-e-citizen-science-per-monitorare-il-gas-flaring-in-amazzonia-leggi-la-nuova-ricerca/?utm_source=rss&utm_medium=rss&utm_campaign=gis-e-citizen-science-per-monitorare-il-gas-flaring-in-amazzonia-leggi-la-nuova-ricerca",
+     "data": "2026-11-23T14:51:28+00:00",
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
+    },
+    {
+     "titolo": "SKY4ALL: il prototipo SAPR open autocostruito",
+     "link": "https://mastergiscience.it/sky4all-il-prototipo-sapr-open-autocostruito/?utm_source=rss&utm_medium=rss&utm_campaign=sky4all-il-prototipo-sapr-open-autocostruito",
+     "data": "2026-11-17T15:22:01+00:00",
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
+    },
+    {
+     "titolo": "Un tool open source per mappare le isole di calore urbane",
+     "link": "https://mastergiscience.it/evento-un-tool-open-source-per-mappare-le-isole-di-calore-urbane/?utm_source=rss&utm_medium=rss&utm_campaign=evento-un-tool-open-source-per-mappare-le-isole-di-calore-urbane",
+     "data": "2026-11-12T13:49:14+00:00",
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
+    }
+   ]
   },
   {
    "tema": "Clima, ambiente e geografia fisica",
@@ -212,33 +243,33 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+     "link": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
+     "data": "2026-12-16T13:16:11+00:00",
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
+    },
+    {
+     "titolo": "NASA’s Hubble Catches an Exploding Star",
+     "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+     "data": "2026-12-16T13:06:22+00:00",
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
+    },
+    {
+     "titolo": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+     "data": "2026-12-16T05:05:00+00:00",
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
+    },
+    {
+     "titolo": "Aqua Satellite Eyes Punjab Fires",
+     "link": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+     "data": "2026-12-16T05:01:00+00:00",
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
+    },
+    {
      "titolo": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
      "link": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
      "data": "2026-12-16T00:30:35+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
-    },
-    {
-     "titolo": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-     "link": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
-     "data": "2026-12-15T18:21:41+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
-    },
-    {
-     "titolo": "Great Egret at NASA Kennedy",
-     "link": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
-     "data": "2026-12-15T16:32:13+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
-    },
-    {
-     "titolo": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
-     "link": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
-     "data": "2026-12-15T14:49:30+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
-    },
-    {
-     "titolo": "Hubble Reveals the Darker Side of Star Formation",
-     "link": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
-     "data": "2026-12-15T13:25:33+00:00",
      "primo_visto": "2026-12-16T03:14:29.227838+00:00"
     }
    ]
@@ -364,34 +395,34 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "Nature‐Based Integration in Norway: Between Well‐being and Moral Regulation",
+     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/area.70170?af=R",
+     "data": "2026-12-16T08:06:29+00:00",
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
+    },
+    {
      "titolo": "Radical Geographies: Making Time and Space for Solidarity and Friendship Within and Beyond the Academy",
-     "link": "https://onlinelibrary.wiley.com/doi/10.1111/area.70174?af=R",
+     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/area.70174?af=R",
      "data": "2026-12-12T08:10:30+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
     },
     {
      "titolo": "Negotiating Situated Ethics in China's Surveilled Digital and Physical Spaces",
-     "link": "https://onlinelibrary.wiley.com/doi/10.1111/area.70171?af=R",
+     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/area.70171?af=R",
      "data": "2026-12-03T06:12:22+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
     },
     {
      "titolo": "Sensible Exclusions: Everyday Geographies of ‘Not‐Quite’ Far‐Right Mainstreaming in Tyneside",
-     "link": "https://onlinelibrary.wiley.com/doi/10.1111/area.70172?af=R",
+     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/area.70172?af=R",
      "data": "2026-12-03T06:11:17+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
     },
     {
      "titolo": "Tracing the Roots of Civic Geographies Through Area, 1970–2015",
-     "link": "https://onlinelibrary.wiley.com/doi/10.1111/area.70169?af=R",
+     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/area.70169?af=R",
      "data": "2026-11-26T07:12:20+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
-    },
-    {
-     "titolo": "Atmospheric Borders",
-     "link": "https://onlinelibrary.wiley.com/doi/10.1111/area.70163?af=R",
-     "data": "2026-11-14T09:41:50+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
     }
    ]
   },
@@ -517,33 +548,33 @@
    "articoli": [
     {
      "titolo": "Living infrastructures: informal housing, sanitation and community in Mumbai and Davao City",
-     "link": "https://rsa.tandfonline.com/doi/full/10.1080/13604813.2026.2764028?af=R",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/13604813.2026.2764028?af=R",
      "data": "2026-12-04T04:11:29+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
     },
     {
      "titolo": "Artificial alienation: AI and the urban condition",
-     "link": "https://rsa.tandfonline.com/doi/full/10.1080/13604813.2026.2750060?af=R",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/13604813.2026.2750060?af=R",
      "data": "2026-11-30T11:43:42+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
     },
     {
      "titolo": "Neo-feudalizing the postcolonial metropolis: the ruralization of power under planetary urbanization",
-     "link": "https://rsa.tandfonline.com/doi/full/10.1080/13604813.2026.2726660?af=R",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/13604813.2026.2726660?af=R",
      "data": "2026-11-19T11:22:55+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
     },
     {
      "titolo": "From mega to crazy: political performance in building big",
-     "link": "https://rsa.tandfonline.com/doi/full/10.1080/13604813.2026.2748215?af=R",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/13604813.2026.2748215?af=R",
      "data": "2026-11-18T03:59:02+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
     },
     {
      "titolo": "Urban climate (im)mobilities justice and the gentrification of resilience: theorizing displacement, displaceability, and place protection in the climate crisis",
-     "link": "https://rsa.tandfonline.com/doi/full/10.1080/13604813.2026.2746904?af=R",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/13604813.2026.2746904?af=R",
      "data": "2026-11-16T03:19:39+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
     }
    ]
   },
@@ -782,10 +813,22 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "Rethinking urban planning for thermal comfort in heat-exposed informal settlements",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2778631?af=R",
+     "data": "2026-12-16T06:58:03+00:00",
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
+    },
+    {
      "titolo": "Infrastructure integration in small historic cities: case of Shonke Village, Ethiopia",
      "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2774889?af=R",
      "data": "2026-12-15T09:40:56+00:00",
      "primo_visto": "2026-12-16T03:14:29.227838+00:00"
+    },
+    {
+     "titolo": "Microdosing on fake moss at Berlin-Brandenburg Airport",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2767245?af=R",
+     "data": "2026-12-15T04:08:17+00:00",
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
     },
     {
      "titolo": "Collaborative placekeeping in Singapore: a scoping review of placekeeping research and initiatives in Singapore",
@@ -798,18 +841,6 @@
      "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2776212?af=R",
      "data": "2026-12-14T08:20:13+00:00",
      "primo_visto": "2026-12-15T07:06:09.048979+00:00"
-    },
-    {
-     "titolo": "From spatial severance to morphological suture: restructuring the port-city interface in Istanbul, San Francisco, and Lisbon (1930–2024)",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2769897?af=R",
-     "data": "2026-12-09T09:50:19+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Perceptual armature as a unit of analysis for measuring perceived urban density and user experience",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2769893?af=R",
-     "data": "2026-12-03T03:02:57+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
     }
    ]
   },
@@ -1276,6 +1307,12 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "Queer(y)ing Environmental Justice: How Can a Research Comic Empower Minoritarian Voices in Climate Discourse?",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/2373566X.2026.2750555?af=R",
+     "data": "2026-12-15T07:40:57+00:00",
+     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
+    },
+    {
      "titolo": "Editorial Board EOV",
      "link": "https://www.tandfonline.com/doi/full/10.1080/2373566X.2026.2767592?af=R",
      "data": "2026-12-08T09:24:03+00:00",
@@ -1297,12 +1334,6 @@
      "titolo": "Creativity, Ethics, and Stanislavski’s System for Creating Affect and Emotion",
      "link": "https://www.tandfonline.com/doi/full/10.1080/2373566X.2026.2751503?af=R",
      "data": "2026-11-16T10:02:18+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Blasting the Mountain: A Visual-Material Archive of Landscape Controversy in the Himalayas",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/2373566X.2026.2750556?af=R",
-     "data": "2026-11-04T07:09:34+00:00",
      "primo_visto": "2026-12-13T07:19:44.609487+00:00"
     }
    ]

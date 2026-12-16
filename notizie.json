@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T14:54:13.961155+00:00",
+ "aggiornato": "2026-12-16T22:47:17.294004+00:00",
  "fonti": [
   {
    "tema": "Geografia internazionale",
@@ -7,6 +7,12 @@
    "pagina": "https://news.aag.org/",
    "stato": "ok",
    "articoli": [
+    {
+     "titolo": "What to Expect at AAG 2027: Grounded Relations and Desirable Futures",
+     "link": "https://www.aag.org/what-to-expect-at-aag-2027-grounded-relations-and-desirable-futures/",
+     "data": "2026-12-16T15:30:01+00:00",
+     "primo_visto": "2026-12-16T22:47:17.455213+00:00"
+    },
     {
      "titolo": "AAG Welcomes New Communities",
      "link": "https://www.aag.org/aag-welcomes-new-communities/",
@@ -30,12 +36,6 @@
      "link": "https://www.aag.org/straits-social-connection-despite-separation/",
      "data": "2026-11-12T23:53:24+00:00",
      "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "The Geography of Wildfire",
-     "link": "https://www.aag.org/the-geography-of-wildfire/",
-     "data": "2026-11-02T20:29:14+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
     }
    ]
   },
@@ -43,8 +43,39 @@
    "tema": "Geografia internazionale",
    "nome": "Geographical (RGS-IBG)",
    "pagina": "https://geographical.co.uk/news",
-   "stato": "nofeed",
-   "articoli": []
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Critical climate tipping points identified for Antarctic ice shelves",
+     "link": "https://geographical.co.uk/news/critical-climate-tipping-points-identified-for-antarctic-ice-shelves",
+     "data": "2026-12-15T09:00:00+00:00",
+     "primo_visto": "2026-12-16T22:47:17.455213+00:00"
+    },
+    {
+     "titolo": "UK allowed 17 Titanics worth of fish to be caught in excess of scientific advice in the last decade",
+     "link": "https://geographical.co.uk/news/uk-allowed-17-titanics-worth-of-fish-to-be-caught-in-excess-of-scientific-advice-in-last-decade",
+     "data": "2026-12-15T09:00:00+00:00",
+     "primo_visto": "2026-12-16T22:47:17.455213+00:00"
+    },
+    {
+     "titolo": "Global temperatures exceed 2°C above pre-industrial levels for an entire month for the first time",
+     "link": "https://geographical.co.uk/news/global-temperatures-exceed-2c-above-pre-industrial-levels-for-an-entire-month-for-the-first-time",
+     "data": "2026-12-14T09:00:00+00:00",
+     "primo_visto": "2026-12-16T22:47:17.455213+00:00"
+    },
+    {
+     "titolo": "Research roundup: green mirages, city limits and flowing rivers",
+     "link": "https://geographical.co.uk/news/research-roundup-green-mirages-city-limits-flowing-rivers",
+     "data": "2026-12-09T09:00:00+00:00",
+     "primo_visto": "2026-12-16T22:47:17.455213+00:00"
+    },
+    {
+     "titolo": "New report reveals how the Arctic is changing in a warming world",
+     "link": "https://geographical.co.uk/news/new-report-reveals-how-the-arctic-is-changing-in-a-warming-world",
+     "data": "2026-12-09T09:00:00+00:00",
+     "primo_visto": "2026-12-16T22:47:17.455213+00:00"
+    }
+   ]
   },
   {
    "tema": "Dati territoriali, GIS e cartografia",
@@ -129,34 +160,34 @@
    "stato": "ok",
    "articoli": [
     {
-     "titolo": "Rail accidents victims by type of accident and category of persons involved",
-     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/tran_sf_railvi",
-     "data": "2026-12-16T10:00:00+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
-    },
-    {
-     "titolo": "Suicides involving railways",
-     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/tran_sf_railsu",
-     "data": "2026-12-16T10:00:00+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
-    },
-    {
-     "titolo": "Rail accidents involving the transport of dangerous goods",
-     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/tran_sf_raildg",
-     "data": "2026-12-16T10:00:00+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
-    },
-    {
-     "titolo": "Rail accidents by type of accident",
-     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/tran_sf_railac",
-     "data": "2026-12-16T10:00:00+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
+     "titolo": "Persons subject of asylum applications pending at the end of the month - monthly data",
+     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/tps00190",
+     "data": "2026-12-16T22:00:00+00:00",
+     "primo_visto": "2026-12-16T22:47:17.455213+00:00"
     },
     {
      "titolo": "Asylum applicants by type - monthly data",
      "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/tps00189",
-     "data": "2026-12-16T10:00:00+00:00",
+     "data": "2026-12-16T22:00:00+00:00",
      "primo_visto": "2026-12-16T14:54:14.023227+00:00"
+    },
+    {
+     "titolo": "Private sector debt, non-consolidated",
+     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/tipspd10",
+     "data": "2026-12-16T22:00:00+00:00",
+     "primo_visto": "2026-12-16T22:47:17.455213+00:00"
+    },
+    {
+     "titolo": "Private sector credit flow, non-consolidated",
+     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/tipspc10",
+     "data": "2026-12-16T22:00:00+00:00",
+     "primo_visto": "2026-12-16T22:47:17.455213+00:00"
+    },
+    {
+     "titolo": "Real labour productivity per hour worked - quarterly data",
+     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/tipsna71",
+     "data": "2026-12-16T22:00:00+00:00",
+     "primo_visto": "2026-12-16T22:47:17.455213+00:00"
     }
    ]
   },
@@ -164,39 +195,8 @@
    "tema": "Dati territoriali, GIS e cartografia",
    "nome": "EU Space",
    "pagina": "https://eu-space.europa.eu/",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Copernicus Sentinel-3C satellite delivers its first views of Earth",
-     "link": "https://eu-space.europa.eu/news/copernicus-sentinel-3c-satellite-delivers-its-first-views-earth",
-     "data": "2026-10-07T22:00:00+00:00",
-     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
-    },
-    {
-     "titolo": "Countdown to Launch: Copernicus Sentinel-3C Takes Flight on 14 September",
-     "link": "https://eu-space.europa.eu/news/countdown-launch-copernicus-sentinel-3c-takes-flight-14-september",
-     "data": "2026-07-29T22:00:00+00:00",
-     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
-    },
-    {
-     "titolo": "OBSERVER: How the Copernicus Land Monitoring Service helps protect rangelands",
-     "link": "https://eu-space.europa.eu/news/observer-how-copernicus-land-monitoring-service-helps-protect-rangelands",
-     "data": "2026-06-10T22:00:00+00:00",
-     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
-    },
-    {
-     "titolo": "OBSERVER: CORINE Land Cover, a key input to many Copernicus Services",
-     "link": "https://eu-space.europa.eu/news/observer-corine-land-cover-key-input-many-copernicus-services",
-     "data": "2026-06-03T22:00:00+00:00",
-     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
-    },
-    {
-     "titolo": "OBSERVER: ESOTC 2025 — Record heat, melting ice, and a continent under pressure",
-     "link": "https://eu-space.europa.eu/news/observer-esotc-2025-record-heat-melting-ice-and-continent-under-pressure",
-     "data": "2026-05-06T22:00:00+00:00",
-     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
-    }
-   ]
+   "stato": "nofeed",
+   "articoli": []
   },
   {
    "tema": "Dati territoriali, GIS e cartografia",
@@ -243,34 +243,34 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+     "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+     "data": "2026-12-16T21:08:26+00:00",
+     "primo_visto": "2026-12-16T22:47:17.455213+00:00"
+    },
+    {
+     "titolo": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+     "link": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+     "data": "2026-12-16T18:53:01+00:00",
+     "primo_visto": "2026-12-16T22:47:17.455213+00:00"
+    },
+    {
+     "titolo": "OSIRIS-APEX Sees Earth from a Distance",
+     "link": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+     "data": "2026-12-16T16:45:01+00:00",
+     "primo_visto": "2026-12-16T22:47:17.455213+00:00"
+    },
+    {
+     "titolo": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+     "link": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+     "data": "2026-12-16T16:00:54+00:00",
+     "primo_visto": "2026-12-16T22:47:17.455213+00:00"
+    },
+    {
      "titolo": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
      "link": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
      "data": "2026-12-16T13:16:11+00:00",
      "primo_visto": "2026-12-16T14:54:14.023227+00:00"
-    },
-    {
-     "titolo": "NASA’s Hubble Catches an Exploding Star",
-     "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
-     "data": "2026-12-16T13:06:22+00:00",
-     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
-    },
-    {
-     "titolo": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
-     "data": "2026-12-16T05:05:00+00:00",
-     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
-    },
-    {
-     "titolo": "Aqua Satellite Eyes Punjab Fires",
-     "link": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
-     "data": "2026-12-16T05:01:00+00:00",
-     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
-    },
-    {
-     "titolo": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
-     "link": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
-     "data": "2026-12-16T00:30:35+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
     }
    ]
   },
@@ -319,6 +319,18 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "Spatialising Authoritarian Urbanism's (Re)centralising Tendencies",
+     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/geoj.70155?af=R",
+     "data": "2026-12-16T07:34:30+00:00",
+     "primo_visto": "2026-12-16T22:47:17.455213+00:00"
+    },
+    {
+     "titolo": "Trade Networks and Environmental Inequality: A Reassessment of Environmental Colonialism",
+     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/geoj.70150?af=R",
+     "data": "2026-12-16T07:32:28+00:00",
+     "primo_visto": "2026-12-16T22:47:17.455213+00:00"
+    },
+    {
      "titolo": "Rethinking Women's Public Safety as Care in Spaces of Hyperunsafety",
      "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/geoj.70149?af=R",
      "data": "2026-12-12T08:27:52+00:00",
@@ -334,18 +346,6 @@
      "titolo": "Language and Migration: Lost in Translation",
      "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/geoj.70148?af=R",
      "data": "2026-11-28T04:44:25+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Teaching Under Censorship: Learning From Anti‐Surveillance and Anti‐Racist Activism",
-     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/geoj.70147?af=R",
-     "data": "2026-11-28T04:40:16+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Surrounding the Walls: Peripheral Urbanisation and the Dynamics of Informal Economy Near the Kilinto Special Economic Zone, Ethiopia",
-     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/geoj.70146?af=R",
-     "data": "2026-11-28T04:24:50+00:00",
      "primo_visto": "2026-12-13T07:19:44.609487+00:00"
     }
    ]

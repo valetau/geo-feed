@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T16:57:33.662143+00:00",
+ "aggiornato": "2026-12-17T21:30:52.623551+00:00",
  "fonti": [
   {
    "tema": "Geografia internazionale",
@@ -271,8 +271,39 @@
    "tema": "Clima, ambiente e geografia fisica",
    "nome": "NASA – comunicati",
    "pagina": "https://www.nasa.gov/news-release/",
-   "stato": "nofeed",
-   "articoli": []
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Northern Coalsack Nebula",
+     "link": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+     "data": "2026-12-17T17:13:58+00:00",
+     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
+    },
+    {
+     "titolo": "NASA Updates Exploration Architecture to Align with Space Policy",
+     "link": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+     "data": "2026-12-17T16:52:46+00:00",
+     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
+    },
+    {
+     "titolo": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+     "data": "2026-12-17T05:05:00+00:00",
+     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
+    },
+    {
+     "titolo": "Terra’s Parting Shot",
+     "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+     "data": "2026-12-17T05:00:00+00:00",
+     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
+    },
+    {
+     "titolo": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+     "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+     "data": "2026-12-16T23:03:19+00:00",
+     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
+    }
+   ]
   },
   {
    "tema": "Clima, ambiente e geografia fisica",
@@ -813,6 +844,12 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "Discussion: Geographies of radical pluralism and the project",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2777960?af=R",
+     "data": "2026-12-17T03:54:28+00:00",
+     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
+    },
+    {
      "titolo": "Rethinking urban planning for thermal comfort in heat-exposed informal settlements",
      "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2778631?af=R",
      "data": "2026-12-16T06:58:03+00:00",
@@ -834,12 +871,6 @@
      "titolo": "Collaborative placekeeping in Singapore: a scoping review of placekeeping research and initiatives in Singapore",
      "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2772440?af=R",
      "data": "2026-12-14T08:45:02+00:00",
-     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
-    },
-    {
-     "titolo": "Quality of life, place attachment, and proximity: residential narrative on walkable urbanism and a 15-minute city lens in Warsaw",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2776212?af=R",
-     "data": "2026-12-14T08:20:13+00:00",
      "primo_visto": "2026-12-15T07:06:09.048979+00:00"
     }
    ]
@@ -965,6 +996,12 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "One faith, two nations: a comparative analysis of Islamic nationalism in Pakistan and Hindu nationalism in India since 1947",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14608944.2026.2776075?af=R",
+     "data": "2026-12-17T08:13:49+00:00",
+     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
+    },
+    {
      "titolo": "Riding the Saint-Eugène tramway: racism, exile, and identity in Albert Memmi and Naïm Kattan",
      "link": "https://www.tandfonline.com/doi/full/10.1080/14608944.2026.2765695?af=R",
      "data": "2026-12-03T01:56:26+00:00",
@@ -987,12 +1024,6 @@
      "link": "https://www.tandfonline.com/doi/full/10.1080/14608944.2026.2762163?af=R",
      "data": "2026-12-01T10:14:28+00:00",
      "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "The convict body as metaphor: Andaman prisoners and the question of Indian nation",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14608944.2026.2760273?af=R",
-     "data": "2026-11-27T03:32:18+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
     }
    ]
   },
@@ -1002,6 +1033,12 @@
    "pagina": "https://www.tandfonline.com/journals/rpst20",
    "stato": "ok",
    "articoli": [
+    {
+     "titolo": "Neighbourhood effects in the marriage transition: A cure model analysis of Landskrona (Sweden), 1905–67",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/00324728.2026.2764651?af=R",
+     "data": "2026-12-17T10:36:35+00:00",
+     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
+    },
     {
      "titolo": "The coupled-mode model: A two-parameter vector error correction model framework for old-age mortality forecasting",
      "link": "https://www.tandfonline.com/doi/full/10.1080/00324728.2026.2757071?af=R",
@@ -1024,12 +1061,6 @@
      "titolo": "Infant mortality decline in urban Senegal: The case of colonial Saint-Louis, 1880–1921",
      "link": "https://www.tandfonline.com/doi/full/10.1080/00324728.2026.2753748?af=R",
      "data": "2026-11-12T09:33:11+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Measuring irregular migrants in the informal economy",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/00324728.2026.2737080?af=R",
-     "data": "2026-11-03T10:27:53+00:00",
      "primo_visto": "2026-12-13T07:19:44.609487+00:00"
     }
    ]
@@ -1117,6 +1148,24 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "Dreams of presence: a geographical theory of culture",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14649365.2026.2780027?af=R",
+     "data": "2026-12-17T03:35:57+00:00",
+     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
+    },
+    {
+     "titolo": "More than praising the lord: (Em)placing choirs in Swedish crime series Tunna blå linjen [Thin Blue Line]",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14649365.2026.2776185?af=R",
+     "data": "2026-12-16T12:07:02+00:00",
+     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
+    },
+    {
+     "titolo": "Making time for plants. Marking the temporalities, rhythms and durations of vegetal life in times of crisis",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14649365.2026.2777940?af=R",
+     "data": "2026-12-16T11:35:58+00:00",
+     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
+    },
+    {
      "titolo": "Breaking the ‘bubble’. On the atmospherics of loneliness in everyday life in Denmark",
      "link": "https://www.tandfonline.com/doi/full/10.1080/14649365.2026.2776194?af=R",
      "data": "2026-12-14T10:02:17+00:00",
@@ -1126,24 +1175,6 @@
      "titolo": "Contesting the authenticity of Pu’er tea: the rise and fall of the King of Tea Trees",
      "link": "https://www.tandfonline.com/doi/full/10.1080/14649365.2026.2773439?af=R",
      "data": "2026-12-12T01:21:45+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Encountering ideas of place in education: scholarship and practice in place-based learning",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14649365.2026.2776206?af=R",
-     "data": "2026-12-09T04:00:47+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Towards a planetary ethics of care: global youth with/in local treescapes",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14649365.2026.2769800?af=R",
-     "data": "2026-11-27T05:20:49+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Dreams of presence: a geographical theory of culture",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14649365.2026.2761293?af=R",
-     "data": "2026-11-20T04:29:47+00:00",
      "primo_visto": "2026-12-13T07:19:44.609487+00:00"
     }
    ]
@@ -1193,34 +1224,34 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "Amazon.com and the digital growth machine: data centres and the heavy social spatial patterns of urbanization in the Washington Metropolitan Area",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/17535069.2026.2776012?af=R",
+     "data": "2026-12-17T10:53:03+00:00",
+     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
+    },
+    {
      "titolo": "Center–periphery tensions of data center urbanism: territorial politics across three development phases in South Korea",
-     "link": "https://aap.tandfonline.com/doi/full/10.1080/17535069.2026.2772542?af=R",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/17535069.2026.2772542?af=R",
      "data": "2026-12-07T06:04:28+00:00",
-     "primo_visto": "2026-12-17T10:36:27.966885+00:00"
+     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
     },
     {
      "titolo": "Data centre spatialities: new hope for peripheral locations?",
-     "link": "https://aap.tandfonline.com/doi/full/10.1080/17535069.2026.2773077?af=R",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/17535069.2026.2773077?af=R",
      "data": "2026-12-04T05:39:05+00:00",
-     "primo_visto": "2026-12-17T10:36:27.966885+00:00"
+     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
     },
     {
      "titolo": "Everyday practices and temporalities of informal sector entrepreneurship in South Africa’s informal settlements",
-     "link": "https://aap.tandfonline.com/doi/full/10.1080/17535069.2026.2771815?af=R",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/17535069.2026.2771815?af=R",
      "data": "2026-12-01T08:56:02+00:00",
-     "primo_visto": "2026-12-17T10:36:27.966885+00:00"
+     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
     },
     {
      "titolo": "Governing data center development in metropolitan areas: emerging planning responses in Milan",
-     "link": "https://aap.tandfonline.com/doi/full/10.1080/17535069.2026.2767798?af=R",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/17535069.2026.2767798?af=R",
      "data": "2026-11-26T04:55:59+00:00",
-     "primo_visto": "2026-12-17T10:36:27.966885+00:00"
-    },
-    {
-     "titolo": "Cross-sector collaboration in mixed-income initiatives: understanding barriers and facilitators to collaboration and policy implementation in the Choice Neighborhoods Initiative (CNI) in St. Louis, Missouri",
-     "link": "https://aap.tandfonline.com/doi/full/10.1080/17535069.2026.2766879?af=R",
-     "data": "2026-11-26T04:47:55+00:00",
-     "primo_visto": "2026-12-17T10:36:27.966885+00:00"
+     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
     }
    ]
   },

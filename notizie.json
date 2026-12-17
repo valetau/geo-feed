@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T10:36:27.917890+00:00",
+ "aggiornato": "2026-12-17T16:57:33.662143+00:00",
  "fonti": [
   {
    "tema": "Geografia internazionale",
@@ -84,6 +84,18 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "Bilancio demografico mensile – settembre 2026",
+     "link": "https://www.istat.it/sistema-informativo-6/bilancio-demografico-mensile-settembre-2026/",
+     "data": "2026-12-17T13:54:03+00:00",
+     "primo_visto": "2026-12-17T16:57:33.725837+00:00"
+    },
+    {
+     "titolo": "Matrimoni, unioni civili, separazioni e divorzi – Anno 2025",
+     "link": "https://www.istat.it/comunicato-stampa/matrimoni-unioni-civili-separazioni-e-divorzi-anno-2025/",
+     "data": "2026-12-17T11:00:00+00:00",
+     "primo_visto": "2026-12-17T16:57:33.725837+00:00"
+    },
+    {
      "titolo": "Prezzi delle abitazioni (dati provvisori) – III trimestre 2026",
      "link": "https://www.istat.it/comunicato-stampa/prezzi-delle-abitazioni-dati-provvisori-iii-trimestre-2026/",
      "data": "2026-12-17T10:00:14+00:00",
@@ -100,18 +112,6 @@
      "link": "https://www.istat.it/comunicato-stampa/popolazione-residente-e-dinamica-demografica-anno-2025/",
      "data": "2026-12-17T09:00:00+00:00",
      "primo_visto": "2026-12-17T10:36:27.966885+00:00"
-    },
-    {
-     "titolo": "Concorso pubblico a 54 posti di ricercatore di III livello professionale a tempo indeterminato (cod",
-     "link": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-54-posti-di-ricercatore-di-iii-livello-professionale-a-tempo-indeterminato-cod-ric-iii-2025/",
-     "data": "2026-12-17T08:31:30+00:00",
-     "primo_visto": "2026-12-17T10:36:27.966885+00:00"
-    },
-    {
-     "titolo": "Infografica disagio socio-economico – Bari",
-     "link": "https://www.istat.it/infografiche/infografica-disagio-socio-economico-bari/",
-     "data": "2026-12-17T08:30:00+00:00",
-     "primo_visto": "2026-12-17T10:36:27.966885+00:00"
     }
    ]
   },
@@ -119,8 +119,39 @@
    "tema": "Dati territoriali, GIS e cartografia",
    "nome": "IGM",
    "pagina": "https://igmi.esercito.difesa.it/",
-   "stato": "nofeed",
-   "articoli": []
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Sospensione delle visite guidate per le festività natalizie",
+     "link": "https://igmi.esercito.difesa.it/notizie/sospensione-delle-visite-guidate-per-le-festivita-natalizie/",
+     "data": "2026-11-27T08:33:07+00:00",
+     "primo_visto": "2026-12-17T16:57:33.725837+00:00"
+    },
+    {
+     "titolo": "Albo fornitori IGM: pubblicate le nuove modalità e regole di iscrizione",
+     "link": "https://igmi.esercito.difesa.it/notizie/albo-fornitori-igm-pubblicate-le-nuove-modalita-e-regole-di-iscrizione/",
+     "data": "2026-10-21T14:41:37+00:00",
+     "primo_visto": "2026-12-17T16:57:33.725837+00:00"
+    },
+    {
+     "titolo": "Verto On Line: nuove modalità di accesso dal 1 novembre 2026",
+     "link": "https://igmi.esercito.difesa.it/notizie/verto-on-line-nuove-modalita-di-accesso-dal-1-novembre-2026/",
+     "data": "2026-10-07T09:43:18+00:00",
+     "primo_visto": "2026-12-17T16:57:33.725837+00:00"
+    },
+    {
+     "titolo": "Sono un dipendente del Ministero della Difesa. Mi sono registrato senza utilizzare la tessera CMD. Come posso usufruire degli sconti?",
+     "link": "https://igmi.esercito.difesa.it/faq/sono-un-dipendente-del-ministero-della-difesa-mi-sono-registrato-senza-utilizzare-la-tessera-cmd-come-posso-usufruire-degli-sconti/",
+     "data": "2026-09-02T08:19:55+00:00",
+     "primo_visto": "2026-12-17T16:57:33.725837+00:00"
+    },
+    {
+     "titolo": "Sono un dipendente del Ministero della Difesa. Come posso registrarmi per usufruire degli sconti?",
+     "link": "https://igmi.esercito.difesa.it/faq/sono-un-dipendente-del-ministero-della-difesa-come-posso-registrarmi-per-usufruire-degli-sconti/",
+     "data": "2026-09-02T08:03:24+00:00",
+     "primo_visto": "2026-12-17T16:57:33.725837+00:00"
+    }
+   ]
   },
   {
    "tema": "Dati territoriali, GIS e cartografia",
@@ -164,8 +195,39 @@
    "tema": "Dati territoriali, GIS e cartografia",
    "nome": "EU Space",
    "pagina": "https://eu-space.europa.eu/",
-   "stato": "nofeed",
-   "articoli": []
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Copernicus Sentinel-3C satellite delivers its first views of Earth",
+     "link": "https://eu-space.europa.eu/news/copernicus-sentinel-3c-satellite-delivers-its-first-views-earth",
+     "data": "2026-10-07T22:00:00+00:00",
+     "primo_visto": "2026-12-17T16:57:33.725837+00:00"
+    },
+    {
+     "titolo": "Countdown to Launch: Copernicus Sentinel-3C Takes Flight on 14 September",
+     "link": "https://eu-space.europa.eu/news/countdown-launch-copernicus-sentinel-3c-takes-flight-14-september",
+     "data": "2026-07-29T22:00:00+00:00",
+     "primo_visto": "2026-12-17T16:57:33.725837+00:00"
+    },
+    {
+     "titolo": "OBSERVER: How the Copernicus Land Monitoring Service helps protect rangelands",
+     "link": "https://eu-space.europa.eu/news/observer-how-copernicus-land-monitoring-service-helps-protect-rangelands",
+     "data": "2026-06-10T22:00:00+00:00",
+     "primo_visto": "2026-12-17T16:57:33.725837+00:00"
+    },
+    {
+     "titolo": "OBSERVER: CORINE Land Cover, a key input to many Copernicus Services",
+     "link": "https://eu-space.europa.eu/news/observer-corine-land-cover-key-input-many-copernicus-services",
+     "data": "2026-06-03T22:00:00+00:00",
+     "primo_visto": "2026-12-17T16:57:33.725837+00:00"
+    },
+    {
+     "titolo": "OBSERVER: ESOTC 2025 — Record heat, melting ice, and a continent under pressure",
+     "link": "https://eu-space.europa.eu/news/observer-esotc-2025-record-heat-melting-ice-and-continent-under-pressure",
+     "data": "2026-05-06T22:00:00+00:00",
+     "primo_visto": "2026-12-17T16:57:33.725837+00:00"
+    }
+   ]
   },
   {
    "tema": "Dati territoriali, GIS e cartografia",
@@ -209,39 +271,8 @@
    "tema": "Clima, ambiente e geografia fisica",
    "nome": "NASA – comunicati",
    "pagina": "https://www.nasa.gov/news-release/",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-     "data": "2026-12-17T05:05:00+00:00",
-     "primo_visto": "2026-12-17T10:36:27.966885+00:00"
-    },
-    {
-     "titolo": "Terra’s Parting Shot",
-     "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-     "data": "2026-12-17T05:00:00+00:00",
-     "primo_visto": "2026-12-17T10:36:27.966885+00:00"
-    },
-    {
-     "titolo": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-     "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-     "data": "2026-12-16T23:03:19+00:00",
-     "primo_visto": "2026-12-17T02:53:55.691383+00:00"
-    },
-    {
-     "titolo": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-     "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-     "data": "2026-12-16T21:08:26+00:00",
-     "primo_visto": "2026-12-16T22:47:17.455213+00:00"
-    },
-    {
-     "titolo": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-     "link": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
-     "data": "2026-12-16T18:53:01+00:00",
-     "primo_visto": "2026-12-16T22:47:17.455213+00:00"
-    }
-   ]
+   "stato": "nofeed",
+   "articoli": []
   },
   {
    "tema": "Clima, ambiente e geografia fisica",

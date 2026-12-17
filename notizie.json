@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T22:47:17.294004+00:00",
+ "aggiornato": "2026-12-17T02:53:55.632100+00:00",
  "fonti": [
   {
    "tema": "Geografia internazionale",
@@ -243,6 +243,12 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+     "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+     "data": "2026-12-16T23:03:19+00:00",
+     "primo_visto": "2026-12-17T02:53:55.691383+00:00"
+    },
+    {
      "titolo": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
      "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
      "data": "2026-12-16T21:08:26+00:00",
@@ -265,12 +271,6 @@
      "link": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
      "data": "2026-12-16T16:00:54+00:00",
      "primo_visto": "2026-12-16T22:47:17.455213+00:00"
-    },
-    {
-     "titolo": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
-     "link": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
-     "data": "2026-12-16T13:16:11+00:00",
-     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
     }
    ]
   },

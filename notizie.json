@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T01:00:35.768374+00:00",
+ "aggiornato": "2026-12-18T07:14:52.271234+00:00",
  "fonti": [
   {
    "tema": "Geografia internazionale",
@@ -233,39 +233,8 @@
    "tema": "Dati territoriali, GIS e cartografia",
    "nome": "Master GIS UNIPD",
    "pagina": "https://mastergiscience.it/",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "La terza conferenza internazionale sulle azioni per il clima e la transizione giusta",
-     "link": "https://mastergiscience.it/la-terza-conferenza-internazionale-sulle-azioni-per-il-clima-e-la-transizione-giusta/?utm_source=rss&utm_medium=rss&utm_campaign=la-terza-conferenza-internazionale-sulle-azioni-per-il-clima-e-la-transizione-giusta",
-     "data": "2026-12-02T18:41:59+00:00",
-     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
-    },
-    {
-     "titolo": "Pubblicato il libro open access Climate Justice on Earth: ricerca e azione per la giustizia climatica",
-     "link": "https://mastergiscience.it/pubblicato-il-libro-open-access-climate-justice-on-earth-ricerca-e-azione-per-la-giustizia-climatica/?utm_source=rss&utm_medium=rss&utm_campaign=pubblicato-il-libro-open-access-climate-justice-on-earth-ricerca-e-azione-per-la-giustizia-climatica",
-     "data": "2026-11-26T08:32:05+00:00",
-     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
-    },
-    {
-     "titolo": "GIS e Citizen Science per monitorare il gas flaring in Amazzonia: leggi la nuova ricerca",
-     "link": "https://mastergiscience.it/gis-e-citizen-science-per-monitorare-il-gas-flaring-in-amazzonia-leggi-la-nuova-ricerca/?utm_source=rss&utm_medium=rss&utm_campaign=gis-e-citizen-science-per-monitorare-il-gas-flaring-in-amazzonia-leggi-la-nuova-ricerca",
-     "data": "2026-11-23T14:51:28+00:00",
-     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
-    },
-    {
-     "titolo": "SKY4ALL: il prototipo SAPR open autocostruito",
-     "link": "https://mastergiscience.it/sky4all-il-prototipo-sapr-open-autocostruito/?utm_source=rss&utm_medium=rss&utm_campaign=sky4all-il-prototipo-sapr-open-autocostruito",
-     "data": "2026-11-17T15:22:01+00:00",
-     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
-    },
-    {
-     "titolo": "Un tool open source per mappare le isole di calore urbane",
-     "link": "https://mastergiscience.it/evento-un-tool-open-source-per-mappare-le-isole-di-calore-urbane/?utm_source=rss&utm_medium=rss&utm_campaign=evento-un-tool-open-source-per-mappare-le-isole-di-calore-urbane",
-     "data": "2026-11-12T13:49:14+00:00",
-     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
-    }
-   ]
+   "stato": "nofeed",
+   "articoli": []
   },
   {
    "tema": "Clima, ambiente e geografia fisica",
@@ -273,6 +242,24 @@
    "pagina": "https://www.nasa.gov/news-release/",
    "stato": "ok",
    "articoli": [
+    {
+     "titolo": "Perseverance Update: The Martian Graffiti Artist",
+     "link": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+     "data": "2026-12-18T06:12:30+00:00",
+     "primo_visto": "2026-12-18T07:14:52.321823+00:00"
+    },
+    {
+     "titolo": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+     "data": "2026-12-18T05:05:00+00:00",
+     "primo_visto": "2026-12-18T07:14:52.321823+00:00"
+    },
+    {
+     "titolo": "A Gold View of the Blue Planet",
+     "link": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+     "data": "2026-12-18T05:01:00+00:00",
+     "primo_visto": "2026-12-18T07:14:52.321823+00:00"
+    },
     {
      "titolo": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
      "link": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
@@ -284,24 +271,6 @@
      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
      "data": "2026-12-17T22:05:52+00:00",
      "primo_visto": "2026-12-18T01:00:35.825589+00:00"
-    },
-    {
-     "titolo": "Northern Coalsack Nebula",
-     "link": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
-     "data": "2026-12-17T17:13:58+00:00",
-     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
-    },
-    {
-     "titolo": "NASA Updates Exploration Architecture to Align with Space Policy",
-     "link": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-     "data": "2026-12-17T16:52:46+00:00",
-     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
-    },
-    {
-     "titolo": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-     "data": "2026-12-17T05:05:00+00:00",
-     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
     }
    ]
   },
@@ -731,33 +700,33 @@
    "articoli": [
     {
      "titolo": "Women’s Informal Housing Struggles in Lisbon: Occupation as Gendered Home- and City-Making",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14036096.2026.2772772?af=R",
+     "link": "https://srhe.tandfonline.com/doi/full/10.1080/14036096.2026.2772772?af=R",
      "data": "2026-12-07T07:32:48+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "primo_visto": "2026-12-18T07:14:52.321823+00:00"
     },
     {
      "titolo": "Bold New World, or Back to the Future?",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14036096.2026.2768260?af=R",
+     "link": "https://srhe.tandfonline.com/doi/full/10.1080/14036096.2026.2768260?af=R",
      "data": "2026-12-05T07:56:11+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "primo_visto": "2026-12-18T07:14:52.321823+00:00"
     },
     {
      "titolo": "State as the Ultimate Landlord? Shifting Social Contract, Rights and Expectations in the Republic of Georgia",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14036096.2026.2764822?af=R",
+     "link": "https://srhe.tandfonline.com/doi/full/10.1080/14036096.2026.2764822?af=R",
      "data": "2026-11-18T10:44:59+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "primo_visto": "2026-12-18T07:14:52.321823+00:00"
     },
     {
      "titolo": "Social Image or Identity Expression? Assessing Low-Income Housing Reputation Based on Residents Perception in Iran",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14036096.2026.2758326?af=R",
+     "link": "https://srhe.tandfonline.com/doi/full/10.1080/14036096.2026.2758326?af=R",
      "data": "2026-11-16T06:12:09+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "primo_visto": "2026-12-18T07:14:52.321823+00:00"
     },
     {
      "titolo": "Housing Systems Through Time: Trajectories, Accumulation and Uneven Futures",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14036096.2026.2764212?af=R",
+     "link": "https://srhe.tandfonline.com/doi/full/10.1080/14036096.2026.2764212?af=R",
      "data": "2026-11-13T08:27:34+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "primo_visto": "2026-12-18T07:14:52.321823+00:00"
     }
    ]
   },

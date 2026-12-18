@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T14:26:40.359566+00:00",
+ "aggiornato": "2026-12-18T19:17:46.823554+00:00",
  "fonti": [
   {
    "tema": "Geografia internazionale",
@@ -243,34 +243,34 @@
    "stato": "ok",
    "articoli": [
     {
-     "titolo": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
-     "link": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
-     "data": "2026-12-18T13:00:00+00:00",
-     "primo_visto": "2026-12-18T14:26:40.413286+00:00"
+     "titolo": "Space Station Festivities",
+     "link": "https://www.nasa.gov/image-article/space-station-festivities/",
+     "data": "2026-12-18T17:10:13+00:00",
+     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
     },
     {
-     "titolo": "Perseverance Update: The Martian Graffiti Artist",
-     "link": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
-     "data": "2026-12-18T06:12:30+00:00",
-     "primo_visto": "2026-12-18T07:14:52.321823+00:00"
+     "titolo": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+     "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+     "data": "2026-12-18T16:56:28+00:00",
+     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
     },
     {
-     "titolo": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
-     "data": "2026-12-18T05:05:00+00:00",
-     "primo_visto": "2026-12-18T07:14:52.321823+00:00"
+     "titolo": "EIC: Earth Science Technology Office",
+     "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+     "data": "2026-12-18T16:00:00+00:00",
+     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
     },
     {
-     "titolo": "A Gold View of the Blue Planet",
-     "link": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
-     "data": "2026-12-18T05:01:00+00:00",
-     "primo_visto": "2026-12-18T07:14:52.321823+00:00"
+     "titolo": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+     "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+     "data": "2026-12-18T15:42:24+00:00",
+     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
     },
     {
-     "titolo": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
-     "link": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
-     "data": "2026-12-17T23:11:51+00:00",
-     "primo_visto": "2026-12-18T01:00:35.825589+00:00"
+     "titolo": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+     "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+     "data": "2026-12-18T15:27:54+00:00",
+     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
     }
    ]
   },
@@ -357,6 +357,12 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "Time to Think: Relationally, Outwardly and Politically",
+     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/tran.70115?af=R",
+     "data": "2026-12-17T16:56:10+00:00",
+     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
+    },
+    {
      "titolo": "Umbrography: Shadow Photography and the Politics of Urban in/Visibility",
      "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/tran.70117?af=R",
      "data": "2026-12-10T13:16:59+00:00",
@@ -378,12 +384,6 @@
      "titolo": "Discretion and Transparency in the Digitalising State: Geographies of Decision‐Making in a Mexican Municipality",
      "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/tran.70112?af=R",
      "data": "2026-11-24T11:55:22+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Ambiguous Proximity: The Emergence of Hyperlocal Geographies of Care During the COVID‐19 Pandemic",
-     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/tran.70114?af=R",
-     "data": "2026-11-24T05:25:51+00:00",
      "primo_visto": "2026-12-13T07:19:44.609487+00:00"
     }
    ]
@@ -700,33 +700,33 @@
    "articoli": [
     {
      "titolo": "Women’s Informal Housing Struggles in Lisbon: Occupation as Gendered Home- and City-Making",
-     "link": "https://srhe.tandfonline.com/doi/full/10.1080/14036096.2026.2772772?af=R",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14036096.2026.2772772?af=R",
      "data": "2026-12-07T07:32:48+00:00",
-     "primo_visto": "2026-12-18T07:14:52.321823+00:00"
+     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
     },
     {
      "titolo": "Bold New World, or Back to the Future?",
-     "link": "https://srhe.tandfonline.com/doi/full/10.1080/14036096.2026.2768260?af=R",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14036096.2026.2768260?af=R",
      "data": "2026-12-05T07:56:11+00:00",
-     "primo_visto": "2026-12-18T07:14:52.321823+00:00"
+     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
     },
     {
      "titolo": "State as the Ultimate Landlord? Shifting Social Contract, Rights and Expectations in the Republic of Georgia",
-     "link": "https://srhe.tandfonline.com/doi/full/10.1080/14036096.2026.2764822?af=R",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14036096.2026.2764822?af=R",
      "data": "2026-11-18T10:44:59+00:00",
-     "primo_visto": "2026-12-18T07:14:52.321823+00:00"
+     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
     },
     {
      "titolo": "Social Image or Identity Expression? Assessing Low-Income Housing Reputation Based on Residents Perception in Iran",
-     "link": "https://srhe.tandfonline.com/doi/full/10.1080/14036096.2026.2758326?af=R",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14036096.2026.2758326?af=R",
      "data": "2026-11-16T06:12:09+00:00",
-     "primo_visto": "2026-12-18T07:14:52.321823+00:00"
+     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
     },
     {
      "titolo": "Housing Systems Through Time: Trajectories, Accumulation and Uneven Futures",
-     "link": "https://srhe.tandfonline.com/doi/full/10.1080/14036096.2026.2764212?af=R",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14036096.2026.2764212?af=R",
      "data": "2026-11-13T08:27:34+00:00",
-     "primo_visto": "2026-12-18T07:14:52.321823+00:00"
+     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
     }
    ]
   },
@@ -736,6 +736,12 @@
    "pagina": "https://www.tandfonline.com/journals/reuj20",
    "stato": "ok",
    "articoli": [
+    {
+     "titolo": "Revisiting Radburn: grand narratives, minor matters and archival research in Australian housing policy",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/19491247.2026.2743234?af=R",
+     "data": "2026-12-18T11:25:44+00:00",
+     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
+    },
     {
      "titolo": "The Story of Capital: What Everyone Should Know About How Capital Works",
      "link": "https://www.tandfonline.com/doi/full/10.1080/19491247.2026.2778178?af=R",
@@ -758,12 +764,6 @@
      "titolo": "How access to public facilities changes the price discount of informal tenure: evidence from Shenzhen, China",
      "link": "https://www.tandfonline.com/doi/full/10.1080/19491247.2026.2757273?af=R",
      "data": "2026-11-17T11:00:22+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "On crowding – or, how to measure a housing program",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/19491247.2026.2757271?af=R",
-     "data": "2026-11-13T11:11:26+00:00",
      "primo_visto": "2026-12-13T07:19:44.609487+00:00"
     }
    ]
@@ -813,6 +813,12 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "“STREET VENDORS MUST GO”: the unaccepted ‘third-world looking’ streetscape in Melbourne",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2778630?af=R",
+     "data": "2026-12-18T10:09:46+00:00",
+     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
+    },
+    {
      "titolo": "Discussion: Geographies of radical pluralism and the project",
      "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2777960?af=R",
      "data": "2026-12-17T03:54:28+00:00",
@@ -835,12 +841,6 @@
      "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2767245?af=R",
      "data": "2026-12-15T04:08:17+00:00",
      "primo_visto": "2026-12-16T14:54:14.023227+00:00"
-    },
-    {
-     "titolo": "Collaborative placekeeping in Singapore: a scoping review of placekeeping research and initiatives in Singapore",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2772440?af=R",
-     "data": "2026-12-14T08:45:02+00:00",
-     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
     }
    ]
   },
@@ -1118,6 +1118,12 @@
    "articoli": [
     {
      "titolo": "Dreams of presence: a geographical theory of culture",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/14649365.2026.2780028?af=R",
+     "data": "2026-12-18T04:54:18+00:00",
+     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
+    },
+    {
+     "titolo": "Dreams of presence: a geographical theory of culture",
      "link": "https://www.tandfonline.com/doi/full/10.1080/14649365.2026.2780027?af=R",
      "data": "2026-12-17T03:35:57+00:00",
      "primo_visto": "2026-12-17T21:30:52.668707+00:00"
@@ -1139,12 +1145,6 @@
      "link": "https://www.tandfonline.com/doi/full/10.1080/14649365.2026.2776194?af=R",
      "data": "2026-12-14T10:02:17+00:00",
      "primo_visto": "2026-12-15T07:06:09.048979+00:00"
-    },
-    {
-     "titolo": "Contesting the authenticity of Pu’er tea: the rise and fall of the King of Tea Trees",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14649365.2026.2773439?af=R",
-     "data": "2026-12-12T01:21:45+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
     }
    ]
   },
@@ -1307,34 +1307,34 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "Microgeographies of Performative Space. Power, Body, and Memory on Stage: Elvio Porta and Armando Pugliese’s Masaniello",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/2373566X.2026.2759586?af=R",
+     "data": "2026-12-17T09:13:45+00:00",
+     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
+    },
+    {
+     "titolo": "Re-Appropriating City Space: Biopolitics from Below and Place Making Approaches of Street Hawkers in Neo Liberal Urban Landscape of Kolkata",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/2373566X.2026.2759587?af=R",
+     "data": "2026-12-17T09:12:00+00:00",
+     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
+    },
+    {
+     "titolo": "In Defence of Open-Ended Retreats in Interdisciplinary Fields: A Compendium Demonstration by ECRs",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/2373566X.2026.2751502?af=R",
+     "data": "2026-12-17T09:11:06+00:00",
+     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
+    },
+    {
+     "titolo": "Geologizing Actions: Questioning Our Place on Earth with Hijikata Tatsumi’s Wind Motifs",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/2373566X.2026.2751501?af=R",
+     "data": "2026-12-17T09:06:56+00:00",
+     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
+    },
+    {
      "titolo": "Queer(y)ing Environmental Justice: How Can a Research Comic Empower Minoritarian Voices in Climate Discourse?",
      "link": "https://www.tandfonline.com/doi/full/10.1080/2373566X.2026.2750555?af=R",
      "data": "2026-12-15T07:40:57+00:00",
      "primo_visto": "2026-12-16T14:54:14.023227+00:00"
-    },
-    {
-     "titolo": "Editorial Board EOV",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/2373566X.2026.2767592?af=R",
-     "data": "2026-12-08T09:24:03+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Editors’ Note of Appreciation",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/2373566X.2026.2767578?af=R",
-     "data": "2026-12-08T09:24:03+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Storytelling, Zines, and Planetary Hope: Envisioning Plural Futures in a Climate-Changed World",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/2373566X.2026.2751504?af=R",
-     "data": "2026-11-16T10:12:09+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Creativity, Ethics, and Stanislavski’s System for Creating Affect and Emotion",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/2373566X.2026.2751503?af=R",
-     "data": "2026-11-16T10:02:18+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
     }
    ]
   }

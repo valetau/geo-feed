@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T19:17:46.823554+00:00",
+ "aggiornato": "2026-12-18T23:06:09.361745+00:00",
  "fonti": [
   {
    "tema": "Geografia internazionale",
@@ -195,8 +195,39 @@
    "tema": "Dati territoriali, GIS e cartografia",
    "nome": "EU Space",
    "pagina": "https://eu-space.europa.eu/",
-   "stato": "nofeed",
-   "articoli": []
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Copernicus Sentinel-3C satellite delivers its first views of Earth",
+     "link": "https://eu-space.europa.eu/news/copernicus-sentinel-3c-satellite-delivers-its-first-views-earth",
+     "data": "2026-10-07T22:00:00+00:00",
+     "primo_visto": "2026-12-18T23:06:09.414091+00:00"
+    },
+    {
+     "titolo": "Countdown to Launch: Copernicus Sentinel-3C Takes Flight on 14 September",
+     "link": "https://eu-space.europa.eu/news/countdown-launch-copernicus-sentinel-3c-takes-flight-14-september",
+     "data": "2026-07-29T22:00:00+00:00",
+     "primo_visto": "2026-12-18T23:06:09.414091+00:00"
+    },
+    {
+     "titolo": "OBSERVER: How the Copernicus Land Monitoring Service helps protect rangelands",
+     "link": "https://eu-space.europa.eu/news/observer-how-copernicus-land-monitoring-service-helps-protect-rangelands",
+     "data": "2026-06-10T22:00:00+00:00",
+     "primo_visto": "2026-12-18T23:06:09.414091+00:00"
+    },
+    {
+     "titolo": "OBSERVER: CORINE Land Cover, a key input to many Copernicus Services",
+     "link": "https://eu-space.europa.eu/news/observer-corine-land-cover-key-input-many-copernicus-services",
+     "data": "2026-06-03T22:00:00+00:00",
+     "primo_visto": "2026-12-18T23:06:09.414091+00:00"
+    },
+    {
+     "titolo": "OBSERVER: ESOTC 2025 — Record heat, melting ice, and a continent under pressure",
+     "link": "https://eu-space.europa.eu/news/observer-esotc-2025-record-heat-melting-ice-and-continent-under-pressure",
+     "data": "2026-05-06T22:00:00+00:00",
+     "primo_visto": "2026-12-18T23:06:09.414091+00:00"
+    }
+   ]
   },
   {
    "tema": "Dati territoriali, GIS e cartografia",
@@ -243,6 +274,18 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+     "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+     "data": "2026-12-18T20:21:49+00:00",
+     "primo_visto": "2026-12-18T23:06:09.414091+00:00"
+    },
+    {
+     "titolo": "NASA Takes Quantum Communications to Skies",
+     "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+     "data": "2026-12-18T19:22:10+00:00",
+     "primo_visto": "2026-12-18T23:06:09.414091+00:00"
+    },
+    {
      "titolo": "Space Station Festivities",
      "link": "https://www.nasa.gov/image-article/space-station-festivities/",
      "data": "2026-12-18T17:10:13+00:00",
@@ -258,18 +301,6 @@
      "titolo": "EIC: Earth Science Technology Office",
      "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
      "data": "2026-12-18T16:00:00+00:00",
-     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
-    },
-    {
-     "titolo": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-     "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
-     "data": "2026-12-18T15:42:24+00:00",
-     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
-    },
-    {
-     "titolo": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
-     "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
-     "data": "2026-12-18T15:27:54+00:00",
      "primo_visto": "2026-12-18T19:17:46.872742+00:00"
     }
    ]
@@ -319,6 +350,12 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "Watering the Commercial Home Garden: Climate‐Smart Irrigation and the Reproduction of Agrarian Vulnerability in Sri Lanka's North Central Dry Zone",
+     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/geoj.70154?af=R",
+     "data": "2026-12-18T05:06:01+00:00",
+     "primo_visto": "2026-12-18T23:06:09.414091+00:00"
+    },
+    {
      "titolo": "Spatialising Authoritarian Urbanism's (Re)centralising Tendencies",
      "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/geoj.70155?af=R",
      "data": "2026-12-16T07:34:30+00:00",
@@ -340,12 +377,6 @@
      "titolo": "The Enhanced Games: From Sporting Spectacle to Unequal Geographies of Future Enhanced Sport",
      "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/geoj.70151?af=R",
      "data": "2026-12-07T06:45:01+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Language and Migration: Lost in Translation",
-     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/geoj.70148?af=R",
-     "data": "2026-11-28T04:44:25+00:00",
      "primo_visto": "2026-12-13T07:19:44.609487+00:00"
     }
    ]

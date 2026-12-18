@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T21:30:52.623551+00:00",
+ "aggiornato": "2026-12-18T01:00:35.768374+00:00",
  "fonti": [
   {
    "tema": "Geografia internazionale",
@@ -160,34 +160,34 @@
    "stato": "ok",
    "articoli": [
     {
-     "titolo": "Decisions granting temporary protection to unaccompanied minors by citizenship, age and sex - monthly data",
-     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/migr_asyumtpfm",
+     "titolo": "Energy market indicator",
+     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/nrg_ind_market",
+     "data": "2026-12-18T10:00:00+00:00",
+     "primo_visto": "2026-12-18T01:00:35.825589+00:00"
+    },
+    {
+     "titolo": "Unemployment by sex and age - monthly data",
+     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/une_rt_m",
      "data": "2026-12-17T22:00:00+00:00",
-     "primo_visto": "2026-12-17T10:36:27.966885+00:00"
+     "primo_visto": "2026-12-18T01:00:35.825589+00:00"
     },
     {
-     "titolo": "Decisions granting temporary protection by citizenship, age and sex - monthly data",
-     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/migr_asytpfm",
+     "titolo": "Net social benefits by function",
+     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/tps00083",
      "data": "2026-12-17T22:00:00+00:00",
-     "primo_visto": "2026-12-17T10:36:27.966885+00:00"
+     "primo_visto": "2026-12-18T01:00:35.825589+00:00"
     },
     {
-     "titolo": "Persons subject of asylum applications pending at the end of the month - monthly data",
-     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/tps00190",
-     "data": "2026-12-17T10:00:00+00:00",
-     "primo_visto": "2026-12-16T22:47:17.455213+00:00"
+     "titolo": "Social benefits by function - million EUR",
+     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/tps00082",
+     "data": "2026-12-17T22:00:00+00:00",
+     "primo_visto": "2026-12-18T01:00:35.825589+00:00"
     },
     {
-     "titolo": "Asylum applicants by type - monthly data",
-     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/tps00189",
-     "data": "2026-12-17T10:00:00+00:00",
-     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
-    },
-    {
-     "titolo": "Labour productivity per hour worked - annual data",
-     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/tipsna70",
-     "data": "2026-12-17T10:00:00+00:00",
-     "primo_visto": "2026-12-17T10:36:27.966885+00:00"
+     "titolo": "Private sector debt, non-consolidated",
+     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/tipspd10",
+     "data": "2026-12-17T22:00:00+00:00",
+     "primo_visto": "2026-12-18T01:00:35.825589+00:00"
     }
    ]
   },
@@ -274,6 +274,18 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+     "link": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+     "data": "2026-12-17T23:11:51+00:00",
+     "primo_visto": "2026-12-18T01:00:35.825589+00:00"
+    },
+    {
+     "titolo": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+     "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+     "data": "2026-12-17T22:05:52+00:00",
+     "primo_visto": "2026-12-18T01:00:35.825589+00:00"
+    },
+    {
      "titolo": "Northern Coalsack Nebula",
      "link": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
      "data": "2026-12-17T17:13:58+00:00",
@@ -289,18 +301,6 @@
      "titolo": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
      "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
      "data": "2026-12-17T05:05:00+00:00",
-     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
-    },
-    {
-     "titolo": "Terra’s Parting Shot",
-     "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-     "data": "2026-12-17T05:00:00+00:00",
-     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
-    },
-    {
-     "titolo": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-     "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-     "data": "2026-12-16T23:03:19+00:00",
      "primo_visto": "2026-12-17T21:30:52.668707+00:00"
     }
    ]

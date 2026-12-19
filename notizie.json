@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T02:41:53.632766+00:00",
+ "aggiornato": "2026-12-19T08:38:08.949605+00:00",
  "fonti": [
   {
    "tema": "Geografia internazionale",
@@ -43,8 +43,39 @@
    "tema": "Geografia internazionale",
    "nome": "Geographical (RGS-IBG)",
    "pagina": "https://geographical.co.uk/news",
-   "stato": "nofeed",
-   "articoli": []
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Critical climate tipping points identified for Antarctic ice shelves",
+     "link": "https://geographical.co.uk/news/critical-climate-tipping-points-identified-for-antarctic-ice-shelves",
+     "data": "2026-12-15T09:00:00+00:00",
+     "primo_visto": "2026-12-19T08:38:09.002138+00:00"
+    },
+    {
+     "titolo": "UK ministers face calls to explain deepening fishing links with Faroe Islands",
+     "link": "https://geographical.co.uk/news/uk-ministers-face-calls-to-explain-deepening-fishing-links-with-faroe-islands",
+     "data": "2026-12-15T09:00:00+00:00",
+     "primo_visto": "2026-12-19T08:38:09.002138+00:00"
+    },
+    {
+     "titolo": "UK allowed 17 Titanics worth of fish to be caught in excess of scientific advice in the last decade",
+     "link": "https://geographical.co.uk/news/uk-allowed-17-titanics-worth-of-fish-to-be-caught-in-excess-of-scientific-advice-in-last-decade",
+     "data": "2026-12-15T09:00:00+00:00",
+     "primo_visto": "2026-12-19T08:38:09.002138+00:00"
+    },
+    {
+     "titolo": "Global temperatures exceed 2°C above pre-industrial levels for an entire month for the first time",
+     "link": "https://geographical.co.uk/news/global-temperatures-exceed-2c-above-pre-industrial-levels-for-an-entire-month-for-the-first-time",
+     "data": "2026-12-14T09:00:00+00:00",
+     "primo_visto": "2026-12-19T08:38:09.002138+00:00"
+    },
+    {
+     "titolo": "Research roundup: green mirages, city limits and flowing rivers",
+     "link": "https://geographical.co.uk/news/research-roundup-green-mirages-city-limits-flowing-rivers",
+     "data": "2026-12-09T09:00:00+00:00",
+     "primo_visto": "2026-12-19T08:38:09.002138+00:00"
+    }
+   ]
   },
   {
    "tema": "Dati territoriali, GIS e cartografia",
@@ -129,6 +160,18 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "Goods transport by inland waterways",
+     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/ttr00007",
+     "data": "2026-12-18T22:00:00+00:00",
+     "primo_visto": "2026-12-19T08:38:09.002138+00:00"
+    },
+    {
+     "titolo": "Container transport by size of container",
+     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/iww_go_acsize",
+     "data": "2026-12-18T22:00:00+00:00",
+     "primo_visto": "2026-12-19T08:38:09.002138+00:00"
+    },
+    {
      "titolo": "Private sector debt, non-consolidated",
      "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/tipspd10",
      "data": "2026-12-18T10:00:00+00:00",
@@ -143,18 +186,6 @@
     {
      "titolo": "Real labour productivity per hour worked - quarterly data",
      "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/tipsna71",
-     "data": "2026-12-18T10:00:00+00:00",
-     "primo_visto": "2026-12-18T14:26:40.413286+00:00"
-    },
-    {
-     "titolo": "Labour productivity per hour worked - annual data",
-     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/tipsna70",
-     "data": "2026-12-18T10:00:00+00:00",
-     "primo_visto": "2026-12-18T14:26:40.413286+00:00"
-    },
-    {
-     "titolo": "Employees, domestic concept - annual data",
-     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/tipsna62",
      "data": "2026-12-18T10:00:00+00:00",
      "primo_visto": "2026-12-18T14:26:40.413286+00:00"
     }
@@ -243,6 +274,18 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+     "data": "2026-12-19T05:05:00+00:00",
+     "primo_visto": "2026-12-19T08:38:09.002138+00:00"
+    },
+    {
+     "titolo": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+     "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+     "data": "2026-12-19T03:21:02+00:00",
+     "primo_visto": "2026-12-19T08:38:09.002138+00:00"
+    },
+    {
      "titolo": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
      "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
      "data": "2026-12-18T23:22:21+00:00",
@@ -259,18 +302,6 @@
      "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
      "data": "2026-12-18T19:22:10+00:00",
      "primo_visto": "2026-12-18T23:06:09.414091+00:00"
-    },
-    {
-     "titolo": "Space Station Festivities",
-     "link": "https://www.nasa.gov/image-article/space-station-festivities/",
-     "data": "2026-12-18T17:10:13+00:00",
-     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
-    },
-    {
-     "titolo": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-     "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-     "data": "2026-12-18T16:56:28+00:00",
-     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T08:38:08.949605+00:00",
+ "aggiornato": "2026-12-19T14:41:19.522169+00:00",
  "fonti": [
   {
    "tema": "Geografia internazionale",
@@ -195,39 +195,8 @@
    "tema": "Dati territoriali, GIS e cartografia",
    "nome": "EU Space",
    "pagina": "https://eu-space.europa.eu/",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Copernicus Sentinel-3C satellite delivers its first views of Earth",
-     "link": "https://eu-space.europa.eu/news/copernicus-sentinel-3c-satellite-delivers-its-first-views-earth",
-     "data": "2026-10-07T22:00:00+00:00",
-     "primo_visto": "2026-12-18T23:06:09.414091+00:00"
-    },
-    {
-     "titolo": "Countdown to Launch: Copernicus Sentinel-3C Takes Flight on 14 September",
-     "link": "https://eu-space.europa.eu/news/countdown-launch-copernicus-sentinel-3c-takes-flight-14-september",
-     "data": "2026-07-29T22:00:00+00:00",
-     "primo_visto": "2026-12-18T23:06:09.414091+00:00"
-    },
-    {
-     "titolo": "OBSERVER: How the Copernicus Land Monitoring Service helps protect rangelands",
-     "link": "https://eu-space.europa.eu/news/observer-how-copernicus-land-monitoring-service-helps-protect-rangelands",
-     "data": "2026-06-10T22:00:00+00:00",
-     "primo_visto": "2026-12-18T23:06:09.414091+00:00"
-    },
-    {
-     "titolo": "OBSERVER: CORINE Land Cover, a key input to many Copernicus Services",
-     "link": "https://eu-space.europa.eu/news/observer-corine-land-cover-key-input-many-copernicus-services",
-     "data": "2026-06-03T22:00:00+00:00",
-     "primo_visto": "2026-12-18T23:06:09.414091+00:00"
-    },
-    {
-     "titolo": "OBSERVER: ESOTC 2025 — Record heat, melting ice, and a continent under pressure",
-     "link": "https://eu-space.europa.eu/news/observer-esotc-2025-record-heat-melting-ice-and-continent-under-pressure",
-     "data": "2026-05-06T22:00:00+00:00",
-     "primo_visto": "2026-12-18T23:06:09.414091+00:00"
-    }
-   ]
+   "stato": "nofeed",
+   "articoli": []
   },
   {
    "tema": "Dati territoriali, GIS e cartografia",

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T23:06:09.361745+00:00",
+ "aggiornato": "2026-12-19T02:41:53.632766+00:00",
  "fonti": [
   {
    "tema": "Geografia internazionale",
@@ -43,39 +43,8 @@
    "tema": "Geografia internazionale",
    "nome": "Geographical (RGS-IBG)",
    "pagina": "https://geographical.co.uk/news",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Critical climate tipping points identified for Antarctic ice shelves",
-     "link": "https://geographical.co.uk/news/critical-climate-tipping-points-identified-for-antarctic-ice-shelves",
-     "data": "2026-12-15T09:00:00+00:00",
-     "primo_visto": "2026-12-16T22:47:17.455213+00:00"
-    },
-    {
-     "titolo": "UK ministers face calls to explain deepening fishing links with Faroe Islands",
-     "link": "https://geographical.co.uk/news/uk-ministers-face-calls-to-explain-deepening-fishing-links-with-faroe-islands",
-     "data": "2026-12-15T09:00:00+00:00",
-     "primo_visto": "2026-12-18T14:26:40.413286+00:00"
-    },
-    {
-     "titolo": "UK allowed 17 Titanics worth of fish to be caught in excess of scientific advice in the last decade",
-     "link": "https://geographical.co.uk/news/uk-allowed-17-titanics-worth-of-fish-to-be-caught-in-excess-of-scientific-advice-in-last-decade",
-     "data": "2026-12-15T09:00:00+00:00",
-     "primo_visto": "2026-12-16T22:47:17.455213+00:00"
-    },
-    {
-     "titolo": "Global temperatures exceed 2°C above pre-industrial levels for an entire month for the first time",
-     "link": "https://geographical.co.uk/news/global-temperatures-exceed-2c-above-pre-industrial-levels-for-an-entire-month-for-the-first-time",
-     "data": "2026-12-14T09:00:00+00:00",
-     "primo_visto": "2026-12-16T22:47:17.455213+00:00"
-    },
-    {
-     "titolo": "Research roundup: green mirages, city limits and flowing rivers",
-     "link": "https://geographical.co.uk/news/research-roundup-green-mirages-city-limits-flowing-rivers",
-     "data": "2026-12-09T09:00:00+00:00",
-     "primo_visto": "2026-12-16T22:47:17.455213+00:00"
-    }
-   ]
+   "stato": "nofeed",
+   "articoli": []
   },
   {
    "tema": "Dati territoriali, GIS e cartografia",
@@ -274,6 +243,12 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+     "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+     "data": "2026-12-18T23:22:21+00:00",
+     "primo_visto": "2026-12-19T02:41:53.692019+00:00"
+    },
+    {
      "titolo": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
      "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
      "data": "2026-12-18T20:21:49+00:00",
@@ -295,12 +270,6 @@
      "titolo": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
      "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
      "data": "2026-12-18T16:56:28+00:00",
-     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
-    },
-    {
-     "titolo": "EIC: Earth Science Technology Office",
-     "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
-     "data": "2026-12-18T16:00:00+00:00",
      "primo_visto": "2026-12-18T19:17:46.872742+00:00"
     }
    ]

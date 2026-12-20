@@ -1,276 +1,284 @@
 {
- "aggiornato": "2026-12-20T18:52:22.037365+00:00",
+ "aggiornato": "2026-12-20T19:41:23.060210+00:00",
  "fonti": [
+  {
+   "tema": "Geografia accademica italiana",
+   "nome": "SGI",
+   "pagina": "https://societageografica.net/wp/2025/10/10/tutte-le-news/",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Protetto: La tua copia dell’Oblò no. 12 – Dicembre 2026",
+     "link": "https://societageografica.net/wp/2026/12/20/la-tua-copia-delloblo-no-12-dicembre-2026/",
+     "data": "2026-12-20T11:28:07+00:00",
+     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
+    },
+    {
+     "titolo": "Giornata di studi “Rileggere la Geografia delle Religioni in Italia: bilanci, sfide e prospettive” – Martedì 12 Gennaio ore 9:00",
+     "link": "https://societageografica.net/wp/2026/12/18/giornata-di-studi-rileggere-la-geografia-delle-religioni-in-italia-bilanci-sfide-e-prospettive-martedi-12-gennaio-ore-900/",
+     "data": "2026-12-18T13:36:35+00:00",
+     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
+    },
+    {
+     "titolo": "Chiusura della sede per le festività natalizie 2026",
+     "link": "https://societageografica.net/wp/2026/12/18/chiusura-della-sede-per-le-festivita-natalizie-2026/",
+     "data": "2026-12-18T12:57:37+00:00",
+     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
+    },
+    {
+     "titolo": "Rivedi l’evento – “I saperi dei casari del Lazio, tradizioni e pratiche sonore sulle vie della transumanza”",
+     "link": "https://societageografica.net/wp/2026/12/18/i-saperi-dei-casari-del-lazio-tradizioni-e-pratiche-sonore-sulle-vie-della-transumanza-martedi-15-dicembre-2026-ore-930/",
+     "data": "2026-12-18T09:13:14+00:00",
+     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
+    },
+    {
+     "titolo": "Panorama der Elbe der Sachlen – Schweis und der Eisenbahn, Leipzig, Robert Friese.",
+     "link": "https://societageografica.net/wp/2026/12/17/panorama-der-elbe-der-sachlen-schweis-und-der-eisenbahn-leipzig-robert-friese/",
+     "data": "2026-12-17T22:00:00+00:00",
+     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Geografia accademica italiana",
+   "nome": "AGeI",
+   "pagina": "https://www.ageiweb.it/",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Quanto ci costa l’ossessione per le spiagge bianche (di V. Stefanello) – Il Post (8 dicembre 2026)",
+     "link": "https://www.ageiweb.it/geografi-e-geografe-nei-media/quanto-ci-costa-lossessione-per-le-spiagge-bianche-di-v-stefanello-il-post-8-dicembre-2026/",
+     "data": "2026-12-20T11:03:45+00:00",
+     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
+    },
+    {
+     "titolo": "L’oro tossico del Perù (di P. Jesus) – Il Manifesto (17 dicembre 2026)",
+     "link": "https://www.ageiweb.it/geografi-e-geografe-nei-media/loro-tossico-del-peru-di-p-jesus-il-manifesto-17-dicembre-2026/",
+     "data": "2026-12-20T11:01:20+00:00",
+     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
+    },
+    {
+     "titolo": "Stabilizzazioni e proroghe per i precari della ricerca (di A. Capocci) – Il Manifesto (19 dicembre 2026)",
+     "link": "https://www.ageiweb.it/geografi-e-geografe-nei-media/stabilizzazioni-e-proroghe-per-i-precari-della-ricerca-di-a-capocci-il-manifesto-19-dicembre-2026/",
+     "data": "2026-12-20T10:59:21+00:00",
+     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
+    },
+    {
+     "titolo": "Intervento di Giovanna Zavettieri a «Sera 24 Off» (RaiNews24, 18 dicembre 2026)",
+     "link": "https://www.ageiweb.it/geografi-e-geografe-nei-media/intervento-di-giovanna-zavettieri-a-sera-24-off-rainews24-18-dicembre-2026/",
+     "data": "2026-12-19T19:39:44+00:00",
+     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
+    },
+    {
+     "titolo": "«Pianeta Terra: ultima chiamata». Il racconto e i dati scientifici della crisi climatica globale (di A. Mastrandrea) – Il Manifesto (17 dicembre 2026)",
+     "link": "https://www.ageiweb.it/geografi-e-geografe-nei-media/pianeta-terra-ultima-chiamata-il-racconto-e-i-dati-scientifici-della-crisi-climatica-globale-di-a-mastrandrea-il-manifesto-17-dicembre-2026/",
+     "data": "2026-12-18T11:31:06+00:00",
+     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
+    }
+   ]
+  },
+  {
+   "tema": "Geografia accademica italiana",
+   "nome": "CISGE",
+   "pagina": "https://www.cisge.it/category/ultime-notizie/",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "CfP Panel “Historical Rural Landscapes Between Identity Values and Threats”, Rural history conference, scadenza 25 gennaio 2027",
+     "link": "https://www.cisge.it/cfp-panel-historical-rural-landscapes-between-identity-values-and-threats-rural-history-conference-scadenza-25-gennaio-2027/",
+     "data": "2026-12-14T10:36:14+00:00",
+     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
+    },
+    {
+     "titolo": "CfP Panel “A Digital Turn in Rural History? “, Rural history conference, scadenza 25 gennaio 2027",
+     "link": "https://www.cisge.it/cfp-panel-a-digital-turn-in-rural-history-rural-history-conference-scadenza-25-gennaio-2027/",
+     "data": "2026-12-14T10:33:28+00:00",
+     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
+    },
+    {
+     "titolo": "Evento  “I saperi dei casari del Lazio”, Roma, 15 dicembre 2026",
+     "link": "https://www.cisge.it/evento-i-saperi-dei-casari-del-lazio-roma-15-dicembre-2026/",
+     "data": "2026-12-02T15:54:34+00:00",
+     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
+    },
+    {
+     "titolo": "Seminario “Fino all’ultima goccia. Cartografia, diritto e cittadinanza attiva per il bacino del Sarno”, Salerno, 9 dicembre 2026",
+     "link": "https://www.cisge.it/seminario-fino-allultima-goccia-cartografia-diritto-e-cittadinanza-attiva-per-il-bacino-del-sarno-salerno-9-dicembre-2026/",
+     "data": "2026-12-02T12:39:53+00:00",
+     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
+    },
+    {
+     "titolo": "Convocazione Assemblee ordinaria CISGE 2026",
+     "link": "https://www.cisge.it/convocazione-assemblee-ordinaria-cisge-2026/",
+     "data": "2026-12-02T08:17:41+00:00",
+     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
+    }
+   ]
+  },
   {
    "tema": "Geografia internazionale",
    "nome": "AAG",
-   "pagina": "https://news.aag.org/",
+   "pagina": "https://www.aag.org/content-type/news/",
+   "stato": "nofeed",
+   "articoli": []
+  },
+  {
+   "tema": "Geografia internazionale",
+   "nome": "IGU",
+   "pagina": "https://igu-online.org/",
    "stato": "ok",
    "articoli": [
     {
-     "titolo": "What to Expect at AAG 2027: Grounded Relations and Desirable Futures",
-     "link": "https://www.aag.org/what-to-expect-at-aag-2027-grounded-relations-and-desirable-futures/",
-     "data": "2026-12-16T15:30:01+00:00",
-     "primo_visto": "2026-12-16T22:47:17.455213+00:00"
+     "titolo": "2027 IGU Thematic Conference, Paris, France: Call for papers opens",
+     "link": "https://igu-online.org/2027-igu-thematic-conference-paris-france-call-for-papers-opens/",
+     "data": "2026-11-25T07:31:36+00:00",
+     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
     },
     {
-     "titolo": "AAG Welcomes New Communities",
-     "link": "https://www.aag.org/aag-welcomes-new-communities/",
-     "data": "2026-12-10T20:01:07+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "titolo": "2026: 3rd International Geographical Union (IGU) Executive Committee (EC) meeting, Kathmandu, Nepal",
+     "link": "https://igu-online.org/3rd-international-geographical-union-igu-executive-committee-ec-meeting-kathmandu-nepal/",
+     "data": "2026-11-25T07:25:34+00:00",
+     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
     },
     {
-     "titolo": "New Books for Geographers: Winter 2026",
-     "link": "https://www.aag.org/new-books-for-geographers-winter-2026/",
-     "data": "2026-12-08T18:49:14+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "titolo": "Nominations for IGU MGSC Awards 2026",
+     "link": "https://igu-online.org/nominations-for-igu-mgsc-awards-2026/",
+     "data": "2026-10-15T07:31:24+00:00",
+     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
     },
     {
-     "titolo": "2027 AAG Awards Recognition",
-     "link": "https://www.aag.org/2027-aag-awards-recognition/",
-     "data": "2026-11-30T14:53:38+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "titolo": "IGU Thematic Conference 2027: Session Proposal Submission deadline extended till 30th October, 2026",
+     "link": "https://igu-online.org/igu-thematic-conference-2027-session-proposal-submission-deadline-extended-till-30th-october-2026/",
+     "data": "2026-10-06T04:54:08+00:00",
+     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
     },
     {
-     "titolo": "Straits: Social Connection Despite Separation",
-     "link": "https://www.aag.org/straits-social-connection-despite-separation/",
-     "data": "2026-11-12T23:53:24+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
+     "titolo": "Announcement: The IGU Seminar on Geodiversity from Geographical Perspectives 2026, 6th October 2026",
+     "link": "https://igu-online.org/announcement-the-igu-seminar-on-geodiversity-from-geographical-perspectives-2026-6th-october-2026/",
+     "data": "2026-10-02T13:25:43+00:00",
+     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
     }
    ]
   },
   {
    "tema": "Geografia internazionale",
-   "nome": "Geographical (RGS-IBG)",
-   "pagina": "https://geographical.co.uk/news",
+   "nome": "EUGEO",
+   "pagina": "https://www.eugeo.eu/",
    "stato": "ok",
    "articoli": [
     {
-     "titolo": "QUIZ: Human Geography Trivia",
-     "link": "https://geographical.co.uk/news/quiz-human-geography-trivia-15",
-     "data": "2026-12-20T10:00:00+00:00",
-     "primo_visto": "2026-12-20T13:48:53.978121+00:00"
-    },
-    {
-     "titolo": "Critical climate tipping points identified for Antarctic ice shelves",
-     "link": "https://geographical.co.uk/news/critical-climate-tipping-points-identified-for-antarctic-ice-shelves",
-     "data": "2026-12-15T09:00:00+00:00",
-     "primo_visto": "2026-12-19T08:38:09.002138+00:00"
-    },
-    {
-     "titolo": "UK ministers face calls to explain deepening fishing links with Faroe Islands",
-     "link": "https://geographical.co.uk/news/uk-ministers-face-calls-to-explain-deepening-fishing-links-with-faroe-islands",
-     "data": "2026-12-15T09:00:00+00:00",
-     "primo_visto": "2026-12-19T08:38:09.002138+00:00"
-    },
-    {
-     "titolo": "UK allowed 17 Titanics worth of fish to be caught in excess of scientific advice in the last decade",
-     "link": "https://geographical.co.uk/news/uk-allowed-17-titanics-worth-of-fish-to-be-caught-in-excess-of-scientific-advice-in-last-decade",
-     "data": "2026-12-15T09:00:00+00:00",
-     "primo_visto": "2026-12-19T08:38:09.002138+00:00"
-    },
-    {
-     "titolo": "Global temperatures exceed 2°C above pre-industrial levels for an entire month for the first time",
-     "link": "https://geographical.co.uk/news/global-temperatures-exceed-2c-above-pre-industrial-levels-for-an-entire-month-for-the-first-time",
-     "data": "2026-12-14T09:00:00+00:00",
-     "primo_visto": "2026-12-19T08:38:09.002138+00:00"
+     "titolo": "intro",
+     "link": "https://www.eugeo.eu/2-non-categorizzato/93-intro.html",
+     "data": "2018-08-14T08:49:41+00:00",
+     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
     }
    ]
   },
   {
-   "tema": "Dati territoriali, GIS e cartografia",
-   "nome": "ISTAT",
-   "pagina": "https://www.istat.it/comunicati-stampa/",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Temperatura e precipitazione dei comuni capoluogo di provincia – Anno 2024 e Serie storica 2006-2024",
-     "link": "https://www.istat.it/tavole-di-dati/temperatura-e-precipitazione-dei-comuni-capoluogo-di-provincia-anno-2024-e-serie-storica-2006-2024/",
-     "data": "2026-12-18T11:30:00+00:00",
-     "primo_visto": "2026-12-18T14:26:40.413286+00:00"
-    },
-    {
-     "titolo": "Dati meteoclimatici nelle città – Anni 1971-2024",
-     "link": "https://www.istat.it/comunicato-stampa/dati-meteoclimatici-nelle-citta-anni-1971-2024/",
-     "data": "2026-12-18T11:02:25+00:00",
-     "primo_visto": "2026-12-18T14:26:40.413286+00:00"
-    },
-    {
-     "titolo": "Estrazioni di risorse minerali non energetiche e acque minerali naturali",
-     "link": "https://www.istat.it/sistema-informativo-6/estrazioni-di-risorse-minerali-non-energetiche-e-acque-minerali-naturali/",
-     "data": "2026-12-18T10:01:04+00:00",
-     "primo_visto": "2026-12-18T14:26:40.413286+00:00"
-    },
-    {
-     "titolo": "Produzione nelle costruzioni – Ottobre 2026",
-     "link": "https://www.istat.it/comunicato-stampa/produzione-nelle-costruzioni-ottobre-2026/",
-     "data": "2026-12-18T10:00:56+00:00",
-     "primo_visto": "2026-12-18T14:26:40.413286+00:00"
-    },
-    {
-     "titolo": "Fatturato dell’industria e dei servizi – Ottobre 2026",
-     "link": "https://www.istat.it/comunicato-stampa/fatturato-dellindustria-e-dei-servizi-ottobre-2026/",
-     "data": "2026-12-18T09:00:00+00:00",
-     "primo_visto": "2026-12-18T14:26:40.413286+00:00"
-    }
-   ]
+   "tema": "Geografia internazionale",
+   "nome": "RGS-IBG",
+   "pagina": "https://www.rgs.org/about-us/news",
+   "stato": "nofeed",
+   "articoli": []
   },
   {
-   "tema": "Dati territoriali, GIS e cartografia",
-   "nome": "IGM",
-   "pagina": "https://igmi.esercito.difesa.it/",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Sospensione delle visite guidate per le festività natalizie",
-     "link": "https://igmi.esercito.difesa.it/notizie/sospensione-delle-visite-guidate-per-le-festivita-natalizie/",
-     "data": "2026-11-27T08:33:07+00:00",
-     "primo_visto": "2026-12-17T16:57:33.725837+00:00"
-    },
-    {
-     "titolo": "Albo fornitori IGM: pubblicate le nuove modalità e regole di iscrizione",
-     "link": "https://igmi.esercito.difesa.it/notizie/albo-fornitori-igm-pubblicate-le-nuove-modalita-e-regole-di-iscrizione/",
-     "data": "2026-10-21T14:41:37+00:00",
-     "primo_visto": "2026-12-17T16:57:33.725837+00:00"
-    },
-    {
-     "titolo": "Verto On Line: nuove modalità di accesso dal 1 novembre 2026",
-     "link": "https://igmi.esercito.difesa.it/notizie/verto-on-line-nuove-modalita-di-accesso-dal-1-novembre-2026/",
-     "data": "2026-10-07T09:43:18+00:00",
-     "primo_visto": "2026-12-17T16:57:33.725837+00:00"
-    },
-    {
-     "titolo": "Sono un dipendente del Ministero della Difesa. Mi sono registrato senza utilizzare la tessera CMD. Come posso usufruire degli sconti?",
-     "link": "https://igmi.esercito.difesa.it/faq/sono-un-dipendente-del-ministero-della-difesa-mi-sono-registrato-senza-utilizzare-la-tessera-cmd-come-posso-usufruire-degli-sconti/",
-     "data": "2026-09-02T08:19:55+00:00",
-     "primo_visto": "2026-12-17T16:57:33.725837+00:00"
-    },
-    {
-     "titolo": "Sono un dipendente del Ministero della Difesa. Come posso registrarmi per usufruire degli sconti?",
-     "link": "https://igmi.esercito.difesa.it/faq/sono-un-dipendente-del-ministero-della-difesa-come-posso-registrarmi-per-usufruire-degli-sconti/",
-     "data": "2026-09-02T08:03:24+00:00",
-     "primo_visto": "2026-12-17T16:57:33.725837+00:00"
-    }
-   ]
+   "tema": "Divulgazione ed esplorazione",
+   "nome": "National Geographic",
+   "pagina": "https://www.nationalgeographic.com/",
+   "stato": "nofeed",
+   "articoli": []
   },
   {
-   "tema": "Dati territoriali, GIS e cartografia",
-   "nome": "Eurostat – dataset",
-   "pagina": "https://ec.europa.eu/eurostat",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Goods transport by inland waterways",
-     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/ttr00007",
-     "data": "2026-12-18T22:00:00+00:00",
-     "primo_visto": "2026-12-19T08:38:09.002138+00:00"
-    },
-    {
-     "titolo": "Container transport by size of container",
-     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/iww_go_acsize",
-     "data": "2026-12-18T22:00:00+00:00",
-     "primo_visto": "2026-12-19T08:38:09.002138+00:00"
-    },
-    {
-     "titolo": "Private sector debt, non-consolidated",
-     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/tipspd10",
-     "data": "2026-12-18T10:00:00+00:00",
-     "primo_visto": "2026-12-18T01:00:35.825589+00:00"
-    },
-    {
-     "titolo": "Private sector credit flow, non-consolidated",
-     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/tipspc10",
-     "data": "2026-12-18T10:00:00+00:00",
-     "primo_visto": "2026-12-18T14:26:40.413286+00:00"
-    },
-    {
-     "titolo": "Real labour productivity per hour worked - quarterly data",
-     "link": "https://ec.europa.eu/eurostat/web/products-datasets/-/tipsna71",
-     "data": "2026-12-18T10:00:00+00:00",
-     "primo_visto": "2026-12-18T14:26:40.413286+00:00"
-    }
-   ]
+   "tema": "Divulgazione ed esplorazione",
+   "nome": "National Geographic Italia",
+   "pagina": "https://www.nationalgeographic.it/",
+   "stato": "nofeed",
+   "articoli": []
   },
   {
-   "tema": "Dati territoriali, GIS e cartografia",
-   "nome": "EU Space",
-   "pagina": "https://eu-space.europa.eu/",
+   "tema": "Divulgazione ed esplorazione",
+   "nome": "Obiettivo Terra",
+   "pagina": "https://askanews.it/2026/12/11/obiettivo-terra-2027-al-via-iscrizione-a-concorso-fotografico/",
    "stato": "nofeed",
    "articoli": []
   },
   {
    "tema": "Dati territoriali, GIS e cartografia",
-   "nome": "Master GIS UNIPD",
-   "pagina": "https://mastergiscience.it/",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "La terza conferenza internazionale sulle azioni per il clima e la transizione giusta",
-     "link": "https://mastergiscience.it/la-terza-conferenza-internazionale-sulle-azioni-per-il-clima-e-la-transizione-giusta/?utm_source=rss&utm_medium=rss&utm_campaign=la-terza-conferenza-internazionale-sulle-azioni-per-il-clima-e-la-transizione-giusta",
-     "data": "2026-12-02T18:41:59+00:00",
-     "primo_visto": "2026-12-18T14:26:40.413286+00:00"
-    },
-    {
-     "titolo": "Pubblicato il libro open access Climate Justice on Earth: ricerca e azione per la giustizia climatica",
-     "link": "https://mastergiscience.it/pubblicato-il-libro-open-access-climate-justice-on-earth-ricerca-e-azione-per-la-giustizia-climatica/?utm_source=rss&utm_medium=rss&utm_campaign=pubblicato-il-libro-open-access-climate-justice-on-earth-ricerca-e-azione-per-la-giustizia-climatica",
-     "data": "2026-11-26T08:32:05+00:00",
-     "primo_visto": "2026-12-18T14:26:40.413286+00:00"
-    },
-    {
-     "titolo": "GIS e Citizen Science per monitorare il gas flaring in Amazzonia: leggi la nuova ricerca",
-     "link": "https://mastergiscience.it/gis-e-citizen-science-per-monitorare-il-gas-flaring-in-amazzonia-leggi-la-nuova-ricerca/?utm_source=rss&utm_medium=rss&utm_campaign=gis-e-citizen-science-per-monitorare-il-gas-flaring-in-amazzonia-leggi-la-nuova-ricerca",
-     "data": "2026-11-23T14:51:28+00:00",
-     "primo_visto": "2026-12-18T14:26:40.413286+00:00"
-    },
-    {
-     "titolo": "SKY4ALL: il prototipo SAPR open autocostruito",
-     "link": "https://mastergiscience.it/sky4all-il-prototipo-sapr-open-autocostruito/?utm_source=rss&utm_medium=rss&utm_campaign=sky4all-il-prototipo-sapr-open-autocostruito",
-     "data": "2026-11-17T15:22:01+00:00",
-     "primo_visto": "2026-12-18T14:26:40.413286+00:00"
-    },
-    {
-     "titolo": "Un tool open source per mappare le isole di calore urbane",
-     "link": "https://mastergiscience.it/evento-un-tool-open-source-per-mappare-le-isole-di-calore-urbane/?utm_source=rss&utm_medium=rss&utm_campaign=evento-un-tool-open-source-per-mappare-le-isole-di-calore-urbane",
-     "data": "2026-11-12T13:49:14+00:00",
-     "primo_visto": "2026-12-18T14:26:40.413286+00:00"
-    }
-   ]
+   "nome": "ISTAT",
+   "pagina": "https://www.istat.it/comunicati-stampa/",
+   "stato": "nofeed",
+   "articoli": []
+  },
+  {
+   "tema": "Dati territoriali, GIS e cartografia",
+   "nome": "IGM",
+   "pagina": "https://www.igmi.org/",
+   "stato": "nofeed",
+   "articoli": []
+  },
+  {
+   "tema": "Dati territoriali, GIS e cartografia",
+   "nome": "Copernicus",
+   "pagina": "https://www.copernicus.eu/en/news",
+   "stato": "nofeed",
+   "articoli": []
+  },
+  {
+   "tema": "Dati territoriali, GIS e cartografia",
+   "nome": "Eurostat GISCO",
+   "pagina": "https://ec.europa.eu/eurostat/web/gisco",
+   "stato": "nofeed",
+   "articoli": []
+  },
+  {
+   "tema": "Dati territoriali, GIS e cartografia",
+   "nome": "Esri",
+   "pagina": "https://www.esri.com/about/newsroom/",
+   "stato": "nofeed",
+   "articoli": []
   },
   {
    "tema": "Clima, ambiente e geografia fisica",
-   "nome": "NASA – comunicati",
-   "pagina": "https://www.nasa.gov/news-release/",
+   "nome": "NASA Earth Observatory",
+   "pagina": "https://earthobservatory.nasa.gov/",
+   "stato": "nofeed",
+   "articoli": []
+  },
+  {
+   "tema": "Clima, ambiente e geografia fisica",
+   "nome": "ISPRA",
+   "pagina": "https://www.isprambiente.gov.it/it/news",
    "stato": "ok",
    "articoli": [
     {
-     "titolo": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-     "data": "2026-12-20T05:05:00+00:00",
-     "primo_visto": "2026-12-20T07:06:53.621731+00:00"
+     "titolo": "Comunicazione scientifica tra valore e rigore: il ritorno all'approfondimento",
+     "link": "https://www.isprambiente.gov.it/it/news/comunicazione-scientifica-tra-valore-e-rigore-il-ritorno-allapprofondimento",
+     "data": "2026-12-17T07:50:00+00:00",
+     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
     },
     {
-     "titolo": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
-     "data": "2026-12-19T05:05:00+00:00",
-     "primo_visto": "2026-12-19T08:38:09.002138+00:00"
+     "titolo": "Economia circolare e competitività: ISPRA al fianco delle imprese",
+     "link": "https://www.isprambiente.gov.it/it/news/economia-circolare-e-competitivita-ispra-al-fianco-delle-imprese",
+     "data": "2026-12-17T07:29:00+00:00",
+     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
     },
     {
-     "titolo": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-     "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-     "data": "2026-12-19T03:21:02+00:00",
-     "primo_visto": "2026-12-19T08:38:09.002138+00:00"
+     "titolo": "Risanamento, rigenerazione territoriale e infrastrutturale",
+     "link": "https://www.isprambiente.gov.it/it/news/risanamento-rigenerazione-territoriale-e-infrastrutturale",
+     "data": "2026-12-16T09:03:57+00:00",
+     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
     },
     {
-     "titolo": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-     "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-     "data": "2026-12-18T23:22:21+00:00",
-     "primo_visto": "2026-12-19T02:41:53.692019+00:00"
+     "titolo": "Copernicus, Osservazione della Terra e sistemi di conoscenza per l'agricoltura",
+     "link": "https://www.isprambiente.gov.it/it/news/copernicus-osservazione-della-terra-e-sistemi-di-conoscenza-per-lagricoltura",
+     "data": "2026-12-11T15:35:00+00:00",
+     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
     },
     {
-     "titolo": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-     "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-     "data": "2026-12-18T20:21:49+00:00",
-     "primo_visto": "2026-12-18T23:06:09.414091+00:00"
+     "titolo": "Presentazione del Rapporto ASviS sui Territori 2026",
+     "link": "https://www.isprambiente.gov.it/it/news/presentazione-del-rapporto-asvis-sui-territori-2026",
+     "data": "2026-12-11T12:27:00+00:00",
+     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
     }
    ]
   },
@@ -278,1065 +286,8 @@
    "tema": "Clima, ambiente e geografia fisica",
    "nome": "IPCC",
    "pagina": "https://www.ipcc.ch/news/",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "IPCC’s 65th Plenary Session agrees on 2027 activities and budget",
-     "link": "https://www.ipcc.ch/2026/12/04/ipcc-65-agrees-on-2027-activities-and-budget/",
-     "data": "2026-12-04T00:27:34+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "IPCC invites experts to review first draft of report on mitigation of climate change",
-     "link": "https://www.ipcc.ch/2026/11/13/ipcc-invites-experts-to-review-first-draft-of-report-on-mitigation-of-climate-change/",
-     "data": "2026-11-13T16:09:03+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "IPCC Chair keynote address at COP31 Presidency Event: Science, Solutions and Keeping 1.5°C Within Reach",
-     "link": "https://www.ipcc.ch/2026/11/13/ipcc-chair-jim-skea-keynote-cop31-presidency-event-science-solutions/",
-     "data": "2026-11-13T15:06:51+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Remarks by the IPCC Chair Jim Skea during the opening of COP31 of the UNFCCC",
-     "link": "https://www.ipcc.ch/2026/11/09/remarks-ipcc-chair-jim-skea-unfccc-cop31/",
-     "data": "2026-11-09T08:50:10+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "IPCC at COP31",
-     "link": "https://www.ipcc.ch/2026/11/06/ipcc-at-cop31/",
-     "data": "2026-11-06T14:42:04+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Riviste scientifiche",
-   "nome": "RGS-IBG – rivista 1475-4959",
-   "pagina": "https://onlinelibrary.wiley.com/journal/14754959",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Watering the Commercial Home Garden: Climate‐Smart Irrigation and the Reproduction of Agrarian Vulnerability in Sri Lanka's North Central Dry Zone",
-     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/geoj.70154?af=R",
-     "data": "2026-12-18T05:06:01+00:00",
-     "primo_visto": "2026-12-18T23:06:09.414091+00:00"
-    },
-    {
-     "titolo": "Spatialising Authoritarian Urbanism's (Re)centralising Tendencies",
-     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/geoj.70155?af=R",
-     "data": "2026-12-16T07:34:30+00:00",
-     "primo_visto": "2026-12-16T22:47:17.455213+00:00"
-    },
-    {
-     "titolo": "Trade Networks and Environmental Inequality: A Reassessment of Environmental Colonialism",
-     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/geoj.70150?af=R",
-     "data": "2026-12-16T07:32:28+00:00",
-     "primo_visto": "2026-12-16T22:47:17.455213+00:00"
-    },
-    {
-     "titolo": "Rethinking Women's Public Safety as Care in Spaces of Hyperunsafety",
-     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/geoj.70149?af=R",
-     "data": "2026-12-12T08:27:52+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "The Enhanced Games: From Sporting Spectacle to Unequal Geographies of Future Enhanced Sport",
-     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/geoj.70151?af=R",
-     "data": "2026-12-07T06:45:01+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Riviste scientifiche",
-   "nome": "RGS-IBG – rivista 1475-5661",
-   "pagina": "https://onlinelibrary.wiley.com/journal/14755661",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Time to Think: Relationally, Outwardly and Politically",
-     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/tran.70115?af=R",
-     "data": "2026-12-17T16:56:10+00:00",
-     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
-    },
-    {
-     "titolo": "Umbrography: Shadow Photography and the Politics of Urban in/Visibility",
-     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/tran.70117?af=R",
-     "data": "2026-12-10T13:16:59+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Anticolonial Liaisings: Building Allyship as a Geographical Concept in Transnational Networks of Radical Solidarity (1940s–1970s)",
-     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/tran.70118?af=R",
-     "data": "2026-12-03T10:38:22+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "The City Multiple: Comparing Geographies of Digital Visibility Across Google Maps, Instagram, Facebook and TikTok",
-     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/tran.70116?af=R",
-     "data": "2026-11-26T05:37:35+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Discretion and Transparency in the Digitalising State: Geographies of Decision‐Making in a Mexican Municipality",
-     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/tran.70112?af=R",
-     "data": "2026-11-24T11:55:22+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Riviste scientifiche",
-   "nome": "RGS-IBG – rivista 1475-4762",
-   "pagina": "https://onlinelibrary.wiley.com/journal/14754762",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Making Families Researchable: Participation and Spatial Access",
-     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/area.70175?af=R",
-     "data": "2026-12-17T10:16:00+00:00",
-     "primo_visto": "2026-12-18T14:26:40.413286+00:00"
-    },
-    {
-     "titolo": "Nature‐Based Integration in Norway: Between Well‐being and Moral Regulation",
-     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/area.70170?af=R",
-     "data": "2026-12-16T08:06:29+00:00",
-     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
-    },
-    {
-     "titolo": "Radical Geographies: Making Time and Space for Solidarity and Friendship Within and Beyond the Academy",
-     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/area.70174?af=R",
-     "data": "2026-12-12T08:10:30+00:00",
-     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
-    },
-    {
-     "titolo": "Negotiating Situated Ethics in China's Surveilled Digital and Physical Spaces",
-     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/area.70171?af=R",
-     "data": "2026-12-03T06:12:22+00:00",
-     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
-    },
-    {
-     "titolo": "Sensible Exclusions: Everyday Geographies of ‘Not‐Quite’ Far‐Right Mainstreaming in Tyneside",
-     "link": "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/area.70172?af=R",
-     "data": "2026-12-03T06:11:17+00:00",
-     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Riviste scientifiche",
-   "nome": "The Cartographic Journal",
-   "pagina": "https://www.tandfonline.com/journals/ycaj20",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Quasi-Gnomonic Azimuthal Projections of the Ellipsoid onto a Plane",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/00087041.2026.2756010?af=R",
-     "data": "2026-12-14T11:13:41+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
-    },
-    {
-     "titolo": "Critical Histories of Geographic Information Systems",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/00087041.2026.2762648?af=R",
-     "data": "2026-12-11T09:15:22+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
-    },
-    {
-     "titolo": "Targeting Credibility: Computerization and GIS in the US Outdoor Advertising Industry",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/00087041.2026.2756837?af=R",
-     "data": "2026-11-30T09:42:16+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
-    },
-    {
-     "titolo": "The British Cartographic Society Annual Report for the Year Ended 31st December 2025",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/00087041.2026.2756097?af=R",
-     "data": "2026-11-30T09:41:55+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
-    },
-    {
-     "titolo": "State-Based GISs, Environmental Governance, and the Emergence of GIS",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/00087041.2026.2738101?af=R",
-     "data": "2026-11-27T09:17:07+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Riviste scientifiche",
-   "nome": "Practicing Anthropology",
-   "pagina": "https://www.tandfonline.com/journals/rpay20",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "The Seams of the City: An Experiment in Creative Ethnographic Writing",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/08884552.2026.2770470?af=R",
-     "data": "2026-12-14T04:52:04+00:00",
-     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
-    },
-    {
-     "titolo": "Critical Communication for Critical Minerals: Ensuring Respectful and Inclusive Dialogue for Offshore Leasing in American Samoa",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/08884552.2026.2720001?af=R",
-     "data": "2026-12-03T07:36:33+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "A Professional Pivot: Bringing Cultural Expertise to Public Health Practice and Program Development",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/08884552.2026.2753696?af=R",
-     "data": "2026-11-04T08:50:45+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Careers with(in) Anthropology: Lessons from LinkedIn Profiles of Alumni",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/08884552.2026.2745985?af=R",
-     "data": "2026-11-02T04:39:45+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "From Digital to Computational to AI Anthropology",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/08884552.2026.2736659?af=R",
-     "data": "2026-10-19T03:35:56+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Riviste scientifiche",
-   "nome": "Human Organization",
-   "pagina": "https://www.tandfonline.com/journals/rhum20",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Care infrastructure maintenance through child welfare workers’ heterotopic thinking",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/00187259.2026.2762062?af=R",
-     "data": "2026-11-30T10:10:16+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Formalizing moral economies, confronting green extractivism: Lithium mining, community benefits agreements, and the struggle for climate justice",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/00187259.2026.2762048?af=R",
-     "data": "2026-11-30T09:26:37+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Understanding compound disasters in Princeville, North Carolina: When recovery becomes risk",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/00187259.2026.2757233?af=R",
-     "data": "2026-11-24T06:53:02+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "The moral ecology of Gujjar pastoralists of the western Himalayas",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/00187259.2026.2739223?af=R",
-     "data": "2026-11-04T08:56:41+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "What is a river for? Applying a moral economy framework to understand dam removal and river restoration in the Klamath Basin",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/00187259.2026.2748632?af=R",
-     "data": "2026-10-27T07:29:13+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Riviste scientifiche",
-   "nome": "City",
-   "pagina": "https://www.tandfonline.com/journals/ccit20",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Living infrastructures: informal housing, sanitation and community in Mumbai and Davao City",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/13604813.2026.2764028?af=R",
-     "data": "2026-12-04T04:11:29+00:00",
-     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
-    },
-    {
-     "titolo": "Artificial alienation: AI and the urban condition",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/13604813.2026.2750060?af=R",
-     "data": "2026-11-30T11:43:42+00:00",
-     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
-    },
-    {
-     "titolo": "Neo-feudalizing the postcolonial metropolis: the ruralization of power under planetary urbanization",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/13604813.2026.2726660?af=R",
-     "data": "2026-11-19T11:22:55+00:00",
-     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
-    },
-    {
-     "titolo": "From mega to crazy: political performance in building big",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/13604813.2026.2748215?af=R",
-     "data": "2026-11-18T03:59:02+00:00",
-     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
-    },
-    {
-     "titolo": "Urban climate (im)mobilities justice and the gentrification of resilience: theorizing displacement, displaceability, and place protection in the climate crisis",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/13604813.2026.2746904?af=R",
-     "data": "2026-11-16T03:19:39+00:00",
-     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Riviste scientifiche",
-   "nome": "Community Development",
-   "pagina": "https://www.tandfonline.com/journals/rcod20",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Whose image? City branding and the paradox of identity in Memphis, Tennessee",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/15575330.2026.2773342?af=R",
-     "data": "2026-12-10T02:44:59+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Community development – A disabling or an empowering profession?",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/15575330.2026.2759242?af=R",
-     "data": "2026-11-11T06:15:31+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Reshaping community development through participation: Livelihood experiences of disadvantaged rural youth in India",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/15575330.2026.2759241?af=R",
-     "data": "2026-11-06T05:12:34+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Burnout as a community development crisis: A qualitative descriptive study of social workers in the Philippines",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/15575330.2026.2754444?af=R",
-     "data": "2026-11-06T02:52:07+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Sustainable development and industry 4.0 in Europe",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/15575330.2026.2756767?af=R",
-     "data": "2026-11-04T09:01:17+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Riviste scientifiche",
-   "nome": "Housing Policy Debate",
-   "pagina": "https://www.tandfonline.com/journals/rhpd20",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Editorial",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/10511482.2026.2758543?af=R",
-     "data": "2026-12-01T01:12:16+00:00",
-     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
-    },
-    {
-     "titolo": "Introduction to Special Issue: Landlords and HUD-Assisted Populations",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/10511482.2026.2741001?af=R",
-     "data": "2026-12-01T01:12:16+00:00",
-     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
-    },
-    {
-     "titolo": "The Production and Preservation of Low-Income Housing Tax Credit Properties",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/10511482.2026.2758103?af=R",
-     "data": "2026-11-26T12:57:23+00:00",
-     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
-    },
-    {
-     "titolo": "Slipping Into and Out of Arrears: The Dynamics of Arrears Spells in Subsidized Housing",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/10511482.2026.2751209?af=R",
-     "data": "2026-11-24T07:58:28+00:00",
-     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
-    },
-    {
-     "titolo": "Working Hard and Losing Money: The Roles of Syndicators and Investors in Low-Income Housing Tax Credit Development Processes",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/10511482.2026.2758096?af=R",
-     "data": "2026-11-23T04:14:19+00:00",
-     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Riviste scientifiche",
-   "nome": "Housing Studies",
-   "pagina": "https://www.tandfonline.com/journals/chos20",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Beyond generation rent: political economy, inequality, and the private rental sector",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/02673037.2026.2779060?af=R",
-     "data": "2026-12-19T05:29:42+00:00",
-     "primo_visto": "2026-12-20T13:48:53.978121+00:00"
-    },
-    {
-     "titolo": "Doubling the crisis: barriers, strategies, and housing access among two migrant populations in Chile",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/02673037.2026.2760806?af=R",
-     "data": "2026-12-01T06:24:46+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "The post-neoliberalization of housing policy in comparative perspective: Ireland, Portugal and the Netherlands",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/02673037.2026.2756609?af=R",
-     "data": "2026-12-01T06:16:42+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Different tenures, different stories: the unequal economics of housing markets and well-being among young Europeans adults",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/02673037.2026.2738655?af=R",
-     "data": "2026-11-29T11:01:08+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Evaluating housing preferences and behavioral influences among Emirati youth",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/02673037.2026.2760797?af=R",
-     "data": "2026-11-27T03:26:32+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Riviste scientifiche",
-   "nome": "Housing, Theory and Society",
-   "pagina": "https://www.tandfonline.com/journals/shou20",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Women’s Informal Housing Struggles in Lisbon: Occupation as Gendered Home- and City-Making",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14036096.2026.2772772?af=R",
-     "data": "2026-12-07T07:32:48+00:00",
-     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
-    },
-    {
-     "titolo": "Bold New World, or Back to the Future?",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14036096.2026.2768260?af=R",
-     "data": "2026-12-05T07:56:11+00:00",
-     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
-    },
-    {
-     "titolo": "State as the Ultimate Landlord? Shifting Social Contract, Rights and Expectations in the Republic of Georgia",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14036096.2026.2764822?af=R",
-     "data": "2026-11-18T10:44:59+00:00",
-     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
-    },
-    {
-     "titolo": "Social Image or Identity Expression? Assessing Low-Income Housing Reputation Based on Residents Perception in Iran",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14036096.2026.2758326?af=R",
-     "data": "2026-11-16T06:12:09+00:00",
-     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
-    },
-    {
-     "titolo": "Housing Systems Through Time: Trajectories, Accumulation and Uneven Futures",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14036096.2026.2764212?af=R",
-     "data": "2026-11-13T08:27:34+00:00",
-     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Riviste scientifiche",
-   "nome": "International Journal of Housing Policy",
-   "pagina": "https://www.tandfonline.com/journals/reuj20",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Revisiting Radburn: grand narratives, minor matters and archival research in Australian housing policy",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/19491247.2026.2743234?af=R",
-     "data": "2026-12-18T11:25:44+00:00",
-     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
-    },
-    {
-     "titolo": "The Story of Capital: What Everyone Should Know About How Capital Works",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/19491247.2026.2778178?af=R",
-     "data": "2026-12-18T10:25:56+00:00",
-     "primo_visto": "2026-12-18T14:26:40.413286+00:00"
-    },
-    {
-     "titolo": "Mandatory savings and housing finance inaccessibility for vulnerable households: evidence from China’s Housing Provident Fund",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/19491247.2026.2762699?af=R",
-     "data": "2026-11-24T07:36:17+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "The limits of housing knowledge: challenges for understanding contemporary property ownership",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/19491247.2026.2760841?af=R",
-     "data": "2026-11-24T07:27:32+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "How access to public facilities changes the price discount of informal tenure: evidence from Shenzhen, China",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/19491247.2026.2757273?af=R",
-     "data": "2026-11-17T11:00:22+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Riviste scientifiche",
-   "nome": "Journal of Race, Ethnicity and the City",
-   "pagina": "https://www.tandfonline.com/journals/urec20",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Managing integration: Property improvement, rumor control, and the affective entitlements of whiteness in 1960s southwest Chicago",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/26884674.2026.2777443?af=R",
-     "data": "2026-12-14T07:29:43+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
-    },
-    {
-     "titolo": "Race, space, and movement: An intersectional approach to understand bus-stop amenities in San Francisco",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/26884674.2026.2773396?af=R",
-     "data": "2026-12-07T07:32:31+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "‘They want to make us sick, so that we leave’: Asylum housing, care, and the intimate geographies of bordering Britain",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/26884674.2026.2767618?af=R",
-     "data": "2026-12-03T01:12:57+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Pacific Islander housing struggles in the continental United States: Navigating settler-colonial commodification and dreaming of trans-Indigenous alternatives in Los Angeles County",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/26884674.2026.2764108?af=R",
-     "data": "2026-12-02T07:16:10+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "This is the edge: Gentrification, racial change, and Black population decline in West Coast metropolitan areas",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/26884674.2026.2758091?af=R",
-     "data": "2026-11-03T02:25:10+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Riviste scientifiche",
-   "nome": "Journal of Urbanism",
-   "pagina": "https://www.tandfonline.com/journals/rjou20",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Placemaking in urban planning for belonging, not branding",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2780944?af=R",
-     "data": "2026-12-19T01:30:14+00:00",
-     "primo_visto": "2026-12-19T18:51:53.280277+00:00"
-    },
-    {
-     "titolo": "Measuring the relationship between 15-minute city form and social inequality: a case study of Ahvaz",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2778633?af=R",
-     "data": "2026-12-19T01:29:00+00:00",
-     "primo_visto": "2026-12-19T18:51:53.280277+00:00"
-    },
-    {
-     "titolo": "“STREET VENDORS MUST GO”: the unaccepted ‘third-world looking’ streetscape in Melbourne",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2778630?af=R",
-     "data": "2026-12-18T10:09:46+00:00",
-     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
-    },
-    {
-     "titolo": "Discussion: Geographies of radical pluralism and the project",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2777960?af=R",
-     "data": "2026-12-17T03:54:28+00:00",
-     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
-    },
-    {
-     "titolo": "Rethinking urban planning for thermal comfort in heat-exposed informal settlements",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/17549175.2026.2778631?af=R",
-     "data": "2026-12-16T06:58:03+00:00",
-     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Riviste scientifiche",
-   "nome": "Landscape History",
-   "pagina": "https://www.tandfonline.com/journals/rlsh20",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Burhs, burghal territories and hundreds in the English central Midlands in the early tenth century (Part 3) — the case of Essex",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/01433768.2026.2663216?af=R",
-     "data": "2026-05-21T02:12:19+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "An archaeology of the Long Norman Conquest: the evolution of a medieval farmstead and pottery production site at Haresfield, Gloucestershire",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/01433768.2026.2663217?af=R",
-     "data": "2026-05-21T02:12:19+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Duck decoys. Their European distribution, construction and functioning, and their regional rise and fall as researched in Fryslân (Northern Netherlands)",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/01433768.2026.2663219?af=R",
-     "data": "2026-05-21T02:12:19+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Forest conditions and management in the eighteenth-century Ottoman Empire",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/01433768.2026.2663220?af=R",
-     "data": "2026-05-21T02:12:19+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "The social life of a wood: a biographical approach to human-place relations at the Bois Chamblard, Switzerland",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/01433768.2026.2663221?af=R",
-     "data": "2026-05-21T02:12:19+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Riviste scientifiche",
-   "nome": "Landscapes",
-   "pagina": "https://www.tandfonline.com/journals/ylan20",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Tracing a Changing River: Reconstructing the Orkhon Landscape of Karakorum (Mongolia) through Historical Cartography",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14662035.2026.2746189?af=R",
-     "data": "2026-11-12T10:48:38+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Vernacular Cartographies of Riverine Risk: Navigation, Memory and Landscape Legibility in the Historical Pontos of the Douro River, Portugal",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14662035.2026.2742655?af=R",
-     "data": "2026-11-06T04:12:26+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "From Mohaṇ Bārī in Āmber to the Sajjan Niwās Bāgh of Udaipūr: The Evolution of Paradise Garden Landscapes in Medieval Rājasthān",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14662035.2026.2740925?af=R",
-     "data": "2026-10-19T09:03:52+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Visualising the Ancient Settlement of Guwahati in the Brahmaputra Basin: A Landscape Survey",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14662035.2026.2724629?af=R",
-     "data": "2026-09-29T06:26:27+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Parochial Hexagons: The Causes of Contact Number Variation in Territorial Networks",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14662035.2026.2677976?af=R",
-     "data": "2026-06-22T07:20:32+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Riviste scientifiche",
-   "nome": "Local Development & Society",
-   "pagina": "https://www.tandfonline.com/journals/rlds20",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Digital governance through E-Panchayat: A study of good governance across rural Assam’s socio-ecological zones",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/26883597.2026.2766134?af=R",
-     "data": "2026-12-08T03:15:00+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Editor’s comments",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/26883597.2026.2754632?af=R",
-     "data": "2026-11-24T06:13:57+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Overview of entrepreneurship ecosystems",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/26883597.2026.2754631?af=R",
-     "data": "2026-11-24T06:13:57+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Entrepreneurial ecosystem development as focused community development",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/26883597.2026.2750424?af=R",
-     "data": "2026-11-18T07:09:10+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "A community capital development approach: Coordinating capital and action across community settings",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/26883597.2026.2747917?af=R",
-     "data": "2026-11-18T07:05:58+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Riviste scientifiche",
-   "nome": "National Identities",
-   "pagina": "https://www.tandfonline.com/journals/cnid20",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "One faith, two nations: a comparative analysis of Islamic nationalism in Pakistan and Hindu nationalism in India since 1947",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14608944.2026.2776075?af=R",
-     "data": "2026-12-17T08:13:49+00:00",
-     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
-    },
-    {
-     "titolo": "Riding the Saint-Eugène tramway: racism, exile, and identity in Albert Memmi and Naïm Kattan",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14608944.2026.2765695?af=R",
-     "data": "2026-12-03T01:56:26+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Construction of national identity in Qatar: evidence from a nationally representative survey",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14608944.2026.2764788?af=R",
-     "data": "2026-12-03T01:54:43+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Constructing national identity in official discourse: parliamentary opening speeches in Türkiye",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14608944.2026.2763650?af=R",
-     "data": "2026-12-03T01:50:19+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Against the map: between ethnographic cartography and frontier violence in Albanian borders",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14608944.2026.2762163?af=R",
-     "data": "2026-12-01T10:14:28+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Riviste scientifiche",
-   "nome": "Population Studies",
-   "pagina": "https://www.tandfonline.com/journals/rpst20",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Neighbourhood effects in the marriage transition: A cure model analysis of Landskrona (Sweden), 1905–67",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/00324728.2026.2764651?af=R",
-     "data": "2026-12-17T10:36:35+00:00",
-     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
-    },
-    {
-     "titolo": "The coupled-mode model: A two-parameter vector error correction model framework for old-age mortality forecasting",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/00324728.2026.2757071?af=R",
-     "data": "2026-11-18T10:51:16+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Ambient temperature, rye prices, and sex ratios at birth in pre-industrial Sweden",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/00324728.2026.2755427?af=R",
-     "data": "2026-11-18T10:48:33+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Francesco C. Billari on John Ermisch",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/00324728.2026.2757441?af=R",
-     "data": "2026-11-12T09:34:41+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Infant mortality decline in urban Senegal: The case of colonial Saint-Louis, 1880–1921",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/00324728.2026.2753748?af=R",
-     "data": "2026-11-12T09:33:11+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Riviste scientifiche",
-   "nome": "Rethinking Marxism",
-   "pagina": "https://www.tandfonline.com/journals/rrmx20",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "A Marxist Framework for Understanding Urban Sensory Pollutants",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/08935696.2026.2644734?af=R",
-     "data": "2026-09-21T09:57:33+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "The Invisible Sand: Unpacking Metabolic Flows and Earthly Entanglements in Extended Urbanization",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/08935696.2026.2644743?af=R",
-     "data": "2026-09-21T09:57:33+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Prefiguring a World beyond the Wasteocene? Counterimaginaries through Zero-Waste Practices in Dumaguete City, Philippines—A Photovoice Exercise",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/08935696.2026.2644746?af=R",
-     "data": "2026-09-21T09:57:33+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Mycomaterialisms: Metabolic Arts and Erotic De-alienation",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/08935696.2026.2644750?af=R",
-     "data": "2026-09-21T09:57:33+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Proposals for an Autonomist Rethinking of Academia in the Context of Planetary Crises",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/08935696.2026.2644758?af=R",
-     "data": "2026-09-21T09:57:33+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Riviste scientifiche",
-   "nome": "RRural Society",
-   "pagina": "https://www.tandfonline.com/journals/rrso20",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Is a river alive?",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/10371656.2026.2776062?af=R",
-     "data": "2026-12-14T05:19:45+00:00",
-     "primo_visto": "2026-12-14T09:49:30.416031+00:00"
-    },
-    {
-     "titolo": "Human–elephant conflict mitigation in Sri Lanka: a systematic review and integrated HANS governance framework for sustainability",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/10371656.2026.2754337?af=R",
-     "data": "2026-11-24T03:44:51+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Deserted: life without local news in rural America",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/10371656.2026.2754339?af=R",
-     "data": "2026-11-04T11:29:44+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Stakeholder communication in managing geological landscape-based coastal tourism destination",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/10371656.2026.2747838?af=R",
-     "data": "2026-10-19T11:56:20+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Rooted but conditionally staying in tourism-dependent rural labour markets",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/10371656.2026.2747837?af=R",
-     "data": "2026-10-17T01:54:02+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Riviste scientifiche",
-   "nome": "Social & Cultural Geography",
-   "pagina": "https://www.tandfonline.com/journals/rscg20",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Dreams of presence: a geographical theory of culture",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14649365.2026.2780028?af=R",
-     "data": "2026-12-18T04:54:18+00:00",
-     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
-    },
-    {
-     "titolo": "Dreams of presence: a geographical theory of culture",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14649365.2026.2780027?af=R",
-     "data": "2026-12-17T03:35:57+00:00",
-     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
-    },
-    {
-     "titolo": "More than praising the lord: (Em)placing choirs in Swedish crime series Tunna blå linjen [Thin Blue Line]",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14649365.2026.2776185?af=R",
-     "data": "2026-12-16T12:07:02+00:00",
-     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
-    },
-    {
-     "titolo": "Making time for plants. Marking the temporalities, rhythms and durations of vegetal life in times of crisis",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14649365.2026.2777940?af=R",
-     "data": "2026-12-16T11:35:58+00:00",
-     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
-    },
-    {
-     "titolo": "Breaking the ‘bubble’. On the atmospherics of loneliness in everyday life in Denmark",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/14649365.2026.2776194?af=R",
-     "data": "2026-12-14T10:02:17+00:00",
-     "primo_visto": "2026-12-15T07:06:09.048979+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Riviste scientifiche",
-   "nome": "Urban Policy and Research",
-   "pagina": "https://www.tandfonline.com/journals/cupr20",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Growth Without Direction: Australian Social Housing Policy in the 2020s",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/08111146.2026.2768837?af=R",
-     "data": "2026-12-02T01:31:20+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "When Sydney Became “Full” and Melbourne was a “Metropolitan Monster”: Tracing Historical Unease About International Immigration and Australian Urbanism",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/08111146.2026.2743975?af=R",
-     "data": "2026-12-01T08:50:50+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Urban Density Contextualized: Design Strategies for Building Density in Cities",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/08111146.2026.2767477?af=R",
-     "data": "2026-11-30T05:47:18+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Growing Pains: Secondary Cities, Population Growth and Amenity Pressures",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/08111146.2026.2703117?af=R",
-     "data": "2026-11-25T12:47:58+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Net Zero Cities with Sustainability: A Practitioner’s Approach",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/08111146.2026.2754276?af=R",
-     "data": "2026-11-20T06:03:24+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Riviste scientifiche",
-   "nome": "Urban Research & Practice",
-   "pagina": "https://www.tandfonline.com/journals/rurp20",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Amazon.com and the digital growth machine: data centres and the heavy social spatial patterns of urbanization in the Washington Metropolitan Area",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/17535069.2026.2776012?af=R",
-     "data": "2026-12-17T10:53:03+00:00",
-     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
-    },
-    {
-     "titolo": "Center–periphery tensions of data center urbanism: territorial politics across three development phases in South Korea",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/17535069.2026.2772542?af=R",
-     "data": "2026-12-07T06:04:28+00:00",
-     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
-    },
-    {
-     "titolo": "Data centre spatialities: new hope for peripheral locations?",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/17535069.2026.2773077?af=R",
-     "data": "2026-12-04T05:39:05+00:00",
-     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
-    },
-    {
-     "titolo": "Everyday practices and temporalities of informal sector entrepreneurship in South Africa’s informal settlements",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/17535069.2026.2771815?af=R",
-     "data": "2026-12-01T08:56:02+00:00",
-     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
-    },
-    {
-     "titolo": "Governing data center development in metropolitan areas: emerging planning responses in Milan",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/17535069.2026.2767798?af=R",
-     "data": "2026-11-26T04:55:59+00:00",
-     "primo_visto": "2026-12-17T21:30:52.668707+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Riviste scientifiche",
-   "nome": "Territory, Politics, Governance",
-   "pagina": "https://www.tandfonline.com/journals/rtpg20",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Unraveling the Dynamics and Drivers of Outward Foreign Direct Investment: Evidence from a Flow Centrality Index",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/00330124.2026.2766427?af=R",
-     "data": "2026-12-14T08:31:55+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
-    },
-    {
-     "titolo": "Participatory Mapping for the Optimization of Land-Use Policies in Colombia",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/00330124.2026.2765906?af=R",
-     "data": "2026-12-14T08:24:24+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
-    },
-    {
-     "titolo": "Advanced Placement Human Geography as a Gateway with Weak Handoffs: High School Teacher Perspectives on Geography Pathways, Careers, and Undergraduate Recruitment",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/00330124.2026.2765947?af=R",
-     "data": "2026-12-14T08:23:31+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
-    },
-    {
-     "titolo": "Micromobility Before Legalization in Hong Kong: Reading Latent Demand as a Geographic Diagnosis",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/00330124.2026.2765656?af=R",
-     "data": "2026-12-14T08:15:38+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
-    },
-    {
-     "titolo": "Community Mapping as CBPR Practice in Geographic Research on Housing and Health with Hispanic and Latino Families",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/00330124.2026.2759244?af=R",
-     "data": "2026-12-14T08:08:36+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Riviste scientifiche",
-   "nome": "The AAG Review of Books",
-   "pagina": "https://www.tandfonline.com/journals/rrob20",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Ethnic Studies at the Crossroads",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/2325548X.2026.2767665?af=R",
-     "data": "2026-12-14T08:39:39+00:00",
-     "primo_visto": "2026-12-16T03:14:29.227838+00:00"
-    },
-    {
-     "titolo": "Landkeeping: Restoring Indigenous Fire Stewardship and Ecological Partnerships",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/2325548X.2026.2764859?af=R",
-     "data": "2026-12-10T09:57:54+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Pathways to Utopia: Time and Transformation in the Landless Workers Movement of Brazil",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/2325548X.2026.2760233?af=R",
-     "data": "2026-12-10T08:16:17+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Displacing Territory: Syrian and Palestinian Refugees in Jordan",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/2325548X.2026.2754215?af=R",
-     "data": "2026-11-16T08:06:16+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "The Injustice of Property: Homeless Encampments and the Limits of Liberalism",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/2325548X.2026.2743572?af=R",
-     "data": "2026-10-26T07:58:59+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    }
-   ]
-  },
-  {
-   "tema": "Riviste scientifiche",
-   "nome": "GeoHumanities",
-   "pagina": "https://www.tandfonline.com/journals/rgeo20",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Microgeographies of Performative Space. Power, Body, and Memory on Stage: Elvio Porta and Armando Pugliese’s Masaniello",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/2373566X.2026.2759586?af=R",
-     "data": "2026-12-17T09:13:45+00:00",
-     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
-    },
-    {
-     "titolo": "Re-Appropriating City Space: Biopolitics from Below and Place Making Approaches of Street Hawkers in Neo Liberal Urban Landscape of Kolkata",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/2373566X.2026.2759587?af=R",
-     "data": "2026-12-17T09:12:00+00:00",
-     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
-    },
-    {
-     "titolo": "In Defence of Open-Ended Retreats in Interdisciplinary Fields: A Compendium Demonstration by ECRs",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/2373566X.2026.2751502?af=R",
-     "data": "2026-12-17T09:11:06+00:00",
-     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
-    },
-    {
-     "titolo": "Geologizing Actions: Questioning Our Place on Earth with Hijikata Tatsumi’s Wind Motifs",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/2373566X.2026.2751501?af=R",
-     "data": "2026-12-17T09:06:56+00:00",
-     "primo_visto": "2026-12-18T19:17:46.872742+00:00"
-    },
-    {
-     "titolo": "Queer(y)ing Environmental Justice: How Can a Research Comic Empower Minoritarian Voices in Climate Discourse?",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/2373566X.2026.2750555?af=R",
-     "data": "2026-12-15T07:40:57+00:00",
-     "primo_visto": "2026-12-16T14:54:14.023227+00:00"
-    }
-   ]
+   "stato": "nofeed",
+   "articoli": []
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T07:06:53.568663+00:00",
+ "aggiornato": "2026-12-20T13:48:53.924796+00:00",
  "fonti": [
   {
    "tema": "Geografia internazionale",
@@ -46,6 +46,12 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "QUIZ: Human Geography Trivia",
+     "link": "https://geographical.co.uk/news/quiz-human-geography-trivia-15",
+     "data": "2026-12-20T10:00:00+00:00",
+     "primo_visto": "2026-12-20T13:48:53.978121+00:00"
+    },
+    {
      "titolo": "Critical climate tipping points identified for Antarctic ice shelves",
      "link": "https://geographical.co.uk/news/critical-climate-tipping-points-identified-for-antarctic-ice-shelves",
      "data": "2026-12-15T09:00:00+00:00",
@@ -67,12 +73,6 @@
      "titolo": "Global temperatures exceed 2°C above pre-industrial levels for an entire month for the first time",
      "link": "https://geographical.co.uk/news/global-temperatures-exceed-2c-above-pre-industrial-levels-for-an-entire-month-for-the-first-time",
      "data": "2026-12-14T09:00:00+00:00",
-     "primo_visto": "2026-12-19T08:38:09.002138+00:00"
-    },
-    {
-     "titolo": "Research roundup: green mirages, city limits and flowing rivers",
-     "link": "https://geographical.co.uk/news/research-roundup-green-mirages-city-limits-flowing-rivers",
-     "data": "2026-12-09T09:00:00+00:00",
      "primo_visto": "2026-12-19T08:38:09.002138+00:00"
     }
    ]
@@ -195,39 +195,8 @@
    "tema": "Dati territoriali, GIS e cartografia",
    "nome": "EU Space",
    "pagina": "https://eu-space.europa.eu/",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Copernicus Sentinel-3C satellite delivers its first views of Earth",
-     "link": "https://eu-space.europa.eu/news/copernicus-sentinel-3c-satellite-delivers-its-first-views-earth",
-     "data": "2026-10-07T22:00:00+00:00",
-     "primo_visto": "2026-12-20T07:06:53.621731+00:00"
-    },
-    {
-     "titolo": "Countdown to Launch: Copernicus Sentinel-3C Takes Flight on 14 September",
-     "link": "https://eu-space.europa.eu/news/countdown-launch-copernicus-sentinel-3c-takes-flight-14-september",
-     "data": "2026-07-29T22:00:00+00:00",
-     "primo_visto": "2026-12-20T07:06:53.621731+00:00"
-    },
-    {
-     "titolo": "OBSERVER: How the Copernicus Land Monitoring Service helps protect rangelands",
-     "link": "https://eu-space.europa.eu/news/observer-how-copernicus-land-monitoring-service-helps-protect-rangelands",
-     "data": "2026-06-10T22:00:00+00:00",
-     "primo_visto": "2026-12-20T07:06:53.621731+00:00"
-    },
-    {
-     "titolo": "OBSERVER: CORINE Land Cover, a key input to many Copernicus Services",
-     "link": "https://eu-space.europa.eu/news/observer-corine-land-cover-key-input-many-copernicus-services",
-     "data": "2026-06-03T22:00:00+00:00",
-     "primo_visto": "2026-12-20T07:06:53.621731+00:00"
-    },
-    {
-     "titolo": "OBSERVER: ESOTC 2025 — Record heat, melting ice, and a continent under pressure",
-     "link": "https://eu-space.europa.eu/news/observer-esotc-2025-record-heat-melting-ice-and-continent-under-pressure",
-     "data": "2026-05-06T22:00:00+00:00",
-     "primo_visto": "2026-12-20T07:06:53.621731+00:00"
-    }
-   ]
+   "stato": "nofeed",
+   "articoli": []
   },
   {
    "tema": "Dati territoriali, GIS e cartografia",
@@ -692,6 +661,12 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "Beyond generation rent: political economy, inequality, and the private rental sector",
+     "link": "https://www.tandfonline.com/doi/full/10.1080/02673037.2026.2779060?af=R",
+     "data": "2026-12-19T05:29:42+00:00",
+     "primo_visto": "2026-12-20T13:48:53.978121+00:00"
+    },
+    {
      "titolo": "Doubling the crisis: barriers, strategies, and housing access among two migrant populations in Chile",
      "link": "https://www.tandfonline.com/doi/full/10.1080/02673037.2026.2760806?af=R",
      "data": "2026-12-01T06:24:46+00:00",
@@ -713,12 +688,6 @@
      "titolo": "Evaluating housing preferences and behavioral influences among Emirati youth",
      "link": "https://www.tandfonline.com/doi/full/10.1080/02673037.2026.2760797?af=R",
      "data": "2026-11-27T03:26:32+00:00",
-     "primo_visto": "2026-12-13T07:19:44.609487+00:00"
-    },
-    {
-     "titolo": "Hotels as a response to family homelessness: the endurance and consequences of stigma",
-     "link": "https://www.tandfonline.com/doi/full/10.1080/02673037.2026.2767167?af=R",
-     "data": "2026-11-25T03:02:22+00:00",
      "primo_visto": "2026-12-13T07:19:44.609487+00:00"
     }
    ]

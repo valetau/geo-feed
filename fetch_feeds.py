@@ -20,8 +20,8 @@ SITE_URL = os.environ.get("SITE_URL", "")
 # feed = "https://..." -> indirizzo del feed scelto da te
 SOURCES = [
     # --- Geografia internazionale ---
-    ("Geografia internazionale", "AAG", "https://news.aag.org/", "https://news.aag.org/feed/"),
-    ("Geografia internazionale", "Geographical (RGS-IBG)", "https://geographical.co.uk/news", "https://geographical.co.uk/news/feed"),
+    ("Geografia internazionale", "AAG", "https://news.aag.org/feed/"),
+    ("Geografia internazionale", "Geographical (RGS-IBG)", "https://geographical.co.uk/news/feed"),
         # --- Dati territoriali, GIS e cartografia ---
     ("Dati territoriali, GIS e cartografia", "ISTAT", "https://www.istat.it/comunicati-stampa/", "https://www.istat.it/feed/"),
     ("Dati territoriali, GIS e cartografia", "IGM", "https://igmi.esercito.difesa.it/", "https://igmi.esercito.difesa.it/feed/"),

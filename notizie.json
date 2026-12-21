@@ -1,9 +1,9 @@
 {
- "aggiornato": "2026-12-21T09:42:49.846639+00:00",
+ "aggiornato": "2026-12-21T10:33:28.230998+00:00",
  "fonti": [
   {
    "tema": "Geografia accademica italiana",
-   "nome": "SGI",
+   "nome": "SGI - Società Geografica Italiana",
    "pagina": "https://societageografica.net/wp/2025/10/10/tutte-le-news/",
    "stato": "ok",
    "articoli": [
@@ -41,7 +41,7 @@
   },
   {
    "tema": "Geografia accademica italiana",
-   "nome": "AGeI",
+   "nome": "AGeI - Associazione dei Geografi Italiani",
    "pagina": "https://www.ageiweb.it/",
    "stato": "ok",
    "articoli": [
@@ -79,7 +79,7 @@
   },
   {
    "tema": "Geografia accademica italiana",
-   "nome": "CISGE",
+   "nome": "CISGE - Centro Italiano per gli Studi Storico Geografici",
    "pagina": "https://www.cisge.it/category/ultime-notizie/",
    "stato": "ok",
    "articoli": [
@@ -117,8 +117,8 @@
   },
   {
    "tema": "Geografia internazionale",
-   "nome": "AAG",
-   "pagina": "https://www.aag.org/content-type/news/",
+   "nome": "AAG - American Association of Geographer",
+   "pagina": "https://www.aag.org//feed",
    "stato": "nofeed",
    "articoli": []
   },

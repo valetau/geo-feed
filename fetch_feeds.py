@@ -19,10 +19,10 @@ SITE_URL = os.environ.get("SITE_URL", "")
 # feed = ""    -> nessun feed, mostra solo il link
 # feed = "https://..." -> indirizzo del feed scelto da te
 SOURCES = [
-    ("Geografia accademica italiana", "SGI", "https://societageografica.net/wp/2025/10/10/tutte-le-news/", None),
-    ("Geografia accademica italiana", "AGeI", "https://www.ageiweb.it/", None),
-    ("Geografia accademica italiana", "CISGE", "https://www.cisge.it/category/ultime-notizie/", None),
-    ("Geografia internazionale", "AAG", "https://www.aag.org/content-type/news/", None),
+    ("Geografia accademica italiana", "SGI - Società Geografica Italiana", "https://societageografica.net/wp/2025/10/10/tutte-le-news/", None),
+    ("Geografia accademica italiana", "AGeI - Associazione dei Geografi Italiani", "https://www.ageiweb.it/", None),
+    ("Geografia accademica italiana", "CISGE - Centro Italiano per gli Studi Storico Geografici", "https://www.cisge.it/category/ultime-notizie/", None),
+    ("Geografia internazionale", "AAG - American Association of Geographer", "https://www.aag.org//feed", None),
     ("Geografia internazionale", "IGU", "https://igu-online.org/", None),
     ("Geografia internazionale", "EUGEO", "https://www.eugeo.eu/", None),
     ("Geografia internazionale", "RGS-IBG", "https://www.rgs.org/about-us/news", None),

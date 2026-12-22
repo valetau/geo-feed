@@ -1,8 +1,8 @@
 {
- "aggiornato": "2026-12-22T09:35:26.161766+00:00",
+ "aggiornato": "2026-12-22T13:31:41.370883+00:00",
  "fonti": [
   {
-   "tema": "Geografia accademica italiana",
+   "tema": "Geografia italiana",
    "nome": "SGI - Società Geografica Italiana",
    "pagina": "https://societageografica.net/wp/2025/10/10/tutte-le-news/",
    "stato": "ok",
@@ -40,7 +40,7 @@
    ]
   },
   {
-   "tema": "Geografia accademica italiana",
+   "tema": "Geografia italiana",
    "nome": "AGeI - Associazione dei Geografi Italiani",
    "pagina": "https://www.ageiweb.it/",
    "stato": "ok",
@@ -78,7 +78,7 @@
    ]
   },
   {
-   "tema": "Geografia accademica italiana",
+   "tema": "Geografia italiana",
    "nome": "CISGE - Centro Italiano per gli Studi Storico Geografici",
    "pagina": "https://www.cisge.it/category/ultime-notizie/",
    "stato": "ok",
@@ -116,32 +116,63 @@
    ]
   },
   {
-   "tema": "Geografia internazionale",
-   "nome": "AAG - American Association of Geographer",
-   "pagina": "https://www.aag.org/resource-hub/",
+   "tema": "Geografia italiana",
+   "nome": "AIC - Associazione Italiana Cartografia",
+   "pagina": "https://aic-cartografia.it/category/news/",
    "stato": "nofeed",
    "articoli": []
   },
   {
    "tema": "Geografia internazionale",
-   "nome": "IGU",
-   "pagina": "https://igu-online.org/",
-   "stato": "nofeed",
-   "articoli": []
-  },
-  {
-   "tema": "Geografia internazionale",
-   "nome": "EUGEO",
-   "pagina": "https://www.eugeo.eu/",
+   "nome": "Geographical UK",
+   "pagina": "https://geographical.co.uk/news",
    "stato": "ok",
    "articoli": [
     {
-     "titolo": "intro",
-     "link": "https://www.eugeo.eu/2-non-categorizzato/93-intro.html",
-     "data": "2018-08-14T08:49:41+00:00",
-     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
+     "titolo": "Bikini Atoll: life after the bomb",
+     "link": "https://geographical.co.uk/features/bikini-atoll-life-after-the-bomb",
+     "data": "2026-12-22T09:00:00+00:00",
+     "primo_visto": "2026-12-22T13:31:41.430010+00:00"
+    },
+    {
+     "titolo": "2026 will be the UK’s warmest year on record, Met Office says",
+     "link": "https://geographical.co.uk/news/2026-will-be-the-uks-warmest-year-on-record-met-office-says",
+     "data": "2026-12-21T17:31:06+00:00",
+     "primo_visto": "2026-12-22T13:31:41.430010+00:00"
+    },
+    {
+     "titolo": "January 2027 Geographical crossword",
+     "link": "https://geographical.co.uk/crossword-and-quizzes/january-2027-geographical-crossword",
+     "data": "2026-12-21T17:06:00+00:00",
+     "primo_visto": "2026-12-22T13:31:41.430010+00:00"
+    },
+    {
+     "titolo": "Canadian bird is now globally extinct, new assessment finds",
+     "link": "https://geographical.co.uk/news/canadian-bird-is-now-globally-extinct-new-assessment-finds",
+     "data": "2026-12-21T09:00:00+00:00",
+     "primo_visto": "2026-12-22T13:31:41.430010+00:00"
+    },
+    {
+     "titolo": "A tiny shrew is the first new US land mammal discovered in 80 years",
+     "link": "https://geographical.co.uk/wildlife/a-tiny-shrew-is-the-first-new-us-land-mammal-discovered-in-80-years",
+     "data": "2026-12-21T09:00:00+00:00",
+     "primo_visto": "2026-12-22T13:31:41.430010+00:00"
     }
    ]
+  },
+  {
+   "tema": "Geografia internazionale",
+   "nome": "Nature US",
+   "pagina": "https://www.nature.com/subjects/geography.rss",
+   "stato": "nofeed",
+   "articoli": []
+  },
+  {
+   "tema": "Geografia internazionale",
+   "nome": "School Of Geography & Environment UK",
+   "pagina": "https://www.geog.ox.ac.uk/news/index.html",
+   "stato": "nofeed",
+   "articoli": []
   },
   {
    "tema": "Geografia internazionale",
@@ -151,65 +182,58 @@
    "articoli": []
   },
   {
-   "tema": "Divulgazione ed esplorazione",
+   "tema": "Divulgazione",
+   "nome": "Il Post",
+   "pagina": "https://www.ilpost.it/tag/geografia/",
+   "stato": "nofeed",
+   "articoli": []
+  },
+  {
+   "tema": "Divulgazione",
+   "nome": "The Guardian",
+   "pagina": "https://www.theguardian.com/science/geography",
+   "stato": "nofeed",
+   "articoli": []
+  },
+  {
+   "tema": "Divulgazione",
+   "nome": "The Indipendent",
+   "pagina": "https://www.independent.co.uk/topic/geography",
+   "stato": "nofeed",
+   "articoli": []
+  },
+  {
+   "tema": "Divulgazione",
+   "nome": "New York Times",
+   "pagina": "https://www.nytimes.com/topic/subject/geography",
+   "stato": "nofeed",
+   "articoli": []
+  },
+  {
+   "tema": "Divulgazione",
    "nome": "National Geographic",
-   "pagina": "https://www.nationalgeographic.com/",
+   "pagina": "https://www.nationalgeographic.com/pages/topic/latest-stories",
    "stato": "nofeed",
    "articoli": []
   },
   {
-   "tema": "Divulgazione ed esplorazione",
-   "nome": "National Geographic Italia",
-   "pagina": "https://www.nationalgeographic.it/",
+   "tema": "Università",
+   "nome": "Università Padova IT",
+   "pagina": "https://www.geoscienze.unipd.it/news",
    "stato": "nofeed",
    "articoli": []
   },
   {
-   "tema": "Divulgazione ed esplorazione",
-   "nome": "Obiettivo Terra",
-   "pagina": "https://askanews.it/2026/12/11/obiettivo-terra-2027-al-via-iscrizione-a-concorso-fotografico/",
-   "stato": "nofeed",
-   "articoli": []
-  },
-  {
-   "tema": "Dati territoriali, GIS e cartografia",
-   "nome": "ISTAT",
-   "pagina": "https://www.istat.it/comunicati-stampa/",
-   "stato": "nofeed",
-   "articoli": []
-  },
-  {
-   "tema": "Dati territoriali, GIS e cartografia",
-   "nome": "IGM",
-   "pagina": "https://www.igmi.org/",
-   "stato": "nofeed",
-   "articoli": []
-  },
-  {
-   "tema": "Dati territoriali, GIS e cartografia",
-   "nome": "Copernicus",
-   "pagina": "https://www.copernicus.eu/en/news",
-   "stato": "nofeed",
-   "articoli": []
-  },
-  {
-   "tema": "Dati territoriali, GIS e cartografia",
-   "nome": "Eurostat GISCO",
-   "pagina": "https://ec.europa.eu/eurostat/web/gisco",
-   "stato": "nofeed",
-   "articoli": []
-  },
-  {
-   "tema": "Dati territoriali, GIS e cartografia",
-   "nome": "Esri",
-   "pagina": "https://www.esri.com/about/newsroom/",
+   "tema": "Università",
+   "nome": "Bristol University UK",
+   "pagina": "https://www.bristol.ac.uk/geography/news/",
    "stato": "nofeed",
    "articoli": []
   },
   {
    "tema": "Clima, ambiente e geografia fisica",
-   "nome": "NASA Earth Observatory",
-   "pagina": "https://earthobservatory.nasa.gov/",
+   "nome": "NASA",
+   "pagina": "https://www.nasa.gov/feed",
    "stato": "nofeed",
    "articoli": []
   },
@@ -219,6 +243,24 @@
    "pagina": "https://www.isprambiente.gov.it/it/news",
    "stato": "ok",
    "articoli": [
+    {
+     "titolo": "Dai cieli d'Europa alle nuove banconote. Sei specie di uccelli raccontano il valore della biodiversità",
+     "link": "https://www.isprambiente.gov.it/it/news/dai-cieli-deuropa-alle-nuove-banconote",
+     "data": "2026-12-22T12:55:08+00:00",
+     "primo_visto": "2026-12-22T13:31:41.430010+00:00"
+    },
+    {
+     "titolo": "Pubblicato il \"Rapporto nazionale pesticidi nelle acque – Dati al 2023\" di SNPA",
+     "link": "https://www.isprambiente.gov.it/it/news/pubblicato-il-rapporto-nazionale-pesticidi-nelle-acque-dati-al-2023-di-snpa",
+     "data": "2026-12-22T12:46:32+00:00",
+     "primo_visto": "2026-12-22T13:31:41.430010+00:00"
+    },
+    {
+     "titolo": "Dal picchio muraiolo alla sula, sei specie di uccelli e i loro habitat sulle future banconote in euro: un riconoscimento al valore della biodiversità e delle rotte migratorie",
+     "link": "https://www.isprambiente.gov.it/it/news/dal-picchio-muraiolo-alla-sula",
+     "data": "2026-12-22T12:30:00+00:00",
+     "primo_visto": "2026-12-22T13:31:41.430010+00:00"
+    },
     {
      "titolo": "Bilancio idrologico nazionale: stime BIGBANG e indicatori sulla risorsa idrica. Aggiornamento 2024 e 2025",
      "link": "https://www.isprambiente.gov.it/it/news/bilancio-idrologico-nazionale-stime-bigbang-e-indicatori-sulla-risorsa-idrica-aggiornamento-2024-e-2025",
@@ -230,33 +272,53 @@
      "link": "https://www.isprambiente.gov.it/it/news/comunicazione-scientifica-tra-valore-e-rigore-il-ritorno-allapprofondimento",
      "data": "2026-12-17T07:50:00+00:00",
      "primo_visto": "2026-12-20T19:41:23.121974+00:00"
-    },
-    {
-     "titolo": "Economia circolare e competitività: ISPRA al fianco delle imprese",
-     "link": "https://www.isprambiente.gov.it/it/news/economia-circolare-e-competitivita-ispra-al-fianco-delle-imprese",
-     "data": "2026-12-17T07:29:00+00:00",
-     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
-    },
-    {
-     "titolo": "Risanamento, rigenerazione territoriale e infrastrutturale",
-     "link": "https://www.isprambiente.gov.it/it/news/risanamento-rigenerazione-territoriale-e-infrastrutturale",
-     "data": "2026-12-16T09:03:57+00:00",
-     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
-    },
-    {
-     "titolo": "Copernicus, Osservazione della Terra e sistemi di conoscenza per l'agricoltura",
-     "link": "https://www.isprambiente.gov.it/it/news/copernicus-osservazione-della-terra-e-sistemi-di-conoscenza-per-lagricoltura",
-     "data": "2026-12-11T15:35:00+00:00",
-     "primo_visto": "2026-12-20T19:41:23.121974+00:00"
     }
    ]
   },
   {
    "tema": "Clima, ambiente e geografia fisica",
    "nome": "IPCC",
-   "pagina": "https://www.ipcc.ch/news/",
+   "pagina": "https://www.ipcc.ch/news/rss",
    "stato": "nofeed",
    "articoli": []
+  },
+  {
+   "tema": "Clima, ambiente e geografia fisica",
+   "nome": "CNR IGG",
+   "pagina": "https://www.igg.cnr.it/in-evidenza/",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Erico Perrone",
+     "link": "https://www.igg.cnr.it/erico-perrone/",
+     "data": "2026-12-21T10:32:35+00:00",
+     "primo_visto": "2026-12-22T13:31:41.430010+00:00"
+    },
+    {
+     "titolo": "Eleonora Biasci",
+     "link": "https://www.igg.cnr.it/eleonora-bresci/",
+     "data": "2026-09-08T15:39:13+00:00",
+     "primo_visto": "2026-12-22T13:31:41.430010+00:00"
+    },
+    {
+     "titolo": "Le firme isotopiche di stronzio e boro rivelano il controllo degli apporti marini e crostali sulla chimica delle acque di fusione artiche",
+     "link": "https://www.igg.cnr.it/le-firme-isotopiche-di-stronzio-e-boro-rivelano-il-controllo-degli-apporti-marini-e-crostali-sulla-chimica-delle-acque-di-fusione-artiche/",
+     "data": "2026-08-25T10:14:10+00:00",
+     "primo_visto": "2026-12-22T13:31:41.430010+00:00"
+    },
+    {
+     "titolo": "CNR-GEO a Islamabad per l’International Workshop UNESCO IGCP 732",
+     "link": "https://www.igg.cnr.it/cnr-geo-a-islamabad-per-linternational-workshop-unesco-igcp-732/",
+     "data": "2026-08-25T09:56:39+00:00",
+     "primo_visto": "2026-12-22T13:31:41.430010+00:00"
+    },
+    {
+     "titolo": "Intrusione salina, una sfida che si accentua in estate: il CNR-Geo prosegue i monitoraggi lungo il continuum terra–mare della pianura costiera veneta",
+     "link": "https://www.igg.cnr.it/intrusione-salina-una-sfida-che-si-accentua-in-estate-il-cnr-geo-prosegue-i-monitoraggi-lungo-il-continuum-terra-mare-della-pianura-costiera-veneta/",
+     "data": "2026-08-14T13:19:52+00:00",
+     "primo_visto": "2026-12-22T13:31:41.430010+00:00"
+    }
+   ]
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T13:47:20.186264+00:00",
+ "aggiornato": "2026-12-22T13:51:23.587589+00:00",
  "fonti": [
   {
    "tema": "Geografia italiana",
@@ -309,7 +309,7 @@
   {
    "tema": "Clima, ambiente e geografia fisica",
    "nome": "IPCC",
-   "pagina": "https://www.ipcc.ch/news",
+   "pagina": "https://www.ipcc.ch/news/feed",
    "stato": "nofeed",
    "articoli": []
   },

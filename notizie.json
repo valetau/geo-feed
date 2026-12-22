@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-12-22T17:15:57.601318+00:00",
+ "aggiornato": "2026-12-22T22:29:33.302653+00:00",
  "fonti": [
   {
    "tema": "Geografia italiana",
    "nome": "SGI - Società Geografica Italiana",
-   "pagina": "https://societageografica.net/wp/2025/10/10/tutte-le-news/",
+   "pagina": "https://societageografica.net/wp/2025/10/10/tutte-le-news/feed/",
    "stato": "nofeed",
    "articoli": []
   },
@@ -49,14 +49,14 @@
   {
    "tema": "Geografia italiana",
    "nome": "CISGE - Centro Italiano per gli Studi Storico Geografici",
-   "pagina": "https://www.cisge.it/category/ultime-notizie/",
+   "pagina": "https://www.cisge.it/category/ultime-notizie/feed",
    "stato": "nofeed",
    "articoli": []
   },
   {
    "tema": "Geografia italiana",
    "nome": "AIC - Associazione Italiana Cartografia",
-   "pagina": "https://aic-cartografia.it/category/news/feed",
+   "pagina": "https://aic-cartografia.it/category/news/",
    "stato": "nofeed",
    "articoli": []
   },
@@ -175,6 +175,24 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+     "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+     "data": "2026-12-22T22:28:49+00:00",
+     "primo_visto": "2026-12-22T22:29:33.352188+00:00"
+    },
+    {
+     "titolo": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+     "link": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+     "data": "2026-12-22T21:57:06+00:00",
+     "primo_visto": "2026-12-22T22:29:33.352188+00:00"
+    },
+    {
+     "titolo": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+     "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+     "data": "2026-12-22T20:29:55+00:00",
+     "primo_visto": "2026-12-22T22:29:33.352188+00:00"
+    },
+    {
      "titolo": "Space Out in the Large Magellanic Cloud",
      "link": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
      "data": "2026-12-22T15:57:10+00:00",
@@ -184,24 +202,6 @@
      "titolo": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
      "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
      "data": "2026-12-22T05:05:00+00:00",
-     "primo_visto": "2026-12-22T13:47:20.257553+00:00"
-    },
-    {
-     "titolo": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-     "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-     "data": "2026-12-21T23:43:48+00:00",
-     "primo_visto": "2026-12-22T13:47:20.257553+00:00"
-    },
-    {
-     "titolo": "NASA Awards Contracts to Expand Moon Base Development",
-     "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-     "data": "2026-12-21T22:06:50+00:00",
-     "primo_visto": "2026-12-22T13:47:20.257553+00:00"
-    },
-    {
-     "titolo": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-     "link": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
-     "data": "2026-12-21T21:27:20+00:00",
      "primo_visto": "2026-12-22T13:47:20.257553+00:00"
     }
    ]

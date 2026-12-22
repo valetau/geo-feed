@@ -36,7 +36,7 @@ SOURCES = [
     ("Università", "Bristol University UK", "https://www.bristol.ac.uk/geography/news/feed", None),
     ("Clima, ambiente e geografia fisica", "NASA", "https://www.nasa.gov/news", None),
     ("Clima, ambiente e geografia fisica", "ISPRA", "https://www.isprambiente.gov.it/it/news", None),
-    ("Clima, ambiente e geografia fisica", "IPCC", "https://www.ipcc.ch/news", None),
+    ("Clima, ambiente e geografia fisica", "IPCC", "https://www.ipcc.ch/news/feed", None),
     ("Clima, ambiente e geografia fisica", "CNR IGG", "https://www.igg.cnr.it/in-evidenza/", None),
 ]
 

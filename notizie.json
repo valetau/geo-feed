@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T10:56:58.657484+00:00",
+ "aggiornato": "2026-12-23T18:14:32.797586+00:00",
  "fonti": [
   {
    "tema": "Geografia italiana",
@@ -175,6 +175,24 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+     "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+     "data": "2026-12-23T17:00:09+00:00",
+     "primo_visto": "2026-12-23T18:14:32.848820+00:00"
+    },
+    {
+     "titolo": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+     "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+     "data": "2026-12-23T16:02:41+00:00",
+     "primo_visto": "2026-12-23T18:14:32.848820+00:00"
+    },
+    {
+     "titolo": "Christmas in Low Earth Orbit",
+     "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+     "data": "2026-12-23T15:53:02+00:00",
+     "primo_visto": "2026-12-23T18:14:32.848820+00:00"
+    },
+    {
      "titolo": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
      "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
      "data": "2026-12-23T05:05:00+00:00",
@@ -185,24 +203,6 @@
      "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
      "data": "2026-12-22T22:28:49+00:00",
      "primo_visto": "2026-12-22T22:29:33.352188+00:00"
-    },
-    {
-     "titolo": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-     "link": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-     "data": "2026-12-22T21:57:06+00:00",
-     "primo_visto": "2026-12-22T22:29:33.352188+00:00"
-    },
-    {
-     "titolo": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-     "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-     "data": "2026-12-22T20:29:55+00:00",
-     "primo_visto": "2026-12-22T22:29:33.352188+00:00"
-    },
-    {
-     "titolo": "Space Out in the Large Magellanic Cloud",
-     "link": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
-     "data": "2026-12-22T15:57:10+00:00",
-     "primo_visto": "2026-12-22T17:15:57.650448+00:00"
     }
    ]
   },
@@ -212,6 +212,18 @@
    "pagina": "https://www.isprambiente.gov.it/it/news",
    "stato": "ok",
    "articoli": [
+    {
+     "titolo": "Buone feste da ISPRA",
+     "link": "https://www.isprambiente.gov.it/it/news/buone-feste-da-ispra",
+     "data": "2026-12-23T14:54:00+00:00",
+     "primo_visto": "2026-12-23T18:14:32.848820+00:00"
+    },
+    {
+     "titolo": "Rapporti Direttive Natura e Regolamento esotiche invasive (2019 - 2024)",
+     "link": "https://www.isprambiente.gov.it/it/news/rapporti-direttive-natura-e-regolamento-esotiche-invasive-2019-2024",
+     "data": "2026-12-23T10:35:00+00:00",
+     "primo_visto": "2026-12-23T18:14:32.848820+00:00"
+    },
     {
      "titolo": "Pubblicato il Rapporto sul monitoraggio della microalga potenzialmente tossica Ostreopsis cf. ovata",
      "link": "https://www.isprambiente.gov.it/it/news/pubblicato-il-rapporto-sul-monitoraggio-della-microalga-potenzialmente-tossica-ostreopsis-cf-ovata",
@@ -229,18 +241,6 @@
      "link": "https://www.isprambiente.gov.it/it/news/pubblicato-il-rapporto-nazionale-pesticidi-nelle-acque-dati-al-2023-di-snpa",
      "data": "2026-12-22T12:46:32+00:00",
      "primo_visto": "2026-12-22T13:31:41.430010+00:00"
-    },
-    {
-     "titolo": "Dal picchio muraiolo alla sula, sei specie di uccelli e i loro habitat sulle future banconote in euro: un riconoscimento al valore della biodiversità e delle rotte migratorie",
-     "link": "https://www.isprambiente.gov.it/it/news/dal-picchio-muraiolo-alla-sula",
-     "data": "2026-12-22T12:30:00+00:00",
-     "primo_visto": "2026-12-22T13:31:41.430010+00:00"
-    },
-    {
-     "titolo": "Bilancio idrologico nazionale: stime BIGBANG e indicatori sulla risorsa idrica. Aggiornamento 2024 e 2025",
-     "link": "https://www.isprambiente.gov.it/it/news/bilancio-idrologico-nazionale-stime-bigbang-e-indicatori-sulla-risorsa-idrica-aggiornamento-2024-e-2025",
-     "data": "2026-12-21T07:56:00+00:00",
-     "primo_visto": "2026-12-21T09:42:49.892043+00:00"
     }
    ]
   },

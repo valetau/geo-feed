@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T23:32:34.709395+00:00",
+ "aggiornato": "2026-12-24T03:43:39.628641+00:00",
  "fonti": [
   {
    "tema": "Geografia italiana",
@@ -172,8 +172,39 @@
    "tema": "Clima, ambiente e geografia fisica",
    "nome": "NASA",
    "pagina": "https://www.nasa.gov/news",
-   "stato": "nofeed",
-   "articoli": []
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+     "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+     "data": "2026-12-23T22:42:08+00:00",
+     "primo_visto": "2026-12-24T03:43:39.684045+00:00"
+    },
+    {
+     "titolo": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+     "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+     "data": "2026-12-23T17:00:09+00:00",
+     "primo_visto": "2026-12-24T03:43:39.684045+00:00"
+    },
+    {
+     "titolo": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+     "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+     "data": "2026-12-23T16:02:41+00:00",
+     "primo_visto": "2026-12-24T03:43:39.684045+00:00"
+    },
+    {
+     "titolo": "Christmas in Low Earth Orbit",
+     "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+     "data": "2026-12-23T15:53:02+00:00",
+     "primo_visto": "2026-12-24T03:43:39.684045+00:00"
+    },
+    {
+     "titolo": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+     "data": "2026-12-23T05:05:00+00:00",
+     "primo_visto": "2026-12-24T03:43:39.684045+00:00"
+    }
+   ]
   },
   {
    "tema": "Clima, ambiente e geografia fisica",

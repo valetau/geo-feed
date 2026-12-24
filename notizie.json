@@ -1,12 +1,43 @@
 {
- "aggiornato": "2026-12-24T17:56:45.950694+00:00",
+ "aggiornato": "2026-12-24T23:00:06.278408+00:00",
  "fonti": [
   {
    "tema": "Geografia italiana",
    "nome": "SGI - Società Geografica Italiana",
-   "pagina": "https://societageografica.net/wp/2025/10/10/tutte-le-news/feed/",
-   "stato": "nofeed",
-   "articoli": []
+   "pagina": "https://societageografica.net/feed/",
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Chiusura della sede per le festività natalizie 2026",
+     "link": "https://societageografica.net/wp/2026/12/23/chiusura-della-sede-per-le-festivita-natalizie-2026/",
+     "data": "2026-12-23T08:27:17+00:00",
+     "primo_visto": "2026-12-24T23:00:06.339143+00:00"
+    },
+    {
+     "titolo": "Premi “Società Geografica Italiana” a giovani studiosi e studenti in discipline geografiche 2026-2027",
+     "link": "https://societageografica.net/wp/2026/12/22/premio-societa-geografica-italiana-a-giovani-studiosi-e-studenti-in-discipline-geografiche-2026-2027/",
+     "data": "2026-12-22T08:52:16+00:00",
+     "primo_visto": "2026-12-24T23:00:06.339143+00:00"
+    },
+    {
+     "titolo": "Modulo di iscrizione categoria «scuola primaria» – 2024-2025",
+     "link": "https://societageografica.net/wp/2026/12/22/modulo-di-iscrizione-categoria-scuola-primaria-2024-2025/",
+     "data": "2026-12-22T08:44:05+00:00",
+     "primo_visto": "2026-12-24T23:00:06.339143+00:00"
+    },
+    {
+     "titolo": "Modulo di iscrizione categoria «scuola secondaria di primo grado» – 2026-2027",
+     "link": "https://societageografica.net/wp/2026/12/22/modulo-di-iscrizione-categoria-scuola-secondaria-di-primo-grado-2024-2025/",
+     "data": "2026-12-22T08:43:29+00:00",
+     "primo_visto": "2026-12-24T23:00:06.339143+00:00"
+    },
+    {
+     "titolo": "Modulo di iscrizione categoria «scuola secondaria di secondo grado» – 2026-2027",
+     "link": "https://societageografica.net/wp/2026/12/22/modulo-di-iscrizione-categoria-scuola-secondaria-di-secondo-grado-2023-2024/",
+     "data": "2026-12-22T08:42:48+00:00",
+     "primo_visto": "2026-12-24T23:00:06.339143+00:00"
+    }
+   ]
   },
   {
    "tema": "Geografia italiana",
@@ -69,32 +100,32 @@
     {
      "titolo": "The Big Human Geography Quiz",
      "link": "https://geographical.co.uk/news/the-big-human-geography-quiz",
-     "data": "2026-12-24T08:00:00+00:00",
+     "data": "2026-12-24T18:42:16+00:00",
      "primo_visto": "2026-12-24T10:57:16.027277+00:00"
     },
     {
-     "titolo": "The Big Christmas Flags Quiz",
-     "link": "https://geographical.co.uk/quizzes/the-big-christmas-flags-quiz",
-     "data": "2026-12-23T08:00:00+00:00",
-     "primo_visto": "2026-12-23T10:56:58.735755+00:00"
+     "titolo": "The astronomical events coming up this Christmas",
+     "link": "https://geographical.co.uk/news/the-astronomical-events-coming-up-this-christmas",
+     "data": "2026-12-24T18:18:21+00:00",
+     "primo_visto": "2026-12-24T23:00:06.339143+00:00"
     },
     {
-     "titolo": "Bikini Atoll: life after the bomb",
-     "link": "https://geographical.co.uk/features/bikini-atoll-life-after-the-bomb",
-     "data": "2026-12-22T09:00:00+00:00",
-     "primo_visto": "2026-12-22T13:31:41.430010+00:00"
+     "titolo": "Can ancient knowledge drive the next sustainability breakthrough?",
+     "link": "https://geographical.co.uk/opinion/can-ancient-knowledge-drive-the-next-sustainability-breakthrough",
+     "data": "2026-12-24T09:00:00+00:00",
+     "primo_visto": "2026-12-24T23:00:06.339143+00:00"
     },
     {
-     "titolo": "2026 will be the UK’s warmest year on record, Met Office says",
-     "link": "https://geographical.co.uk/news/2026-will-be-the-uks-warmest-year-on-record-met-office-says",
-     "data": "2026-12-21T17:31:06+00:00",
-     "primo_visto": "2026-12-22T13:31:41.430010+00:00"
+     "titolo": "Can we reclaim Christmas from the excesses of consumerism?",
+     "link": "https://geographical.co.uk/opinion/can-we-reclaim-christmas-from-the-excesses-of-consumerism",
+     "data": "2026-12-23T09:00:00+00:00",
+     "primo_visto": "2026-12-24T23:00:06.339143+00:00"
     },
     {
-     "titolo": "January 2027 Geographical crossword",
-     "link": "https://geographical.co.uk/crossword-and-quizzes/january-2027-geographical-crossword",
-     "data": "2026-12-21T17:06:00+00:00",
-     "primo_visto": "2026-12-22T13:31:41.430010+00:00"
+     "titolo": "What 2026 revealed about the geography of power",
+     "link": "https://geographical.co.uk/opinion/what-2026-revealed-about-the-geography-of-power",
+     "data": "2026-12-23T09:00:00+00:00",
+     "primo_visto": "2026-12-24T23:00:06.339143+00:00"
     }
    ]
   },

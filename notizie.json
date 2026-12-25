@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T03:24:09.869116+00:00",
+ "aggiornato": "2026-12-25T11:07:57.334583+00:00",
  "fonti": [
   {
    "tema": "Geografia italiana",
@@ -98,6 +98,18 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "What is Christmas like in Antarctica?",
+     "link": "https://geographical.co.uk/news/what-is-christmas-like-in-antarctica",
+     "data": "2026-12-25T09:00:00+00:00",
+     "primo_visto": "2026-12-25T11:07:57.389825+00:00"
+    },
+    {
+     "titolo": "The Big Capital Cities Quiz",
+     "link": "https://geographical.co.uk/quizzes/the-big-capital-cities-quiz",
+     "data": "2026-12-25T08:00:00+00:00",
+     "primo_visto": "2026-12-25T11:07:57.389825+00:00"
+    },
+    {
      "titolo": "The Big Human Geography Quiz",
      "link": "https://geographical.co.uk/news/the-big-human-geography-quiz",
      "data": "2026-12-24T18:42:16+00:00",
@@ -113,18 +125,6 @@
      "titolo": "Can ancient knowledge drive the next sustainability breakthrough?",
      "link": "https://geographical.co.uk/opinion/can-ancient-knowledge-drive-the-next-sustainability-breakthrough",
      "data": "2026-12-24T09:00:00+00:00",
-     "primo_visto": "2026-12-24T23:00:06.339143+00:00"
-    },
-    {
-     "titolo": "Can we reclaim Christmas from the excesses of consumerism?",
-     "link": "https://geographical.co.uk/opinion/can-we-reclaim-christmas-from-the-excesses-of-consumerism",
-     "data": "2026-12-23T09:00:00+00:00",
-     "primo_visto": "2026-12-24T23:00:06.339143+00:00"
-    },
-    {
-     "titolo": "What 2026 revealed about the geography of power",
-     "link": "https://geographical.co.uk/opinion/what-2026-revealed-about-the-geography-of-power",
-     "data": "2026-12-23T09:00:00+00:00",
      "primo_visto": "2026-12-24T23:00:06.339143+00:00"
     }
    ]
@@ -206,6 +206,12 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+     "data": "2026-12-25T05:05:00+00:00",
+     "primo_visto": "2026-12-25T11:07:57.389825+00:00"
+    },
+    {
      "titolo": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
      "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
      "data": "2026-12-24T10:00:00+00:00",
@@ -227,12 +233,6 @@
      "titolo": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
      "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
      "data": "2026-12-23T17:00:09+00:00",
-     "primo_visto": "2026-12-24T03:43:39.684045+00:00"
-    },
-    {
-     "titolo": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-     "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-     "data": "2026-12-23T16:02:41+00:00",
      "primo_visto": "2026-12-24T03:43:39.684045+00:00"
     }
    ]

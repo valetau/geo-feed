@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T16:40:27.584187+00:00",
+ "aggiornato": "2026-12-26T20:29:16.523608+00:00",
  "fonti": [
   {
    "tema": "Geografia italiana",
@@ -203,8 +203,39 @@
    "tema": "Clima, ambiente e geografia fisica",
    "nome": "NASA",
    "pagina": "https://www.nasa.gov/news",
-   "stato": "nofeed",
-   "articoli": []
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+     "data": "2026-12-26T05:05:00+00:00",
+     "primo_visto": "2026-12-26T20:29:16.590339+00:00"
+    },
+    {
+     "titolo": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+     "data": "2026-12-25T05:05:00+00:00",
+     "primo_visto": "2026-12-26T20:29:16.590339+00:00"
+    },
+    {
+     "titolo": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+     "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+     "data": "2026-12-24T10:00:00+00:00",
+     "primo_visto": "2026-12-26T20:29:16.590339+00:00"
+    },
+    {
+     "titolo": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+     "data": "2026-12-24T05:05:00+00:00",
+     "primo_visto": "2026-12-26T20:29:16.590339+00:00"
+    },
+    {
+     "titolo": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+     "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+     "data": "2026-12-23T22:42:08+00:00",
+     "primo_visto": "2026-12-26T20:29:16.590339+00:00"
+    }
+   ]
   },
   {
    "tema": "Clima, ambiente e geografia fisica",

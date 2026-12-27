@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T00:06:00.661851+00:00",
+ "aggiornato": "2026-12-27T06:36:45.735188+00:00",
  "fonti": [
   {
    "tema": "Geografia italiana",
@@ -206,6 +206,12 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+     "data": "2026-12-27T05:05:00+00:00",
+     "primo_visto": "2026-12-27T06:36:45.795257+00:00"
+    },
+    {
      "titolo": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
      "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
      "data": "2026-12-26T05:05:00+00:00",
@@ -227,12 +233,6 @@
      "titolo": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
      "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
      "data": "2026-12-24T05:05:00+00:00",
-     "primo_visto": "2026-12-26T20:29:16.590339+00:00"
-    },
-    {
-     "titolo": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-     "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-     "data": "2026-12-23T22:42:08+00:00",
      "primo_visto": "2026-12-26T20:29:16.590339+00:00"
     }
    ]

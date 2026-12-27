@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T06:36:45.735188+00:00",
+ "aggiornato": "2026-12-27T14:00:45.011288+00:00",
  "fonti": [
   {
    "tema": "Geografia italiana",
@@ -98,6 +98,12 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "The Big Country Shapes Quiz",
+     "link": "https://geographical.co.uk/quizzes/the-big-country-shapes-quiz",
+     "data": "2026-12-27T08:00:00+00:00",
+     "primo_visto": "2026-12-27T14:00:45.061291+00:00"
+    },
+    {
      "titolo": "The Big Physical Geography Quiz",
      "link": "https://geographical.co.uk/quizzes/the-big-physical-geography-quiz",
      "data": "2026-12-26T08:00:00+00:00",
@@ -120,12 +126,6 @@
      "link": "https://geographical.co.uk/news/the-big-human-geography-quiz",
      "data": "2026-12-24T18:42:16+00:00",
      "primo_visto": "2026-12-24T10:57:16.027277+00:00"
-    },
-    {
-     "titolo": "The astronomical events coming up this Christmas",
-     "link": "https://geographical.co.uk/news/the-astronomical-events-coming-up-this-christmas",
-     "data": "2026-12-24T18:18:21+00:00",
-     "primo_visto": "2026-12-24T23:00:06.339143+00:00"
     }
    ]
   },

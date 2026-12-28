@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28T03:21:09.077455+00:00",
+ "aggiornato": "2026-12-28T12:30:39.801077+00:00",
  "fonti": [
   {
    "tema": "Geografia italiana",
@@ -7,6 +7,12 @@
    "pagina": "https://societageografica.net/feed/",
    "stato": "ok",
    "articoli": [
+    {
+     "titolo": "Iniziativa “Geografie in Prospettiva 2027” – Bando e scheda di partecipazione",
+     "link": "https://societageografica.net/wp/2026/12/28/iniziativa-geografie-in-prospettiva-2027-bando-e-scheda-di-partecipazione/",
+     "data": "2026-12-28T10:08:37+00:00",
+     "primo_visto": "2026-12-28T12:30:39.849935+00:00"
+    },
     {
      "titolo": "Chiusura della sede per le festività natalizie 2026",
      "link": "https://societageografica.net/wp/2026/12/23/chiusura-della-sede-per-le-festivita-natalizie-2026/",
@@ -29,12 +35,6 @@
      "titolo": "Modulo di iscrizione categoria «scuola secondaria di primo grado» – 2026-2027",
      "link": "https://societageografica.net/wp/2026/12/22/modulo-di-iscrizione-categoria-scuola-secondaria-di-primo-grado-2024-2025/",
      "data": "2026-12-22T08:43:29+00:00",
-     "primo_visto": "2026-12-24T23:00:06.339143+00:00"
-    },
-    {
-     "titolo": "Modulo di iscrizione categoria «scuola secondaria di secondo grado» – 2026-2027",
-     "link": "https://societageografica.net/wp/2026/12/22/modulo-di-iscrizione-categoria-scuola-secondaria-di-secondo-grado-2023-2024/",
-     "data": "2026-12-22T08:42:48+00:00",
      "primo_visto": "2026-12-24T23:00:06.339143+00:00"
     }
    ]
@@ -206,6 +206,18 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+     "data": "2026-12-28T05:05:00+00:00",
+     "primo_visto": "2026-12-28T12:30:39.849935+00:00"
+    },
+    {
+     "titolo": "Counting Down to 2027: Four",
+     "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+     "data": "2026-12-28T05:01:00+00:00",
+     "primo_visto": "2026-12-28T12:30:39.849935+00:00"
+    },
+    {
      "titolo": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
      "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
      "data": "2026-12-27T05:05:00+00:00",
@@ -221,18 +233,6 @@
      "titolo": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
      "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
      "data": "2026-12-25T05:05:00+00:00",
-     "primo_visto": "2026-12-26T20:29:16.590339+00:00"
-    },
-    {
-     "titolo": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-     "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-     "data": "2026-12-24T10:00:00+00:00",
-     "primo_visto": "2026-12-26T20:29:16.590339+00:00"
-    },
-    {
-     "titolo": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
-     "data": "2026-12-24T05:05:00+00:00",
      "primo_visto": "2026-12-26T20:29:16.590339+00:00"
     }
    ]
@@ -252,7 +252,7 @@
     {
      "titolo": "Pubblicato il Quaderno \"L'indice sintetico Smart_mob\"",
      "link": "https://www.isprambiente.gov.it/it/news/pubblicato-il-quaderno-lindice-sintetico-smart_mob",
-     "data": "2026-12-24T08:17:29+00:00",
+     "data": "2026-12-24T08:17:00+00:00",
      "primo_visto": "2026-12-24T10:57:16.027277+00:00"
     },
     {

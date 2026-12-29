@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T13:59:29.528323+00:00",
+ "aggiornato": "2026-12-29T21:35:36.920367+00:00",
  "fonti": [
   {
    "tema": "Geografia italiana",
@@ -206,6 +206,18 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "NASA Awards Program Analysis, Support Services Contract",
+     "link": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+     "data": "2026-12-29T21:05:59+00:00",
+     "primo_visto": "2026-12-29T21:35:36.979403+00:00"
+    },
+    {
+     "titolo": "Dramatic, Colorful Scene in Orion A",
+     "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+     "data": "2026-12-29T15:23:02+00:00",
+     "primo_visto": "2026-12-29T21:35:36.979403+00:00"
+    },
+    {
      "titolo": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
      "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
      "data": "2026-12-29T05:05:00+00:00",
@@ -221,18 +233,6 @@
      "titolo": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
      "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
      "data": "2026-12-28T20:58:44+00:00",
-     "primo_visto": "2026-12-29T04:59:04.210967+00:00"
-    },
-    {
-     "titolo": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-     "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
-     "data": "2026-12-28T15:25:51+00:00",
-     "primo_visto": "2026-12-29T04:59:04.210967+00:00"
-    },
-    {
-     "titolo": "Webb Telescope Brings Hidden Stars to Light",
-     "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-     "data": "2026-12-28T15:13:01+00:00",
      "primo_visto": "2026-12-29T04:59:04.210967+00:00"
     }
    ]

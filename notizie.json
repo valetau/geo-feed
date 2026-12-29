@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T04:59:04.163939+00:00",
+ "aggiornato": "2026-12-29T13:59:29.528323+00:00",
  "fonti": [
   {
    "tema": "Geografia italiana",
@@ -12,12 +12,6 @@
      "link": "https://societageografica.net/wp/2026/12/28/iniziativa-geografie-in-prospettiva-2027-bando-e-scheda-di-partecipazione/",
      "data": "2026-12-28T10:08:37+00:00",
      "primo_visto": "2026-12-28T12:30:39.849935+00:00"
-    },
-    {
-     "titolo": "Chiusura della sede per le festività natalizie 2026",
-     "link": "https://societageografica.net/wp/2026/12/23/chiusura-della-sede-per-le-festivita-natalizie-2026/",
-     "data": "2026-12-23T08:27:17+00:00",
-     "primo_visto": "2026-12-24T23:00:06.339143+00:00"
     },
     {
      "titolo": "Premi “Società Geografica Italiana” a giovani studiosi e studenti in discipline geografiche 2026-2027",
@@ -36,6 +30,12 @@
      "link": "https://societageografica.net/wp/2026/12/22/modulo-di-iscrizione-categoria-scuola-secondaria-di-primo-grado-2024-2025/",
      "data": "2026-12-22T08:43:29+00:00",
      "primo_visto": "2026-12-24T23:00:06.339143+00:00"
+    },
+    {
+     "titolo": "Modulo di iscrizione categoria «scuola secondaria di secondo grado» – 2026-2027",
+     "link": "https://societageografica.net/wp/2026/12/22/modulo-di-iscrizione-categoria-scuola-secondaria-di-secondo-grado-2023-2024/",
+     "data": "2026-12-22T08:42:48+00:00",
+     "primo_visto": "2026-12-29T13:59:29.579548+00:00"
     }
    ]
   },
@@ -98,6 +98,18 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "Research round-up: migrating wildebeest, ancient volcanoes and wildflower grasslands",
+     "link": "https://geographical.co.uk/news/research-round-up-migrating-wildebeest-ancient-volcanoes-and-wildflower-grasslands",
+     "data": "2026-12-29T09:00:00+00:00",
+     "primo_visto": "2026-12-29T13:59:29.579548+00:00"
+    },
+    {
+     "titolo": "The devastating human cost of Uganda’s dying Lake Victoria",
+     "link": "https://geographical.co.uk/features/the-devastating-human-cost-of-ugandas-dying-lake-victoria",
+     "data": "2026-12-28T09:00:00+00:00",
+     "primo_visto": "2026-12-29T13:59:29.579548+00:00"
+    },
+    {
      "titolo": "The Big Country Shapes Quiz",
      "link": "https://geographical.co.uk/quizzes/the-big-country-shapes-quiz",
      "data": "2026-12-27T08:00:00+00:00",
@@ -114,18 +126,6 @@
      "link": "https://geographical.co.uk/news/what-is-christmas-like-in-antarctica",
      "data": "2026-12-25T09:00:00+00:00",
      "primo_visto": "2026-12-25T11:07:57.389825+00:00"
-    },
-    {
-     "titolo": "The Big Capital Cities Quiz",
-     "link": "https://geographical.co.uk/quizzes/the-big-capital-cities-quiz",
-     "data": "2026-12-25T08:00:00+00:00",
-     "primo_visto": "2026-12-25T11:07:57.389825+00:00"
-    },
-    {
-     "titolo": "The Big Human Geography Quiz",
-     "link": "https://geographical.co.uk/news/the-big-human-geography-quiz",
-     "data": "2026-12-24T18:42:16+00:00",
-     "primo_visto": "2026-12-24T10:57:16.027277+00:00"
     }
    ]
   },
@@ -206,6 +206,18 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+     "data": "2026-12-29T05:05:00+00:00",
+     "primo_visto": "2026-12-29T13:59:29.579548+00:00"
+    },
+    {
+     "titolo": "Counting Down to 2027: Three",
+     "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+     "data": "2026-12-29T05:00:00+00:00",
+     "primo_visto": "2026-12-29T13:59:29.579548+00:00"
+    },
+    {
      "titolo": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
      "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
      "data": "2026-12-28T20:58:44+00:00",
@@ -221,18 +233,6 @@
      "titolo": "Webb Telescope Brings Hidden Stars to Light",
      "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
      "data": "2026-12-28T15:13:01+00:00",
-     "primo_visto": "2026-12-29T04:59:04.210967+00:00"
-    },
-    {
-     "titolo": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
-     "data": "2026-12-28T05:05:00+00:00",
-     "primo_visto": "2026-12-29T04:59:04.210967+00:00"
-    },
-    {
-     "titolo": "Counting Down to 2027: Four",
-     "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
-     "data": "2026-12-28T05:01:00+00:00",
      "primo_visto": "2026-12-29T04:59:04.210967+00:00"
     }
    ]

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28T23:00:27.977875+00:00",
+ "aggiornato": "2026-12-29T04:59:04.163939+00:00",
  "fonti": [
   {
    "tema": "Geografia italiana",
@@ -203,8 +203,39 @@
    "tema": "Clima, ambiente e geografia fisica",
    "nome": "NASA",
    "pagina": "https://www.nasa.gov/news",
-   "stato": "nofeed",
-   "articoli": []
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+     "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+     "data": "2026-12-28T20:58:44+00:00",
+     "primo_visto": "2026-12-29T04:59:04.210967+00:00"
+    },
+    {
+     "titolo": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+     "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+     "data": "2026-12-28T15:25:51+00:00",
+     "primo_visto": "2026-12-29T04:59:04.210967+00:00"
+    },
+    {
+     "titolo": "Webb Telescope Brings Hidden Stars to Light",
+     "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+     "data": "2026-12-28T15:13:01+00:00",
+     "primo_visto": "2026-12-29T04:59:04.210967+00:00"
+    },
+    {
+     "titolo": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+     "data": "2026-12-28T05:05:00+00:00",
+     "primo_visto": "2026-12-29T04:59:04.210967+00:00"
+    },
+    {
+     "titolo": "Counting Down to 2027: Four",
+     "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+     "data": "2026-12-28T05:01:00+00:00",
+     "primo_visto": "2026-12-29T04:59:04.210967+00:00"
+    }
+   ]
   },
   {
    "tema": "Clima, ambiente e geografia fisica",

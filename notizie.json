@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-30T09:54:50.116037+00:00",
+ "aggiornato": "2026-12-30T23:03:59.909891+00:00",
  "fonti": [
   {
    "tema": "Geografia italiana",
@@ -7,6 +7,12 @@
    "pagina": "https://societageografica.net/feed/",
    "stato": "ok",
    "articoli": [
+    {
+     "titolo": "Chiusura della sede per le festività natalizie 2026",
+     "link": "https://societageografica.net/wp/2026/12/30/chiusura-della-sede-per-le-festivita-natalizie-2026/",
+     "data": "2026-12-30T11:00:00+00:00",
+     "primo_visto": "2026-12-30T23:04:00.123412+00:00"
+    },
     {
      "titolo": "Presentazione del volume “La valle dei due fiumi” di M. Scataglini – Mercoledì 13 gennaio 2027",
      "link": "https://societageografica.net/wp/2026/12/30/presentazione-del-volume-la-valle-dei-due-fiumi-di-m-scataglini-mercoledi-13-gennaio-2027/",
@@ -29,12 +35,6 @@
      "titolo": "Modulo di iscrizione categoria «scuola primaria» – 2024-2025",
      "link": "https://societageografica.net/wp/2026/12/22/modulo-di-iscrizione-categoria-scuola-primaria-2024-2025/",
      "data": "2026-12-22T08:44:05+00:00",
-     "primo_visto": "2026-12-24T23:00:06.339143+00:00"
-    },
-    {
-     "titolo": "Modulo di iscrizione categoria «scuola secondaria di primo grado» – 2026-2027",
-     "link": "https://societageografica.net/wp/2026/12/22/modulo-di-iscrizione-categoria-scuola-secondaria-di-primo-grado-2024-2025/",
-     "data": "2026-12-22T08:43:29+00:00",
      "primo_visto": "2026-12-24T23:00:06.339143+00:00"
     }
    ]
@@ -98,34 +98,34 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "Behind the Story: Jo Kearney’s look inside a secret girls’ school in Afghanistan",
+     "link": "https://geographical.co.uk/news/behind-the-story-jo-kearneys-look-inside-a-secret-girls-school-in-afghanistan",
+     "data": "2026-12-30T17:42:43+00:00",
+     "primo_visto": "2026-12-30T23:04:00.123412+00:00"
+    },
+    {
+     "titolo": "More than 400,000 people displaced in Yemen",
+     "link": "https://geographical.co.uk/news/more-than-400000-people-displaced-in-yemen",
+     "data": "2026-12-30T09:00:00+00:00",
+     "primo_visto": "2026-12-30T23:04:00.123412+00:00"
+    },
+    {
+     "titolo": "EU’s new anti-deforestation law comes into effect",
+     "link": "https://geographical.co.uk/news/eus-new-anti-deforestation-law-comes-into-effect",
+     "data": "2026-12-30T09:00:00+00:00",
+     "primo_visto": "2026-12-30T23:04:00.123412+00:00"
+    },
+    {
      "titolo": "QUIZ: Country Shapes – Asia",
      "link": "https://geographical.co.uk/quizzes/quiz-country-shapes-asia-7",
      "data": "2026-12-30T08:00:00+00:00",
      "primo_visto": "2026-12-30T09:54:50.177213+00:00"
     },
     {
-     "titolo": "Research round-up: migrating wildebeest, ancient volcanoes and wildflower grasslands",
-     "link": "https://geographical.co.uk/news/research-round-up-migrating-wildebeest-ancient-volcanoes-and-wildflower-grasslands",
-     "data": "2026-12-29T09:00:00+00:00",
-     "primo_visto": "2026-12-29T13:59:29.579548+00:00"
-    },
-    {
-     "titolo": "The devastating human cost of Uganda’s dying Lake Victoria",
-     "link": "https://geographical.co.uk/features/the-devastating-human-cost-of-ugandas-dying-lake-victoria",
-     "data": "2026-12-28T09:00:00+00:00",
-     "primo_visto": "2026-12-29T13:59:29.579548+00:00"
-    },
-    {
-     "titolo": "The Big Country Shapes Quiz",
-     "link": "https://geographical.co.uk/quizzes/the-big-country-shapes-quiz",
-     "data": "2026-12-27T08:00:00+00:00",
-     "primo_visto": "2026-12-27T14:00:45.061291+00:00"
-    },
-    {
-     "titolo": "The Big Physical Geography Quiz",
-     "link": "https://geographical.co.uk/quizzes/the-big-physical-geography-quiz",
-     "data": "2026-12-26T08:00:00+00:00",
-     "primo_visto": "2026-12-26T10:39:02.416198+00:00"
+     "titolo": "Inside the secret school for girls in Afghanistan",
+     "link": "https://geographical.co.uk/news/inside-the-secret-school-for-girls-in-afghanistan",
+     "data": "2026-12-30T07:00:00+00:00",
+     "primo_visto": "2026-12-30T23:04:00.123412+00:00"
     }
    ]
   },
@@ -206,34 +206,34 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "2026 NASA Engineering & Safety Center Honor Awards",
+     "link": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+     "data": "2026-12-30T20:20:27+00:00",
+     "primo_visto": "2026-12-30T23:04:00.123412+00:00"
+    },
+    {
+     "titolo": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+     "link": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+     "data": "2026-12-30T19:21:39+00:00",
+     "primo_visto": "2026-12-30T23:04:00.123412+00:00"
+    },
+    {
+     "titolo": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+     "link": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+     "data": "2026-12-30T19:07:59+00:00",
+     "primo_visto": "2026-12-30T23:04:00.123412+00:00"
+    },
+    {
+     "titolo": "Snowy Chicago",
+     "link": "https://www.nasa.gov/image-article/snowy-chicago/",
+     "data": "2026-12-30T16:33:12+00:00",
+     "primo_visto": "2026-12-30T23:04:00.123412+00:00"
+    },
+    {
      "titolo": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
      "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
      "data": "2026-12-30T05:05:00+00:00",
      "primo_visto": "2026-12-30T09:54:50.177213+00:00"
-    },
-    {
-     "titolo": "Counting Down to 2027: Two",
-     "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
-     "data": "2026-12-30T05:00:00+00:00",
-     "primo_visto": "2026-12-30T09:54:50.177213+00:00"
-    },
-    {
-     "titolo": "NASA Awards Program Analysis, Support Services Contract",
-     "link": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
-     "data": "2026-12-29T21:05:59+00:00",
-     "primo_visto": "2026-12-29T21:35:36.979403+00:00"
-    },
-    {
-     "titolo": "Dramatic, Colorful Scene in Orion A",
-     "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
-     "data": "2026-12-29T15:23:02+00:00",
-     "primo_visto": "2026-12-29T21:35:36.979403+00:00"
-    },
-    {
-     "titolo": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
-     "data": "2026-12-29T05:05:00+00:00",
-     "primo_visto": "2026-12-29T13:59:29.579548+00:00"
     }
    ]
   },

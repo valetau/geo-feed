@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-30T02:16:11.403112+00:00",
+ "aggiornato": "2026-12-30T09:54:50.116037+00:00",
  "fonti": [
   {
    "tema": "Geografia italiana",
@@ -7,6 +7,12 @@
    "pagina": "https://societageografica.net/feed/",
    "stato": "ok",
    "articoli": [
+    {
+     "titolo": "Presentazione del volume “La valle dei due fiumi” di M. Scataglini – Mercoledì 13 gennaio 2027",
+     "link": "https://societageografica.net/wp/2026/12/30/presentazione-del-volume-la-valle-dei-due-fiumi-di-m-scataglini-mercoledi-13-gennaio-2027/",
+     "data": "2026-12-30T07:58:53+00:00",
+     "primo_visto": "2026-12-30T09:54:50.177213+00:00"
+    },
     {
      "titolo": "Iniziativa “Geografie in Prospettiva 2027” – Bando e scheda di partecipazione",
      "link": "https://societageografica.net/wp/2026/12/28/iniziativa-geografie-in-prospettiva-2027-bando-e-scheda-di-partecipazione/",
@@ -30,12 +36,6 @@
      "link": "https://societageografica.net/wp/2026/12/22/modulo-di-iscrizione-categoria-scuola-secondaria-di-primo-grado-2024-2025/",
      "data": "2026-12-22T08:43:29+00:00",
      "primo_visto": "2026-12-24T23:00:06.339143+00:00"
-    },
-    {
-     "titolo": "Modulo di iscrizione categoria «scuola secondaria di secondo grado» – 2026-2027",
-     "link": "https://societageografica.net/wp/2026/12/22/modulo-di-iscrizione-categoria-scuola-secondaria-di-secondo-grado-2023-2024/",
-     "data": "2026-12-22T08:42:48+00:00",
-     "primo_visto": "2026-12-29T13:59:29.579548+00:00"
     }
    ]
   },
@@ -98,6 +98,12 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "QUIZ: Country Shapes – Asia",
+     "link": "https://geographical.co.uk/quizzes/quiz-country-shapes-asia-7",
+     "data": "2026-12-30T08:00:00+00:00",
+     "primo_visto": "2026-12-30T09:54:50.177213+00:00"
+    },
+    {
      "titolo": "Research round-up: migrating wildebeest, ancient volcanoes and wildflower grasslands",
      "link": "https://geographical.co.uk/news/research-round-up-migrating-wildebeest-ancient-volcanoes-and-wildflower-grasslands",
      "data": "2026-12-29T09:00:00+00:00",
@@ -120,12 +126,6 @@
      "link": "https://geographical.co.uk/quizzes/the-big-physical-geography-quiz",
      "data": "2026-12-26T08:00:00+00:00",
      "primo_visto": "2026-12-26T10:39:02.416198+00:00"
-    },
-    {
-     "titolo": "What is Christmas like in Antarctica?",
-     "link": "https://geographical.co.uk/news/what-is-christmas-like-in-antarctica",
-     "data": "2026-12-25T09:00:00+00:00",
-     "primo_visto": "2026-12-25T11:07:57.389825+00:00"
     }
    ]
   },
@@ -206,6 +206,18 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+     "data": "2026-12-30T05:05:00+00:00",
+     "primo_visto": "2026-12-30T09:54:50.177213+00:00"
+    },
+    {
+     "titolo": "Counting Down to 2027: Two",
+     "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+     "data": "2026-12-30T05:00:00+00:00",
+     "primo_visto": "2026-12-30T09:54:50.177213+00:00"
+    },
+    {
      "titolo": "NASA Awards Program Analysis, Support Services Contract",
      "link": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
      "data": "2026-12-29T21:05:59+00:00",
@@ -222,18 +234,6 @@
      "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
      "data": "2026-12-29T05:05:00+00:00",
      "primo_visto": "2026-12-29T13:59:29.579548+00:00"
-    },
-    {
-     "titolo": "Counting Down to 2027: Three",
-     "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
-     "data": "2026-12-29T05:00:00+00:00",
-     "primo_visto": "2026-12-29T13:59:29.579548+00:00"
-    },
-    {
-     "titolo": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-     "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-     "data": "2026-12-28T20:58:44+00:00",
-     "primo_visto": "2026-12-29T04:59:04.210967+00:00"
     }
    ]
   },

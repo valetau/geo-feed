@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T07:25:15.862368+00:00",
+ "aggiornato": "2026-12-31T15:47:12.066322+00:00",
  "fonti": [
   {
    "tema": "Geografia italiana",
@@ -98,6 +98,12 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "Review: Empire at the Edge of the World by Giles Milton",
+     "link": "https://geographical.co.uk/culture/review-empire-at-the-edge-of-the-world-by-giles-milton",
+     "data": "2026-12-31T09:00:00+00:00",
+     "primo_visto": "2026-12-31T15:47:12.131759+00:00"
+    },
+    {
      "titolo": "Behind the Story: Jo Kearney’s look inside a secret girls’ school in Afghanistan",
      "link": "https://geographical.co.uk/news/behind-the-story-jo-kearneys-look-inside-a-secret-girls-school-in-afghanistan",
      "data": "2026-12-30T17:42:43+00:00",
@@ -120,12 +126,6 @@
      "link": "https://geographical.co.uk/quizzes/quiz-country-shapes-asia-7",
      "data": "2026-12-30T08:00:00+00:00",
      "primo_visto": "2026-12-30T09:54:50.177213+00:00"
-    },
-    {
-     "titolo": "Inside the secret school for girls in Afghanistan",
-     "link": "https://geographical.co.uk/news/inside-the-secret-school-for-girls-in-afghanistan",
-     "data": "2026-12-30T07:00:00+00:00",
-     "primo_visto": "2026-12-30T23:04:00.123412+00:00"
     }
    ]
   },
@@ -206,6 +206,12 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "Artemis III SLS Short Stack Rolls Out",
+     "link": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+     "data": "2026-12-31T15:38:20+00:00",
+     "primo_visto": "2026-12-31T15:47:12.131759+00:00"
+    },
+    {
      "titolo": "APOD: 2026 December 31 – A Year of Launches",
      "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
      "data": "2026-12-31T05:05:00+00:00",
@@ -228,12 +234,6 @@
      "link": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
      "data": "2026-12-30T19:21:39+00:00",
      "primo_visto": "2026-12-30T23:04:00.123412+00:00"
-    },
-    {
-     "titolo": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
-     "link": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
-     "data": "2026-12-30T19:07:59+00:00",
-     "primo_visto": "2026-12-30T23:04:00.123412+00:00"
     }
    ]
   },
@@ -243,6 +243,18 @@
    "pagina": "https://www.isprambiente.gov.it/it/news",
    "stato": "ok",
    "articoli": [
+    {
+     "titolo": "Pubblicato il Rapporto \"Criticità Ambientali. 2022-2025\"",
+     "link": "https://www.isprambiente.gov.it/it/news/pubblicato-il-rapporto-criticita-ambientali-2022-2025",
+     "data": "2026-12-31T09:10:19+00:00",
+     "primo_visto": "2026-12-31T15:47:12.131759+00:00"
+    },
+    {
+     "titolo": "ISPRA, un anno in numeri al servizio dell’ambiente",
+     "link": "https://www.isprambiente.gov.it/it/news/ispra-un-anno-in-numeri-al-servizio-dell2019ambiente",
+     "data": "2026-12-31T07:49:00+00:00",
+     "primo_visto": "2026-12-31T15:47:12.131759+00:00"
+    },
     {
      "titolo": "Natale, pescato in Calabria un pesce tropicale mai segnalato prima nel Mediterraneo",
      "link": "https://www.isprambiente.gov.it/it/news/natale-pescato-in-calabria-un-pesce-tropicale-mai-segnalato-prima-nel-mediterraneo",
@@ -260,18 +272,6 @@
      "link": "https://www.isprambiente.gov.it/it/news/buone-feste-da-ispra",
      "data": "2026-12-23T14:54:00+00:00",
      "primo_visto": "2026-12-23T18:14:32.848820+00:00"
-    },
-    {
-     "titolo": "Rapporti Direttive Natura e Regolamento esotiche invasive (2019 - 2024)",
-     "link": "https://www.isprambiente.gov.it/it/news/rapporti-direttive-natura-e-regolamento-esotiche-invasive-2019-2024",
-     "data": "2026-12-23T10:35:00+00:00",
-     "primo_visto": "2026-12-23T18:14:32.848820+00:00"
-    },
-    {
-     "titolo": "Pubblicato il Rapporto sul monitoraggio della microalga potenzialmente tossica Ostreopsis cf. ovata",
-     "link": "https://www.isprambiente.gov.it/it/news/pubblicato-il-rapporto-sul-monitoraggio-della-microalga-potenzialmente-tossica-ostreopsis-cf-ovata",
-     "data": "2026-12-22T13:05:00+00:00",
-     "primo_visto": "2026-12-22T17:15:57.650448+00:00"
     }
    ]
   },

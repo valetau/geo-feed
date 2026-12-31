@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T00:04:20.236262+00:00",
+ "aggiornato": "2026-12-31T07:25:15.862368+00:00",
  "fonti": [
   {
    "tema": "Geografia italiana",
@@ -206,6 +206,18 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "APOD: 2026 December 31 – A Year of Launches",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+     "data": "2026-12-31T05:05:00+00:00",
+     "primo_visto": "2026-12-31T07:25:15.907861+00:00"
+    },
+    {
+     "titolo": "Counting Down to 2027: One",
+     "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+     "data": "2026-12-31T05:00:00+00:00",
+     "primo_visto": "2026-12-31T07:25:15.907861+00:00"
+    },
+    {
      "titolo": "2026 NASA Engineering & Safety Center Honor Awards",
      "link": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
      "data": "2026-12-30T20:20:27+00:00",
@@ -222,18 +234,6 @@
      "link": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
      "data": "2026-12-30T19:07:59+00:00",
      "primo_visto": "2026-12-30T23:04:00.123412+00:00"
-    },
-    {
-     "titolo": "Snowy Chicago",
-     "link": "https://www.nasa.gov/image-article/snowy-chicago/",
-     "data": "2026-12-30T16:33:12+00:00",
-     "primo_visto": "2026-12-30T23:04:00.123412+00:00"
-    },
-    {
-     "titolo": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
-     "data": "2026-12-30T05:05:00+00:00",
-     "primo_visto": "2026-12-30T09:54:50.177213+00:00"
     }
    ]
   },

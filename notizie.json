@@ -1,12 +1,43 @@
 {
- "aggiornato": "2027-01-01T02:10:45.300174+00:00",
+ "aggiornato": "2027-01-01T10:16:13.771332+00:00",
  "fonti": [
   {
    "tema": "Geografia italiana",
    "nome": "SGI - Società Geografica Italiana",
    "pagina": "https://societageografica.net/feed/",
-   "stato": "nofeed",
-   "articoli": []
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "Chiusura della sede per le festività natalizie 2026",
+     "link": "https://societageografica.net/wp/2026/12/30/chiusura-della-sede-per-le-festivita-natalizie-2026/",
+     "data": "2026-12-30T11:00:00+00:00",
+     "primo_visto": "2027-01-01T10:16:13.829712+00:00"
+    },
+    {
+     "titolo": "Presentazione del volume “La valle dei due fiumi” di M. Scataglini – Mercoledì 13 gennaio 2027",
+     "link": "https://societageografica.net/wp/2026/12/30/presentazione-del-volume-la-valle-dei-due-fiumi-di-m-scataglini-mercoledi-13-gennaio-2027/",
+     "data": "2026-12-30T07:58:53+00:00",
+     "primo_visto": "2027-01-01T10:16:13.829712+00:00"
+    },
+    {
+     "titolo": "Iniziativa “Geografie in Prospettiva 2027” – Bando e scheda di partecipazione",
+     "link": "https://societageografica.net/wp/2026/12/28/iniziativa-geografie-in-prospettiva-2027-bando-e-scheda-di-partecipazione/",
+     "data": "2026-12-28T10:08:37+00:00",
+     "primo_visto": "2027-01-01T10:16:13.829712+00:00"
+    },
+    {
+     "titolo": "Premi “Società Geografica Italiana” a giovani studiosi e studenti in discipline geografiche 2026-2027",
+     "link": "https://societageografica.net/wp/2026/12/22/premio-societa-geografica-italiana-a-giovani-studiosi-e-studenti-in-discipline-geografiche-2026-2027/",
+     "data": "2026-12-22T08:52:16+00:00",
+     "primo_visto": "2027-01-01T10:16:13.829712+00:00"
+    },
+    {
+     "titolo": "Modulo di iscrizione categoria «scuola primaria» – 2024-2025",
+     "link": "https://societageografica.net/wp/2026/12/22/modulo-di-iscrizione-categoria-scuola-primaria-2024-2025/",
+     "data": "2026-12-22T08:44:05+00:00",
+     "primo_visto": "2027-01-01T10:16:13.829712+00:00"
+    }
+   ]
   },
   {
    "tema": "Geografia italiana",
@@ -67,6 +98,18 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "The neighbouring islands where New Year arrives almost a day apart",
+     "link": "https://geographical.co.uk/news/the-neighbouring-islands-where-new-year-arrives-almost-a-day-apart",
+     "data": "2027-01-01T09:00:00+00:00",
+     "primo_visto": "2027-01-01T10:16:13.829712+00:00"
+    },
+    {
+     "titolo": "QUIZ: Population",
+     "link": "https://geographical.co.uk/quizzes/quiz-population-2",
+     "data": "2027-01-01T08:00:00+00:00",
+     "primo_visto": "2027-01-01T10:16:13.829712+00:00"
+    },
+    {
      "titolo": "Review: Empire at the Edge of the World by Giles Milton",
      "link": "https://geographical.co.uk/culture/review-empire-at-the-edge-of-the-world-by-giles-milton",
      "data": "2026-12-31T09:00:00+00:00",
@@ -83,18 +126,6 @@
      "link": "https://geographical.co.uk/news/more-than-400000-people-displaced-in-yemen",
      "data": "2026-12-30T09:00:00+00:00",
      "primo_visto": "2026-12-30T23:04:00.123412+00:00"
-    },
-    {
-     "titolo": "EU’s new anti-deforestation law comes into effect",
-     "link": "https://geographical.co.uk/news/eus-new-anti-deforestation-law-comes-into-effect",
-     "data": "2026-12-30T09:00:00+00:00",
-     "primo_visto": "2026-12-30T23:04:00.123412+00:00"
-    },
-    {
-     "titolo": "QUIZ: Country Shapes – Asia",
-     "link": "https://geographical.co.uk/quizzes/quiz-country-shapes-asia-7",
-     "data": "2026-12-30T08:00:00+00:00",
-     "primo_visto": "2026-12-30T09:54:50.177213+00:00"
     }
    ]
   },
@@ -175,6 +206,24 @@
    "stato": "ok",
    "articoli": [
     {
+     "titolo": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+     "link": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+     "data": "2027-01-01T05:05:00+00:00",
+     "primo_visto": "2027-01-01T10:16:13.829712+00:00"
+    },
+    {
+     "titolo": "2027 and Still Counting",
+     "link": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+     "data": "2027-01-01T05:00:00+00:00",
+     "primo_visto": "2027-01-01T10:16:13.829712+00:00"
+    },
+    {
+     "titolo": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+     "link": "https://www.nasa.gov/news-release/nasa/",
+     "data": "2027-01-01T03:02:03+00:00",
+     "primo_visto": "2027-01-01T10:16:13.829712+00:00"
+    },
+    {
      "titolo": "What’s Up: January 2027 Skywatching Tips from NASA",
      "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
      "data": "2026-12-31T17:00:05+00:00",
@@ -184,24 +233,6 @@
      "titolo": "Artemis III SLS Short Stack Rolls Out",
      "link": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
      "data": "2026-12-31T15:38:20+00:00",
-     "primo_visto": "2027-01-01T02:10:45.348971+00:00"
-    },
-    {
-     "titolo": "APOD: 2026 December 31 – A Year of Launches",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
-     "data": "2026-12-31T05:05:00+00:00",
-     "primo_visto": "2027-01-01T02:10:45.348971+00:00"
-    },
-    {
-     "titolo": "Counting Down to 2027: One",
-     "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
-     "data": "2026-12-31T05:00:00+00:00",
-     "primo_visto": "2027-01-01T02:10:45.348971+00:00"
-    },
-    {
-     "titolo": "2026 NASA Engineering & Safety Center Honor Awards",
-     "link": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
-     "data": "2026-12-30T20:20:27+00:00",
      "primo_visto": "2027-01-01T02:10:45.348971+00:00"
     }
    ]

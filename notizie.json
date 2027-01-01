@@ -1,43 +1,12 @@
 {
- "aggiornato": "2026-12-31T21:35:23.308679+00:00",
+ "aggiornato": "2027-01-01T02:10:45.300174+00:00",
  "fonti": [
   {
    "tema": "Geografia italiana",
    "nome": "SGI - Società Geografica Italiana",
    "pagina": "https://societageografica.net/feed/",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Chiusura della sede per le festività natalizie 2026",
-     "link": "https://societageografica.net/wp/2026/12/30/chiusura-della-sede-per-le-festivita-natalizie-2026/",
-     "data": "2026-12-30T11:00:00+00:00",
-     "primo_visto": "2026-12-30T23:04:00.123412+00:00"
-    },
-    {
-     "titolo": "Presentazione del volume “La valle dei due fiumi” di M. Scataglini – Mercoledì 13 gennaio 2027",
-     "link": "https://societageografica.net/wp/2026/12/30/presentazione-del-volume-la-valle-dei-due-fiumi-di-m-scataglini-mercoledi-13-gennaio-2027/",
-     "data": "2026-12-30T07:58:53+00:00",
-     "primo_visto": "2026-12-30T09:54:50.177213+00:00"
-    },
-    {
-     "titolo": "Iniziativa “Geografie in Prospettiva 2027” – Bando e scheda di partecipazione",
-     "link": "https://societageografica.net/wp/2026/12/28/iniziativa-geografie-in-prospettiva-2027-bando-e-scheda-di-partecipazione/",
-     "data": "2026-12-28T10:08:37+00:00",
-     "primo_visto": "2026-12-28T12:30:39.849935+00:00"
-    },
-    {
-     "titolo": "Premi “Società Geografica Italiana” a giovani studiosi e studenti in discipline geografiche 2026-2027",
-     "link": "https://societageografica.net/wp/2026/12/22/premio-societa-geografica-italiana-a-giovani-studiosi-e-studenti-in-discipline-geografiche-2026-2027/",
-     "data": "2026-12-22T08:52:16+00:00",
-     "primo_visto": "2026-12-24T23:00:06.339143+00:00"
-    },
-    {
-     "titolo": "Modulo di iscrizione categoria «scuola primaria» – 2024-2025",
-     "link": "https://societageografica.net/wp/2026/12/22/modulo-di-iscrizione-categoria-scuola-primaria-2024-2025/",
-     "data": "2026-12-22T08:44:05+00:00",
-     "primo_visto": "2026-12-24T23:00:06.339143+00:00"
-    }
-   ]
+   "stato": "nofeed",
+   "articoli": []
   },
   {
    "tema": "Geografia italiana",
@@ -203,8 +172,39 @@
    "tema": "Clima, ambiente e geografia fisica",
    "nome": "NASA",
    "pagina": "https://www.nasa.gov/news",
-   "stato": "nofeed",
-   "articoli": []
+   "stato": "ok",
+   "articoli": [
+    {
+     "titolo": "What’s Up: January 2027 Skywatching Tips from NASA",
+     "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+     "data": "2026-12-31T17:00:05+00:00",
+     "primo_visto": "2027-01-01T02:10:45.348971+00:00"
+    },
+    {
+     "titolo": "Artemis III SLS Short Stack Rolls Out",
+     "link": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+     "data": "2026-12-31T15:38:20+00:00",
+     "primo_visto": "2027-01-01T02:10:45.348971+00:00"
+    },
+    {
+     "titolo": "APOD: 2026 December 31 – A Year of Launches",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+     "data": "2026-12-31T05:05:00+00:00",
+     "primo_visto": "2027-01-01T02:10:45.348971+00:00"
+    },
+    {
+     "titolo": "Counting Down to 2027: One",
+     "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+     "data": "2026-12-31T05:00:00+00:00",
+     "primo_visto": "2027-01-01T02:10:45.348971+00:00"
+    },
+    {
+     "titolo": "2026 NASA Engineering & Safety Center Honor Awards",
+     "link": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+     "data": "2026-12-30T20:20:27+00:00",
+     "primo_visto": "2027-01-01T02:10:45.348971+00:00"
+    }
+   ]
   },
   {
    "tema": "Clima, ambiente e geografia fisica",

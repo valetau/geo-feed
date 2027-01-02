@@ -1,43 +1,12 @@
 {
- "aggiornato": "2027-01-01T18:34:05.339639+00:00",
+ "aggiornato": "2027-01-02T00:13:51.510207+00:00",
  "fonti": [
   {
    "tema": "Geografia italiana",
    "nome": "SGI - Società Geografica Italiana",
    "pagina": "https://societageografica.net/feed/",
-   "stato": "ok",
-   "articoli": [
-    {
-     "titolo": "Chiusura della sede per le festività natalizie 2026",
-     "link": "https://societageografica.net/wp/2026/12/30/chiusura-della-sede-per-le-festivita-natalizie-2026/",
-     "data": "2026-12-30T11:00:00+00:00",
-     "primo_visto": "2027-01-01T10:16:13.829712+00:00"
-    },
-    {
-     "titolo": "Presentazione del volume “La valle dei due fiumi” di M. Scataglini – Mercoledì 13 gennaio 2027",
-     "link": "https://societageografica.net/wp/2026/12/30/presentazione-del-volume-la-valle-dei-due-fiumi-di-m-scataglini-mercoledi-13-gennaio-2027/",
-     "data": "2026-12-30T07:58:53+00:00",
-     "primo_visto": "2027-01-01T10:16:13.829712+00:00"
-    },
-    {
-     "titolo": "Iniziativa “Geografie in Prospettiva 2027” – Bando e scheda di partecipazione",
-     "link": "https://societageografica.net/wp/2026/12/28/iniziativa-geografie-in-prospettiva-2027-bando-e-scheda-di-partecipazione/",
-     "data": "2026-12-28T10:08:37+00:00",
-     "primo_visto": "2027-01-01T10:16:13.829712+00:00"
-    },
-    {
-     "titolo": "Premi “Società Geografica Italiana” a giovani studiosi e studenti in discipline geografiche 2026-2027",
-     "link": "https://societageografica.net/wp/2026/12/22/premio-societa-geografica-italiana-a-giovani-studiosi-e-studenti-in-discipline-geografiche-2026-2027/",
-     "data": "2026-12-22T08:52:16+00:00",
-     "primo_visto": "2027-01-01T10:16:13.829712+00:00"
-    },
-    {
-     "titolo": "Modulo di iscrizione categoria «scuola primaria» – 2024-2025",
-     "link": "https://societageografica.net/wp/2026/12/22/modulo-di-iscrizione-categoria-scuola-primaria-2024-2025/",
-     "data": "2026-12-22T08:44:05+00:00",
-     "primo_visto": "2027-01-01T10:16:13.829712+00:00"
-    }
-   ]
+   "stato": "nofeed",
+   "articoli": []
   },
   {
    "tema": "Geografia italiana",
